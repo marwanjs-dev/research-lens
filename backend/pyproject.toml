@@ -1,0 +1,65 @@
+[project]
+name = "researchlens-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Marwan Khaled", email = "mkhaled@xpect.ai" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.2",
+    "httpx>=0.29.0",
+    "pydantic-settings>=2.16.4",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+researchlens-backend = "researchlens_backend:main"
+
+[build-system]
+requires = ["uv_build>=0.10.3,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.18.1",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+src = ["src"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # Style errors
+    "F",    # Python errors
+    "I",    # Import organisation
+    "B",    # Common bug patterns
+    "UP",   # Modern Python syntax
+    "SIM",  # Simplifications
+    "ANN",  # Type annotations
+    "RUF",  # Ruff-specific rules
+]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+
+[tool.coverage.run]
+source = ["researchlens_backend"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
