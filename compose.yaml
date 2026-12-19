@@ -1,0 +1,56 @@
+name: researchlens
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      args:
+        UV_VERSION: ${UV_VERSION:?UV_VERSION is required}
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      RESEARCHLENS_ENVIRONMENT: ${RESEARCHLENS_ENVIRONMENT}
+      RESEARCHLENS_SERVICE_NAME: ${RESEARCHLENS_SERVICE_NAME}
+      RESEARCHLENS_MONGODB_HOST: mongodb
+      RESEARCHLENS_MONGODB_PORT: "27017"
+      RESEARCHLENS_MONGODB_DATABASE: ${MONGO_DATABASE}
+      RESEARCHLENS_MONGODB_USERNAME: ${MONGO_APP_USERNAME}
+      RESEARCHLENS_MONGODB_PASSWORD: ${MONGO_APP_PASSWORD:?Password is required}
+
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+  mongodb:
+    image: mongo:8.0
+
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:?Password is required}
+      MONGO_APP_USERNAME: ${MONGO_APP_USERNAME}
+      MONGO_APP_PASSWORD: ${MONGO_APP_PASSWORD:?Password is required}
+      MONGO_DATABASE: ${MONGO_DATABASE}
+
+    volumes:
+      - mongodb_data:/data/db
+      - ./infrastructure/mongodb/init.js:/docker-entrypoint-initdb.d/init.js:ro
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          mongosh --quiet --host mongodb
+          --username "$$MONGO_APP_USERNAME"
+          --password "$$MONGO_APP_PASSWORD"
+          --authenticationDatabase "$$MONGO_DATABASE"
+          --eval 'if (db.adminCommand({ping: 1}).ok !== 1) quit(1)'
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+volumes:
+  mongodb_data:

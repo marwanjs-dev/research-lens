@@ -13,7 +13,8 @@ def test_default_settings(monkeypatch: pytest.MonkeyPatch) -> None:
 
     assert settings.environment == "development"
     assert settings.service_name == "researchlens-backend"
-    
+
+
 def test_environment_variable_override(monkeypatch: pytest.MonkeyPatch) -> None:
     """Verify settings are overridden by environment variables."""
     monkeypatch.setenv("RESEARCHLENS_ENVIRONMENT", "production")
@@ -23,7 +24,8 @@ def test_environment_variable_override(monkeypatch: pytest.MonkeyPatch) -> None:
 
     assert settings.environment == "production"
     assert settings.service_name == "custom-service"
-    
+
+
 def test_invalid_environment_value(monkeypatch: pytest.MonkeyPatch) -> None:
     """Verify that an invalid environment value raises a ValidationError."""
     monkeypatch.setenv("RESEARCHLENS_ENVIRONMENT", "invalid_env")
