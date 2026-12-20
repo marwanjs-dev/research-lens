@@ -1,0 +1,47 @@
+{
+  "provenance": {
+    "source": "NCBI PubMed E-utilities (esearch + esummary)",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+    "retrieved_at": "2026-12-20T13:18:30+00:00",
+    "note": "null means PubMed returned no unique record for the DOI."
+  },
+  "record": {
+    "10.1016/j.physrep.2025.11.001": null,
+    "10.1056/nejmoa2515458": {
+      "uid": "41358601",
+      "title": "Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia.",
+      "pubdate": "2026 Mar 12",
+      "epubdate": "2025 Dec 6",
+      "source": "N Engl J Med",
+      "volume": "394",
+      "issue": "11"
+    },
+    "10.1001/jama.2025.3833": {
+      "uid": "40159390",
+      "title": "Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial.",
+      "pubdate": "2025 Jun 10",
+      "epubdate": "",
+      "source": "JAMA",
+      "volume": "333",
+      "issue": "22"
+    },
+    "10.1016/j.jacc.2025.07.049": {
+      "uid": "41062231",
+      "title": "Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement.",
+      "pubdate": "2025 Oct 14",
+      "epubdate": "",
+      "source": "J Am Coll Cardiol",
+      "volume": "86",
+      "issue": "15"
+    },
+    "10.1038/s41746-025-01583-5": {
+      "uid": "40348870",
+      "title": "A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer's disease.",
+      "pubdate": "2025 May 10",
+      "epubdate": "2025 May 10",
+      "source": "NPJ Digit Med",
+      "volume": "8",
+      "issue": "1"
+    }
+  }
+}

@@ -1,4 +1,3 @@
-
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 
@@ -30,8 +29,7 @@ def disable_retry_wait(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     monkeypatch.setattr(
-        "researchlens_backend.ingestions.crossref."
-        "CrossrefClient.get_work.retry.wait",
+        "researchlens_backend.ingestions.crossref.CrossrefClient.get_work.retry.wait",
         wait_none(),
     )
 
@@ -78,9 +76,7 @@ def test_get_work_normalizes_doi() -> None:
 
     # Act
     with make_client(handler) as client:
-        work = client.get_work(
-            "  https://doi.org/10.1234/EXAMPLE  "
-        )
+        work = client.get_work("  https://doi.org/10.1234/EXAMPLE  ")
 
     # Assert
     assert work == {"DOI": "10.1234/example"}
@@ -111,9 +107,11 @@ def test_get_work_invalid_doi() -> None:
         pytest.fail("Invalid DOI must not trigger an HTTP request")
 
     # Act & Assert
-    with make_client(handler) as client:
-        with pytest.raises(ValueError, match="Invalid DOI"):
-            client.get_work("invalid-doi")
+    with (
+        make_client(handler) as client,
+        pytest.raises(ValueError, match="Invalid DOI"),
+    ):
+        client.get_work("invalid-doi")
 
 
 def test_get_work_retries_server_error() -> None:
@@ -157,9 +155,8 @@ def test_get_work_invalid_response() -> None:
         )
 
     # Act & Assert
-    with make_client(handler) as client:
-        with pytest.raises(ValidationError):
-            client.get_work("10.1234/example")
+    with make_client(handler) as client, pytest.raises(ValidationError):
+        client.get_work("10.1234/example")
 
 
 def test_get_work_mismatched_doi() -> None:
@@ -176,21 +173,20 @@ def test_get_work_mismatched_doi() -> None:
         )
 
     # Act & Assert
-    with make_client(handler) as client:
-        with pytest.raises(
+    with (
+        make_client(handler) as client,
+        pytest.raises(
             ValueError,
             match="Crossref returned a mismatched DOI",
-        ):
-            client.get_work("10.1234/example")
+        ),
+    ):
+        client.get_work("10.1234/example")
 
 
 def test_get_work_mailto() -> None:
     # Arrange
     def handler(request: httpx.Request) -> httpx.Response:
-        assert (
-            request.url.params["mailto"]
-            == "test@example.com"
-        )
+        assert request.url.params["mailto"] == "test@example.com"
 
         return httpx.Response(
             200,

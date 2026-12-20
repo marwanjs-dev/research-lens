@@ -1,0 +1,82 @@
+{
+  "id": "https://openalex.org/W1000000001",
+  "doi": "https://doi.org/10.5555/Synthetic.Example-1",
+  "display_name": "Entropy-regularised   Schrödinger bridges:\n a naïve survey",
+  "publication_year": 2024,
+  "publication_date": "2024-02-29",
+  "type": "article",
+  "cited_by_count": 0,
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A2000000001",
+        "display_name": "Zoë Müller-Łukasiewicz",
+        "orcid": "https://orcid.org/0000-0001-5109-370X"
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I3000000001",
+          "display_name": "Universität des Saarlandes",
+          "ror": "https://ror.org/01jdpyv68",
+          "country_code": "DE",
+          "type": "education"
+        },
+        {
+          "id": "https://openalex.org/I3000000002",
+          "display_name": "Institut für Beispiele",
+          "ror": null,
+          "country_code": null,
+          "type": "facility"
+        }
+      ],
+      "raw_author_name": "Z. Müller-Łukasiewicz"
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A2000000002",
+        "display_name": "李 明",
+        "orcid": null
+      },
+      "institutions": [],
+      "raw_author_name": "Li Ming"
+    }
+  ],
+  "topics": [
+    {
+      "id": "https://openalex.org/T4000000001",
+      "display_name": "Optimal Transport",
+      "score": 0.75,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2600",
+        "display_name": "General Mathematics"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/26",
+        "display_name": "Mathematics"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T4000000002",
+      "display_name": "Stochastic Processes",
+      "score": 0,
+      "subfield": null,
+      "field": null,
+      "domain": null
+    }
+  ],
+  "primary_location": {
+    "source": {
+      "id": "https://openalex.org/S5000000001",
+      "display_name": "Journal of Synthetic Examples",
+      "issn_l": "1234-5678",
+      "type": "journal"
+    },
+    "raw_source_name": "J. Synth. Ex."
+  }
+}

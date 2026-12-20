@@ -1,0 +1,1702 @@
+{
+  "provenance": {
+    "source": "OpenAlex API",
+    "doi": "10.1016/j.jacc.2025.07.049",
+    "url": "https://api.openalex.org/works/doi:10.1016/j.jacc.2025.07.049",
+    "select": "id,doi,display_name,publication_year,publication_date,type,cited_by_count,authorships,topics,primary_location",
+    "retrieved_at": "2026-12-20T13:18:28+00:00",
+    "omitted_fields": []
+  },
+  "record": {
+    "id": "https://openalex.org/W4414867270",
+    "doi": "https://doi.org/10.1016/j.jacc.2025.07.049",
+    "display_name": "Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement",
+    "publication_year": 2025,
+    "publication_date": "2025-10-01",
+    "type": "article",
+    "cited_by_count": 102,
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5061024391",
+          "display_name": "Simone Fezzi",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2755-2094",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2755-2094"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I188760350",
+            "display_name": "Ollscoil na Gaillimhe – University of Galway",
+            "ror": "https://ror.org/03bea9k73",
+            "country_code": "IE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I188760350"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210094363",
+            "display_name": "Azienda Ospedaliera Universitaria Integrata Verona",
+            "ror": "https://ror.org/00sm8k518",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210094363"
+            ]
+          }
+        ],
+        "countries": [
+          "IE",
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Simone Fezzi",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, University of Galway, Galway, Ireland; Division of Cardiology, Department of Medicine, Verona University Hospital, Verona, Italy"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0003-2755-2094",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, University of Galway, Galway, Ireland; Division of Cardiology, Department of Medicine, Verona University Hospital, Verona, Italy",
+            "institution_ids": [
+              "https://openalex.org/I188760350",
+              "https://openalex.org/I4210094363"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5063792624",
+          "display_name": "Patrick W.J.C. Serruys",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9636-1104",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9636-1104",
+            "https://orcid.org/0000-0001-7321-1261"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I188760350",
+            "display_name": "Ollscoil na Gaillimhe – University of Galway",
+            "ror": "https://ror.org/03bea9k73",
+            "country_code": "IE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I188760350"
+            ]
+          }
+        ],
+        "countries": [
+          "IE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Patrick W. Serruys",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, University of Galway, Galway, Ireland. Electronic address: patrick.w.j.c.serruys@gmail.com"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, University of Galway, Galway, Ireland. Electronic address: patrick.w.j.c.serruys@gmail.com",
+            "institution_ids": [
+              "https://openalex.org/I188760350"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5091015866",
+          "display_name": "Bernardo Cortese",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-5808-7810",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-5808-7810"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210108791",
+            "display_name": "University Hospitals Cleveland Medical Center",
+            "ror": "https://ror.org/01gc0wp38",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799343972",
+              "https://openalex.org/I4210108791"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Bernardo Cortese",
+        "raw_affiliation_strings": [
+          "DCB Academy, Milan, Italy; Fondazione Ricerca e Innovazione Cardiovascolare, Milan, Italy; Harrington Heart & Vascular Institute, University Hospitals Cleveland Medical Center, Cleveland, Ohio, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "DCB Academy, Milan, Italy; Fondazione Ricerca e Innovazione Cardiovascolare, Milan, Italy; Harrington Heart & Vascular Institute, University Hospitals Cleveland Medical Center, Cleveland, Ohio, USA",
+            "institution_ids": [
+              "https://openalex.org/I4210108791"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5074717796",
+          "display_name": "Bruno Scheller",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-7139-5298",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-7139-5298"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I91712215",
+            "display_name": "Saarland University",
+            "ror": "https://ror.org/01jdpyv68",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Bruno Scheller",
+        "raw_affiliation_strings": [
+          "Clinical and Experimental Interventional Cardiology, University of Saarland, Homburg/Saar, Germany"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0001-7139-5298",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Clinical and Experimental Interventional Cardiology, University of Saarland, Homburg/Saar, Germany",
+            "institution_ids": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5012837780",
+          "display_name": "Fernándo Alfonso",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7480-2511",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7480-2511"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210095014",
+            "display_name": "Centro de Investigación en Red en Enfermedades Cardiovasculares",
+            "ror": "https://ror.org/00s29fn93",
+            "country_code": "ES",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4210095014"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210130498",
+            "display_name": "Hospital Universitario de La Princesa",
+            "ror": "https://ror.org/03cg5md32",
+            "country_code": "ES",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210130498",
+              "https://openalex.org/I4210139293"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4405259965",
+            "display_name": "Instituto de Investigación Sanitaria del Hospital Universitario de La Princesa",
+            "ror": "https://ror.org/02zx68e15",
+            "country_code": "ES",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4210139293",
+              "https://openalex.org/I4405259965"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I63634437",
+            "display_name": "Universidad Autónoma de Madrid",
+            "ror": "https://ror.org/01cby8j38",
+            "country_code": "ES",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I63634437"
+            ]
+          }
+        ],
+        "countries": [
+          "ES"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Fernando Alfonso",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Hospital Universitario de La Princesa, Universidad Autónoma de Madrid, IIS-IP, CIBERCV, Madrid, Spain"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Hospital Universitario de La Princesa, Universidad Autónoma de Madrid, IIS-IP, CIBERCV, Madrid, Spain",
+            "institution_ids": [
+              "https://openalex.org/I4210095014",
+              "https://openalex.org/I4210130498",
+              "https://openalex.org/I4405259965",
+              "https://openalex.org/I63634437"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5022176990",
+          "display_name": "Raban V. Jeger",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-1290-5491",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-1290-5491"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1850255",
+            "display_name": "University of Basel",
+            "ror": "https://ror.org/02s6k3f65",
+            "country_code": "CH",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I1850255"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2799963127",
+            "display_name": "Triemli Hospital",
+            "ror": "https://ror.org/03kpdys72",
+            "country_code": "CH",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799963127",
+              "https://openalex.org/I4405256532"
+            ]
+          }
+        ],
+        "countries": [
+          "CH"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Raban Jeger",
+        "raw_affiliation_strings": [
+          "Triemli Hospital, Zürich, Switzerland; University of Basel, Basel, Switzerland"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0003-1290-5491",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Triemli Hospital, Zürich, Switzerland; University of Basel, Basel, Switzerland",
+            "institution_ids": [
+              "https://openalex.org/I1850255",
+              "https://openalex.org/I2799963127"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5030343009",
+          "display_name": "Antonio Colombo",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-2940-2455",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-2940-2455"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1339471597",
+            "display_name": "Humanitas University",
+            "ror": "https://ror.org/020dggs04",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I1339471597"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Antonio Colombo",
+        "raw_affiliation_strings": [
+          "Department of Biomedical Sciences, Humanitas University, Pieve Emanuele-Milan, Italy"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Biomedical Sciences, Humanitas University, Pieve Emanuele-Milan, Italy",
+            "institution_ids": [
+              "https://openalex.org/I1339471597"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5083339668",
+          "display_name": "Michael Joner",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-2971-8310",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-2971-8310"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4405290321",
+            "display_name": "TUM Klinikum",
+            "ror": "https://ror.org/02ps4xr82",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4405290321",
+              "https://openalex.org/I62916508"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I62916508",
+            "display_name": "Technical University of Munich",
+            "ror": "https://ror.org/02kkvpp62",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I62916508"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Michael Joner",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, TUM University Hospital German Heart Venter, Technical University of Munich, Munich, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, TUM University Hospital German Heart Venter, Technical University of Munich, Munich, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4405290321",
+              "https://openalex.org/I62916508"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5081369231",
+          "display_name": "Eun‐Seok Shin",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9169-6968",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9169-6968"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I40542001",
+            "display_name": "University of Ulsan",
+            "ror": "https://ror.org/02c2f8975",
+            "country_code": "KR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I40542001"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210136447",
+            "display_name": "Ulsan University Hospital",
+            "ror": "https://ror.org/03sab2a45",
+            "country_code": "KR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I40542001",
+              "https://openalex.org/I4210136447"
+            ]
+          }
+        ],
+        "countries": [
+          "KR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Eun-Seok Shin",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Ulsan University Hospital, University of Ulsan College of Medicine, Ulsan, South Korea"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Ulsan University Hospital, University of Ulsan College of Medicine, Ulsan, South Korea",
+            "institution_ids": [
+              "https://openalex.org/I40542001",
+              "https://openalex.org/I4210136447"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5113775239",
+          "display_name": "Franz Xaver Kleber",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0008-9507-7743",
+          "observed_orcids": [
+            "https://orcid.org/0009-0008-9507-7743"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I68956291",
+            "display_name": "Martin Luther University Halle-Wittenberg",
+            "ror": "https://ror.org/05gqaka33",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I68956291"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Franz Kleber",
+        "raw_affiliation_strings": [
+          "Mitteldeutsches Herzzentrum, University Halle-Wittenberg, Halle, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Mitteldeutsches Herzzentrum, University Halle-Wittenberg, Halle, Germany",
+            "institution_ids": [
+              "https://openalex.org/I68956291"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5054565426",
+          "display_name": "Azeem Latib",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9035-343X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9035-343X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1335289525",
+            "display_name": "Montefiore Medical Center",
+            "ror": "https://ror.org/044ntvm43",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I1335289525",
+              "https://openalex.org/I19772626"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Azeem Latib",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Montefiore Medical Center, Bronx, New York, USA"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0001-9035-343X",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Montefiore Medical Center, Bronx, New York, USA",
+            "institution_ids": [
+              "https://openalex.org/I1335289525"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5001653711",
+          "display_name": "Tuomas T. Rissanen",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-1914-2282",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-1914-2282"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I175532246",
+            "display_name": "University of Eastern Finland",
+            "ror": "https://ror.org/00cyydd11",
+            "country_code": "FI",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I175532246"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210089552",
+            "display_name": "North Karelia Central Hospital",
+            "ror": "https://ror.org/007vcvm35",
+            "country_code": "FI",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210089552"
+            ]
+          }
+        ],
+        "countries": [
+          "FI"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Tuomas T. Rissanen",
+        "raw_affiliation_strings": [
+          "Heart Center, Central Hospital of North Karelia, Siunsote, Joensuu, Finland; University of Eastern Finland, Kuopio, Finland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Heart Center, Central Hospital of North Karelia, Siunsote, Joensuu, Finland; University of Eastern Finland, Kuopio, Finland",
+            "institution_ids": [
+              "https://openalex.org/I175532246",
+              "https://openalex.org/I4210089552"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5010451604",
+          "display_name": "Simon Eccleshall",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6395-2389",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6395-2389"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2799472390",
+            "display_name": "Norfolk and Norwich University Hospital",
+            "ror": "https://ror.org/021zm6p18",
+            "country_code": "GB",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799472390",
+              "https://openalex.org/I2800371493"
+            ]
+          }
+        ],
+        "countries": [
+          "GB"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Simon Eccleshall",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Norfolk and Norwich University Hospital, Norwich, United Kingdom"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Norfolk and Norwich University Hospital, Norwich, United Kingdom",
+            "institution_ids": [
+              "https://openalex.org/I2799472390"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5035051569",
+          "display_name": "Flavio Luciano Ribichini",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6662-0304",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6662-0304"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210094363",
+            "display_name": "Azienda Ospedaliera Universitaria Integrata Verona",
+            "ror": "https://ror.org/00sm8k518",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210094363"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Flavio Ribichini",
+        "raw_affiliation_strings": [
+          "Division of Cardiology, Department of Medicine, Verona University Hospital, Verona, Italy"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Division of Cardiology, Department of Medicine, Verona University Hospital, Verona, Italy",
+            "institution_ids": [
+              "https://openalex.org/I4210094363"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5005259224",
+          "display_name": "Ling Tao",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2919-5641",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2919-5641"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210158926",
+            "display_name": "Xijing Hospital",
+            "ror": "https://ror.org/05cqe9350",
+            "country_code": "CN",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210158926"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I9916479",
+            "display_name": "Air Force Medical University",
+            "ror": "https://ror.org/00ms48f15",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I9916479"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Ling Tao",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Xijing Hospital, Fourth Military Medical University, Xi'an, China"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Xijing Hospital, Fourth Military Medical University, Xi'an, China",
+            "institution_ids": [
+              "https://openalex.org/I4210158926",
+              "https://openalex.org/I9916479"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5071496674",
+          "display_name": "Bon‐Kwon Koo",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-8188-3348",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-8188-3348"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I139264467",
+            "display_name": "Seoul National University",
+            "ror": "https://ror.org/04h9pn542",
+            "country_code": "KR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I139264467"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2802835388",
+            "display_name": "Seoul National University Hospital",
+            "ror": "https://ror.org/01z4nnt86",
+            "country_code": "KR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I139264467",
+              "https://openalex.org/I2802835388"
+            ]
+          }
+        ],
+        "countries": [
+          "KR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Bon-Kwon Koo",
+        "raw_affiliation_strings": [
+          "Department of Internal Medicine and Cardiovascular Center, Seoul National University Hospital, Seoul National University of College of Medicine, Seoul, South Korea"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Internal Medicine and Cardiovascular Center, Seoul National University Hospital, Seoul National University of College of Medicine, Seoul, South Korea",
+            "institution_ids": [
+              "https://openalex.org/I139264467",
+              "https://openalex.org/I2802835388"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5023187022",
+          "display_name": "Alaide Chieffo",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3505-9112",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3505-9112"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I154387261",
+            "display_name": "Vita-Salute San Raffaele University",
+            "ror": "https://ror.org/01gmqr298",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I154387261"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210133214",
+            "display_name": "IRCCS Ospedale San Raffaele",
+            "ror": "https://ror.org/039zxt351",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210133214",
+              "https://openalex.org/I4210153126"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Alaide Chieffo",
+        "raw_affiliation_strings": [
+          "Department of Medicine, Vita Salute San Raffaele University, Milan, Italy; Interventional Cardiology, IRCCS San Raffaele Scientific Institute, Milan, Italy"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Medicine, Vita Salute San Raffaele University, Milan, Italy; Interventional Cardiology, IRCCS San Raffaele Scientific Institute, Milan, Italy",
+            "institution_ids": [
+              "https://openalex.org/I154387261",
+              "https://openalex.org/I4210133214"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5100758728",
+          "display_name": "Junbo Ge",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9360-7332",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9360-7332"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I24943067",
+            "display_name": "Fudan University",
+            "ror": "https://ror.org/013q1eq08",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I24943067"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210127074",
+            "display_name": "Zhongshan Hospital",
+            "ror": "https://ror.org/032x22645",
+            "country_code": "CN",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210127074"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Junbo Ge",
+        "raw_affiliation_strings": [
+          "Zhongshan Hospital, Fudan University, Shanghai, China"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-9360-7332",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Zhongshan Hospital, Fudan University, Shanghai, China",
+            "institution_ids": [
+              "https://openalex.org/I24943067",
+              "https://openalex.org/I4210127074"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5005405403",
+          "display_name": "Juan F. Granada",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2399-8320",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2399-8320"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2799503643",
+            "display_name": "Columbia University Irving Medical Center",
+            "ror": "https://ror.org/01esghr10",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799503643"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210144653",
+            "display_name": "Cardiovascular Research Foundation",
+            "ror": "https://ror.org/04yxwc698",
+            "country_code": "US",
+            "type": "nonprofit",
+            "lineage": [
+              "https://openalex.org/I4210144653"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Juan F. Granada",
+        "raw_affiliation_strings": [
+          "Cardiovascular Research Foundation, Columbia University Medical Center, New York, New York, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Cardiovascular Research Foundation, Columbia University Medical Center, New York, New York, USA",
+            "institution_ids": [
+              "https://openalex.org/I2799503643",
+              "https://openalex.org/I4210144653"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5065280573",
+          "display_name": "Hans‐Peter Stoll",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2784-3326",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2784-3326"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Hans-Peter Stoll",
+        "raw_affiliation_strings": [
+          "Orchestra BioMed, New Hope, Pennsylvania, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Orchestra BioMed, New Hope, Pennsylvania, USA",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5059380782",
+          "display_name": "Christian M. Spaulding",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-1644-2079",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-1644-2079"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210097159",
+            "display_name": "Assistance Publique – Hôpitaux de Paris",
+            "ror": "https://ror.org/00pg5jh14",
+            "country_code": "FR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210097159"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210102325",
+            "display_name": "Hôpital Européen Georges-Pompidou",
+            "ror": "https://ror.org/016vx5156",
+            "country_code": "FR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210097159",
+              "https://openalex.org/I4210102325",
+              "https://openalex.org/I4210120235"
+            ]
+          }
+        ],
+        "countries": [
+          "FR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Christian Spaulding",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, European Hospital Georges Pompidou, Assistance Publique-Hôpitaux de Paris, Paris, France"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, European Hospital Georges Pompidou, Assistance Publique-Hôpitaux de Paris, Paris, France",
+            "institution_ids": [
+              "https://openalex.org/I4210097159",
+              "https://openalex.org/I4210102325"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5103068594",
+          "display_name": "Rafael Cavalcante",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-0158-811X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-0158-811X",
+            "https://orcid.org/0009-0006-3663-3995"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2948663404",
+            "display_name": "Boston Scientific (United States)",
+            "ror": "https://ror.org/0385es521",
+            "country_code": "US",
+            "type": "company",
+            "lineage": [
+              "https://openalex.org/I2948663404"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Rafael Cavalcante",
+        "raw_affiliation_strings": [
+          "Boston Scientific, Marlborough, Massachusetts, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Boston Scientific, Marlborough, Massachusetts, USA",
+            "institution_ids": [
+              "https://openalex.org/I2948663404"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5035989292",
+          "display_name": "Alexandre Abizaid",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-8689-9990",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-8689-9990"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I17974374",
+            "display_name": "Universidade de São Paulo",
+            "ror": "https://ror.org/036rp1748",
+            "country_code": "BR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I17974374"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210145268",
+            "display_name": "Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo",
+            "ror": "https://ror.org/03se9eg94",
+            "country_code": "BR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210145268"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4405258467",
+            "display_name": "Instituto do Coração - HCFMUSP",
+            "ror": "https://ror.org/00q3jak84",
+            "country_code": "BR",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4210145268",
+              "https://openalex.org/I4405258467"
+            ]
+          }
+        ],
+        "countries": [
+          "BR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Alexandre Abizaid",
+        "raw_affiliation_strings": [
+          "Instituto do Coracao, Hospital das Clinicas, Faculdade de Medicina, Universidade de São Paulo, São Paulo, Brazil"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Instituto do Coracao, Hospital das Clinicas, Faculdade de Medicina, Universidade de São Paulo, São Paulo, Brazil",
+            "institution_ids": [
+              "https://openalex.org/I17974374",
+              "https://openalex.org/I4210145268",
+              "https://openalex.org/I4405258467"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5075208358",
+          "display_name": "Takashi Muramatsu",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-5925-2489",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-5925-2489"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210124875",
+            "display_name": "Fujita Health University Hospital",
+            "ror": "https://ror.org/02r3zks97",
+            "country_code": "JP",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210124875"
+            ]
+          }
+        ],
+        "countries": [
+          "JP"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Takashi Muramatsu",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Fujita Health University Hospital, Toyoake, Japan"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Fujita Health University Hospital, Toyoake, Japan",
+            "institution_ids": [
+              "https://openalex.org/I4210124875"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5086734765",
+          "display_name": "Konstantinos Dean Boudoulas",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-0625-8750",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-0625-8750"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I52357470",
+            "display_name": "The Ohio State University",
+            "ror": "https://ror.org/00rs6vg23",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I52357470"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Konstantinos Dean Boudoulas",
+        "raw_affiliation_strings": [
+          "Division of Cardiovascular Medicine, The Ohio State University, Columbus, Ohio, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Division of Cardiovascular Medicine, The Ohio State University, Columbus, Ohio, USA",
+            "institution_ids": [
+              "https://openalex.org/I52357470"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5002279235",
+          "display_name": "Ron Waksman",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-4063-9226",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-4063-9226"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1285739803",
+            "display_name": "MedStar Washington Hospital Center",
+            "ror": "https://ror.org/05ry42w04",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I1285739803",
+              "https://openalex.org/I86755215"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Ron Waksman",
+        "raw_affiliation_strings": [
+          "Section of Interventional Cardiology, MedStar Washington Hospital Center, Washington, DC, USA"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-4063-9226",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Section of Interventional Cardiology, MedStar Washington Hospital Center, Washington, DC, USA",
+            "institution_ids": [
+              "https://openalex.org/I1285739803"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5016139987",
+          "display_name": "Roxana Mehran",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-5546-262X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-5546-262X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I98704320",
+            "display_name": "Icahn School of Medicine at Mount Sinai",
+            "ror": "https://ror.org/04a9tmd77",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I1320796813",
+              "https://openalex.org/I98704320"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Roxana Mehran",
+        "raw_affiliation_strings": [
+          "Icahn School of Medicine at Mount Sinai, New York, New York, USA"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-5546-262X",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Icahn School of Medicine at Mount Sinai, New York, New York, USA",
+            "institution_ids": [
+              "https://openalex.org/I98704320"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5057352435",
+          "display_name": "Donald E. Cutlip",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7583-9893",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7583-9893"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1316535847",
+            "display_name": "Beth Israel Deaconess Medical Center",
+            "ror": "https://ror.org/04drvxt59",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I1316535847"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I136199984",
+            "display_name": "Harvard University",
+            "ror": "https://ror.org/03vek6s52",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I136199984"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Donald Cutlip",
+        "raw_affiliation_strings": [
+          "Beth Israel Deaconess Medical Center and Harvard Medical School, Boston, Massachusetts, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Beth Israel Deaconess Medical Center and Harvard Medical School, Boston, Massachusetts, USA",
+            "institution_ids": [
+              "https://openalex.org/I1316535847",
+              "https://openalex.org/I136199984"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5113560264",
+          "display_name": "Mitchell W. Krucoff",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I170897317",
+            "display_name": "Duke University",
+            "ror": "https://ror.org/00py81415",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I170897317"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Mitchell Krucoff",
+        "raw_affiliation_strings": [
+          "Department of Medicine, Duke University School of Medicine, Durham, North Carolina, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Medicine, Duke University School of Medicine, Durham, North Carolina, USA",
+            "institution_ids": [
+              "https://openalex.org/I170897317"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5046629853",
+          "display_name": "Gregg W. Stone",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3416-8210",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3416-8210"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I98704320",
+            "display_name": "Icahn School of Medicine at Mount Sinai",
+            "ror": "https://ror.org/04a9tmd77",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I1320796813",
+              "https://openalex.org/I98704320"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Gregg W. Stone",
+        "raw_affiliation_strings": [
+          "Icahn School of Medicine at Mount Sinai, New York, New York, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Icahn School of Medicine at Mount Sinai, New York, New York, USA",
+            "institution_ids": [
+              "https://openalex.org/I98704320"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5060048494",
+          "display_name": "Scot Garg",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-8911-0278",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-8911-0278"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I185852735",
+            "display_name": "University of Lancashire",
+            "ror": "https://ror.org/010jbqd54",
+            "country_code": "GB",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I185852735"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210161870",
+            "display_name": "Royal Blackburn Teaching Hospital",
+            "ror": "https://ror.org/05261sq16",
+            "country_code": "GB",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210161870",
+              "https://openalex.org/I67218396"
+            ]
+          }
+        ],
+        "countries": [
+          "GB"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Scot Garg",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, Royal Blackburn Hospital, Blackburn, United Kingdom; School of Medicine, University of Central Lancashire, Preston, United Kingdom"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-8911-0278",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, Royal Blackburn Hospital, Blackburn, United Kingdom; School of Medicine, University of Central Lancashire, Preston, United Kingdom",
+            "institution_ids": [
+              "https://openalex.org/I185852735",
+              "https://openalex.org/I4210161870"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5026031312",
+          "display_name": "Yoshinobu Onuma",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-7702-0649",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-7702-0649"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I188760350",
+            "display_name": "Ollscoil na Gaillimhe – University of Galway",
+            "ror": "https://ror.org/03bea9k73",
+            "country_code": "IE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I188760350"
+            ]
+          }
+        ],
+        "countries": [
+          "IE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Yoshinobu Onuma",
+        "raw_affiliation_strings": [
+          "Department of Cardiology, University of Galway, Galway, Ireland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Cardiology, University of Galway, Galway, Ireland",
+            "institution_ids": [
+              "https://openalex.org/I188760350"
+            ]
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "https://openalex.org/T10193",
+        "display_name": "Coronary Interventions and Diagnostics",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2705",
+          "display_name": "Cardiology and Cardiovascular Medicine"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10372",
+        "display_name": "Cardiac Imaging and Diagnostics",
+        "score": 0.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2741",
+          "display_name": "Radiology, Nuclear Medicine and Imaging"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T11064",
+        "display_name": "Antiplatelet Therapy and Cardiovascular Diseases",
+        "score": 0.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2705",
+          "display_name": "Cardiology and Cardiovascular Medicine"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    ],
+    "primary_location": {
+      "id": "doi:10.1016/j.jacc.2025.07.049",
+      "doi": "https://doi.org/10.1016/j.jacc.2025.07.049",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1016/j.jacc.2025.07.049",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S60865174",
+        "display_name": "Journal of the American College of Cardiology",
+        "issn_l": "0735-1097",
+        "issn": [
+          "0735-1097",
+          "1558-3597"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-a",
+          "doyens",
+          "jufo-3",
+          "ki-jl-3",
+          "medline",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310320990",
+        "host_organization_name": "Elsevier BV",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320990"
+        ],
+        "host_organization_lineage_names": [
+          "Elsevier BV"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "JACC",
+      "raw_type": "journal-article"
+    }
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "provenance": {
+    "source": "Crossref REST API",
+    "doi": "10.1001/jama.2025.3833",
+    "url": "https://api.crossref.org/works/10.1001%2Fjama.2025.3833",
+    "retrieved_at": "2026-12-20T13:18:27+00:00",
+    "omitted_fields": [
+      "reference"
+    ]
+  },
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ],
+      "date-time": "2026-12-16T14:45:53Z",
+      "timestamp": 1797432353750,
+      "version": "4.11.3"
+    },
+    "reference-count": 23,
+    "publisher": "American Medical Association (AMA)",
+    "issue": "22",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "JAMA"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          10
+        ]
+      ]
+    },
+    "abstract": "<jats:sec>\n                    <jats:title>Importance</jats:title>\n                    <jats:p>Uncertainty remains about the efficacy of intravenous iron in patients with heart failure and iron deficiency.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Objective</jats:title>\n                    <jats:p>To assess the efficacy and safety of ferric carboxymaltose in patients with heart failure and iron deficiency.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Design, Setting, and Participants</jats:title>\n                    <jats:p>This multicenter, randomized clinical trial enrolled 1105 patients with heart failure (defined as having a left ventricular ejection fraction of ≤45%) and iron deficiency (serum ferritin level &amp;amp;lt;100 ng/mL; or if transferrin saturation was &amp;amp;lt;20%, a serum ferritin level between 100 ng/mL and 299 ng/mL) at 70 clinic sites in 6 European countries from March 2017 to November 2023. The median follow-up was 16.6 months (IQR, 7.9-29.9 months).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Intervention</jats:title>\n                    <jats:p>Administration of ferric carboxymaltose (n = 558) initially given at an intravenous dose of up to 2000 mg that was followed by 500 mg every 4 months (unless stopping criteria were met) vs a saline placebo (n = 547).</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Main Outcomes and Measures</jats:title>\n                    <jats:p>\n                      The primary end point events were (1) time to cardiovascular death or first heart failure hospitalization, (2) total heart failure hospitalizations, and (3) time to cardiovascular death or first heart failure hospitalization in patients with a transferrin saturation less than 20%. All end point events were measured through follow-up. The end points would be considered statistically significant if they fulfilled at least 1 of the following conditions: (1)\n                      <jats:italic>P</jats:italic>\n                       ≤ .05 for all 3 of the end point comparisons, (2)\n                      <jats:italic>P</jats:italic>\n                       ≤ .025 for 2 of the end point comparisons, or (3)\n                      <jats:italic>P</jats:italic>\n                       ≤ .0167 for any of the 3 end point comparisons (Hochberg procedure).\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>\n                      Of the 1105 participants (mean age, 70 years [SD, 12 years]; 33% were women), cardiovascular death or first heart failure hospitalization (first primary outcome) occurred in 141 in the ferric carboxymaltose group vs 166 in the placebo group (hazard ratio, 0.79 [95% CI, 0.63-0.99];\n                      <jats:italic>P</jats:italic>\n                       = .04). The second primary outcome (total heart failure hospitalizations) occurred 264 times in the ferric carboxymaltose group vs 320 times in the placebo group (rate ratio, 0.80 [95% CI, 0.60-1.06];\n                      <jats:italic>P</jats:italic>\n                       = .12). The third primary outcome (cardiovascular death or first heart failure hospitalization in patients with a transferrin saturation &amp;amp;lt;20%) occurred in 103 patients in the ferric carboxymaltose group vs 128 patients in the placebo group (hazard ratio, 0.79 [95% CI, 0.61-1.02],\n                      <jats:italic>P</jats:italic>\n                       = .07). A similar amount of patients had at least 1 serious adverse event in the ferric carboxymaltose group (269; 48.2%) vs in the placebo group (273; 49.9%) (\n                      <jats:italic>P</jats:italic>\n                       = .61).\n                    </jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusions and Relevance</jats:title>\n                    <jats:p>In patients with heart failure and iron deficiency, ferric carboxymaltose did not significantly reduce the time to first heart failure hospitalization or cardiovascular death in the overall cohort or in patients with a transferrin saturation less than 20%, or reduce the total number of heart failure hospitalizations vs placebo.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Trial Registration</jats:title>\n                    <jats:p>\n                      ClinicalTrials.gov Identifier:\n                      <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"uri\" xlink:href=\"https://www.clinicaltrials.gov/study/NCT03036462?id=NCT03036462&amp;amp;amp;rank=1\">NCT03036462</jats:ext-link>\n                    </jats:p>\n                  </jats:sec>",
+    "DOI": "10.1001/jama.2025.3833",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          30
+        ]
+      ],
+      "date-time": "2025-03-30T09:30:57Z",
+      "timestamp": 1743327057000
+    },
+    "page": "1965",
+    "source": "Crossref",
+    "is-referenced-by-count": 95,
+    "title": [
+      "Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency"
+    ],
+    "prefix": "10.1001",
+    "volume": "333",
+    "author": [
+      {
+        "given": "Stefan D.",
+        "family": "Anker",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Deutsches Herzzentrum der Charité, Campus Virchow Klinikum, Berlin, Germany"
+          },
+          {
+            "name": "Institute of Health Centre for Regenerative Therapies, German Centre for Cardiovascular Research, partner site Charité Universitätsmedizin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tim",
+        "family": "Friede",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medical Statistics, University Medical Centre Göttingen, Göttingen, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Lower Saxony, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Javed",
+        "family": "Butler",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine, University of Mississippi Medical Center, Jackson"
+          },
+          {
+            "name": "Baylor Scott and White Research Institute, Dallas, Texas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Khawaja M.",
+        "family": "Talha",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Loyola University Medical Centre, Maywood, Illinois"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marius",
+        "family": "Placzek",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medical Statistics, University Medical Centre Göttingen, Göttingen, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Monika",
+        "family": "Diek",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Deutsches Herzzentrum der Charité, Campus Virchow Klinikum, Berlin, Germany"
+          },
+          {
+            "name": "Institute of Health Centre for Regenerative Therapies, German Centre for Cardiovascular Research, partner site Charité Universitätsmedizin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna",
+        "family": "Nosko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Intensive Care Medicine, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Adriane",
+        "family": "Stas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Lower Saxony, Germany"
+          },
+          {
+            "name": "Department of Medical Informatics, University Medical Centre Göttingen, Göttingen, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Kluge",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Intensive Care Medicine, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dominik",
+        "family": "Jarczak",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Intensive Care Medicine, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Geraldine",
+        "family": "deHeer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Intensive Care Medicine, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Meike",
+        "family": "Rybczynski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Heart and Vascular Centre Hamburg, Department of Cardiology, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Hamburg/Kiel/Lübeck, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Antoni",
+        "family": "Bayés-Genís",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Heart Institute, Hospital Universitari Germans Trias i Pujol, CIBERCV, Barcelona, Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Böhm",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine III and Homburg Institute for Cardio, Renal, and Metabolic Medicine, Saarland University, Homburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew J. S.",
+        "family": "Coats",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Heart Research Institute, Sydney, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Edelmann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, Deutsches Herzzentrum der Charité, Campus Virchow Klinikum, Berlin, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Berlin, Charité Universitätsmedizin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerasimos",
+        "family": "Filippatos",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Attikon University Hospital, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gerd",
+        "family": "Hasenfuß",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Lower Saxony, Germany"
+          },
+          {
+            "name": "Department of Cardiology and Pneumology, University Medical Centre Göttingen, Georg August University of Göttingen, Göttingen, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wilhelm",
+        "family": "Haverkamp",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Deutsches Herzzentrum der Charité, Campus Virchow Klinikum, Berlin, Germany"
+          },
+          {
+            "name": "Institute of Health Centre for Regenerative Therapies, German Centre for Cardiovascular Research, partner site Charité Universitätsmedizin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mitja",
+        "family": "Lainscak",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Cardiology, General Hospital Murska Sobota, Murska Sobota, Slovenia"
+          },
+          {
+            "name": "Faculty of Medicine, University of Ljubljana, Ljubljana, Slovenia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ulf",
+        "family": "Landmesser",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Berlin, Charité Universitätsmedizin, Berlin, Germany"
+          },
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, Deutsches Herzzentrum der Charité, Campus Benjamin Franklin, Berlin, Germany"
+          },
+          {
+            "name": "Berlin Institute of Health, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Iain C.",
+        "family": "Macdougall",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Renal Medicine, King’s College Hospital, London, England"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bela",
+        "family": "Merkely",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Heart and Vascular Centre, Semmelweis University, Budapest, Hungary"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Burkert M.",
+        "family": "Pieske",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Cardiology, Department of Internal Medicine, University Medicine Rostock, Rostock, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fausto J.",
+        "family": "Pinto",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centro Academico de Medicina de Lisboa, CCUL@RISE, Faculdade de Medicina da Universidade de Lisboa, Lisbon, Portugal"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tienush",
+        "family": "Rassaf",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "West German Heart and Vascular Centre, Department of Cardiology and Vascular Medicine, University Hospital Essen, University Duisburg-Essen, Essen, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jennifer K.",
+        "family": "Visser-Rogers",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Coronado Research, Newcastle, England"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Giuseppe",
+        "family": "Rosano",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Human Sciences and Promotion of Quality of Life, San Raffaele Open University of Rome, Rome, Italy"
+          },
+          {
+            "name": "Cardiology, San Raffaele Cassino Hospital, Cassino, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maurizio",
+        "family": "Volterrani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Human Sciences and Promotion of Quality of Life, San Raffaele Open University of Rome, Rome, Italy"
+          },
+          {
+            "name": "IRCCS San Raffaele Roma, Rome, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephan",
+        "family": "von Haehling",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Lower Saxony, Germany"
+          },
+          {
+            "name": "Department of Cardiology and Pneumology, University Medical Centre Göttingen, Georg August University of Göttingen, Göttingen, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Markus S.",
+        "family": "Anker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Berlin, Charité Universitätsmedizin, Berlin, Germany"
+          },
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, Deutsches Herzzentrum der Charité, Campus Benjamin Franklin, Berlin, Germany"
+          },
+          {
+            "name": "Berlin Institute of Health, Berlin, Germany"
+          },
+          {
+            "name": "School of Cardiovascular and Metabolic Health, University of Glasgow, Glasgow, Scotland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wolfram",
+        "family": "Doehner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Berlin Institute of Health-Centre for Regenerative Therapies and Department of Cardiology, Deutsches Herzzentrum der Charité and German Centre for Cardiovascular Research, partner site Charité-Universitätsmedizin Berlin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hüseyin",
+        "family": "Ince",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of Cardiology, Department of Internal Medicine, University Medicine Rostock, Rostock, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Friedrich",
+        "family": "Koehler",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Berlin, Charité Universitätsmedizin, Berlin, Germany"
+          },
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, Deutsches Herzzentrum der Charité, Campus Charité Mitte, Berlin, Germany"
+          },
+          {
+            "name": "Centre for Cardiovascular Telemedicine, Charité-Universitätsmedizin Berlin, Corporate Member of Freie Universität Berlin and Humboldt-Universität zu Berlin, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gianluigi",
+        "family": "Savarese",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Clinical Science and Education, Södersjukhuset, Karolinska Institutet, Stockholm, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad Shahzeb",
+        "family": "Khan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Baylor Scott and White Research Institute, Dallas, Texas"
+          },
+          {
+            "name": "Baylor Scott and White Health, Heart Hospital, Plano, Texas"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ursula",
+        "family": "Rauch-Kröhnert",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Berlin, Charité Universitätsmedizin, Berlin, Germany"
+          },
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, Deutsches Herzzentrum der Charité, Campus Benjamin Franklin, Berlin, Germany"
+          },
+          {
+            "name": "Berlin Institute of Health, Berlin, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tommaso",
+        "family": "Gori",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Cardiology I, University Medical Centre Mainz, Mainz, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, Standort RheinMain, Frankfurt, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Teresa",
+        "family": "Trenkwalder",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Technical University of Munich, School of Medicine and Health, Department of Cardiovascular Diseases, German Heart Centre Munich, TUM University Hospital, Munich, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Munich Heart Alliance, Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ibrahim",
+        "family": "Akin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Angiology, Haemostaseology, and Medical Intensive Care, University Medical Centre Mannheim, Medical Faculty Mannheim, Heidelberg University, Heidelberg, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Heidelberg/Mannheim, Mannheim, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christina",
+        "family": "Paitazoglou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Angiology, and Intensive Care Medicine, University Heart Centre Lübeck, Medical Clinic II, University Hospital Schleswig-Holstein, Lübeck, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Iwona",
+        "family": "Kobielusz-Gembala",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Oświęcimskie Centrum Badań Klinicznych, Oświęcim, Poland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luca",
+        "family": "Kuthi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Heart and Vascular Centre, Semmelweis University, Budapest, Hungary"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Norbert",
+        "family": "Frey",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Angiology, and Pneumolgy, Clinical Trial Unit, University Hospital Heidelberg, Heidelberg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Manuela",
+        "family": "Licka",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Cardiology, Angiology, and Pneumolgy, Clinical Trial Unit, University Hospital Heidelberg, Heidelberg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Kääb",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine I, LMU University Hospital, LMU Munich, Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Karl-Ludwig",
+        "family": "Laugwitz",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Munich Heart Alliance, Munich, Germany"
+          },
+          {
+            "name": "Department of Internal Medicine I, Technical University Munich University Hospital, Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Piotr",
+        "family": "Ponikowski",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Heart Diseases, Medical University and University Hospital, Wroclaw, Poland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mahir",
+        "family": "Karakas",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Intensive Care Medicine, University Medical Centre Hamburg-Eppendorf, Hamburg, Germany"
+          },
+          {
+            "name": "German Centre for Cardiovascular Research, partner site Hamburg/Kiel/Lübeck, Hamburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "10",
+    "container-title": [
+      "JAMA"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://jamanetwork.com/journals/jama/articlepdf/2832132/jama_anker_2025_oi_250017_1748540686.90174.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          10
+        ]
+      ],
+      "date-time": "2025-06-10T11:00:44Z",
+      "timestamp": 1749553244000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://jamanetwork.com/journals/jama/fullarticle/2832132"
+      }
+    },
+    "subtitle": [
+      "The FAIR-HF2 DZHK05 Randomized Clinical Trial"
+    ],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          10
+        ]
+      ]
+    },
+    "references-count": 23,
+    "journal-issue": {
+      "issue": "22",
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            10
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1001/jama.2025.3833",
+    "relation": {},
+    "ISSN": [
+      "0098-7484"
+    ],
+    "issn-type": [
+      {
+        "value": "0098-7484",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          10
+        ]
+      ]
+    }
+  }
+}

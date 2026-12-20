@@ -1,0 +1,589 @@
+{
+  "provenance": {
+    "source": "OpenAlex API",
+    "doi": "10.1016/j.physrep.2025.11.001",
+    "url": "https://api.openalex.org/works/doi:10.1016/j.physrep.2025.11.001",
+    "select": "id,doi,display_name,publication_year,publication_date,type,cited_by_count,authorships,topics,primary_location",
+    "retrieved_at": "2026-12-20T13:18:24+00:00",
+    "omitted_fields": []
+  },
+  "record": {
+    "id": "https://openalex.org/W4416221185",
+    "doi": "https://doi.org/10.1016/j.physrep.2025.11.001",
+    "display_name": "Quantum complexity in gravity, quantum field theory, and quantum information science",
+    "publication_year": 2025,
+    "publication_date": "2025-11-14",
+    "type": "review",
+    "cited_by_count": 164,
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5015279888",
+          "display_name": "Stefano Baiguera",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3798-9038",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3798-9038"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I103320735",
+            "display_name": "Università Cattolica del Sacro Cuore",
+            "ror": "https://ror.org/03h7r5v07",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I103320735"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210163778",
+            "display_name": "Istituto Nazionale di Fisica Nucleare, Sezione di Perugia",
+            "ror": "https://ror.org/05478fx36",
+            "country_code": "IT",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I160013858",
+              "https://openalex.org/I4210163778"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Stefano Baiguera",
+        "raw_affiliation_strings": [
+          "Dipartimento di Matematica e Fisica, UCSC, Via della Garzetta 48, 25133 Brescia, Italy",
+          "INFN Sezione di Perugia, Via A. Pascoli, 06123 Perugia, Italy"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Dipartimento di Matematica e Fisica, UCSC, Via della Garzetta 48, 25133 Brescia, Italy",
+            "institution_ids": [
+              "https://openalex.org/I103320735"
+            ]
+          },
+          {
+            "raw_affiliation_string": "INFN Sezione di Perugia, Via A. Pascoli, 06123 Perugia, Italy",
+            "institution_ids": [
+              "https://openalex.org/I4210163778"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5087496784",
+          "display_name": "Vijay Balasubramanian",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6497-3819",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6497-3819"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1308548392",
+            "display_name": "Santa Fe Institute",
+            "ror": "https://ror.org/01arysc35",
+            "country_code": "US",
+            "type": "nonprofit",
+            "lineage": [
+              "https://openalex.org/I1308548392"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I13469542",
+            "display_name": "Vrije Universiteit Brussel",
+            "ror": "https://ror.org/006e5kg04",
+            "country_code": "BE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I13469542"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I40120149",
+            "display_name": "University of Oxford",
+            "ror": "https://ror.org/052gg0110",
+            "country_code": "GB",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I40120149"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I79576946",
+            "display_name": "University of Pennsylvania",
+            "ror": "https://ror.org/00b30xv10",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I79576946"
+            ]
+          }
+        ],
+        "countries": [
+          "BE",
+          "GB",
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Vijay Balasubramanian",
+        "raw_affiliation_strings": [
+          "David Rittenhouse Laboratory, University of Pennsylvania, 209 S. 33rd Street, Philadelphia, PA 19104, USA",
+          "Rudolf Peierls Centre for Theoretical Physics, University of Oxford, Oxford OX1 3PU, UK",
+          "Santa Fe Institute, 1399 Hyde Park, Road, Santa Fe, NM 87501, USA",
+          "Theoretische Natuurkunde, Vrije Universiteit Brussel, Pleinlaan 2, B-1050 Brussels, Belgium"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "David Rittenhouse Laboratory, University of Pennsylvania, 209 S. 33rd Street, Philadelphia, PA 19104, USA",
+            "institution_ids": [
+              "https://openalex.org/I79576946"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Rudolf Peierls Centre for Theoretical Physics, University of Oxford, Oxford OX1 3PU, UK",
+            "institution_ids": [
+              "https://openalex.org/I40120149"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Santa Fe Institute, 1399 Hyde Park, Road, Santa Fe, NM 87501, USA",
+            "institution_ids": [
+              "https://openalex.org/I1308548392"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Theoretische Natuurkunde, Vrije Universiteit Brussel, Pleinlaan 2, B-1050 Brussels, Belgium",
+            "institution_ids": [
+              "https://openalex.org/I13469542"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5011483650",
+          "display_name": "Paweł Caputa",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2630-2114",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2630-2114"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I161593684",
+            "display_name": "Stockholm University",
+            "ror": "https://ror.org/05f0yaq80",
+            "country_code": "SE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I161593684"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I22299242",
+            "display_name": "Kyoto University",
+            "ror": "https://ror.org/02kpeqv85",
+            "country_code": "JP",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I22299242"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210135511",
+            "display_name": "AlbaNova",
+            "ror": "https://ror.org/044kkfr75",
+            "country_code": "SE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4210135511"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4399657944",
+            "display_name": "Yukawa Institute for Theoretical Physics",
+            "ror": "https://ror.org/0589kgd85",
+            "country_code": "JP",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I22299242",
+              "https://openalex.org/I4399657944"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4654613",
+            "display_name": "University of Warsaw",
+            "ror": "https://ror.org/039bjqg32",
+            "country_code": "PL",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I4654613"
+            ]
+          }
+        ],
+        "countries": [
+          "JP",
+          "PL",
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Pawel Caputa",
+        "raw_affiliation_strings": [
+          "Faculty of Physics, University of Warsaw, Pasteura 5, 02-093 Warsaw, Poland",
+          "The Oscar Klein Centre and Department of Physics, Stockholm University, AlbaNova, 106 91 Stockholm, Sweden",
+          "Yukawa Institute for Theoretical Physics, Kyoto University, Kitashirakawa Oiwakecho, Sakyo-ku, Kyoto 606-8502, Japan"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Faculty of Physics, University of Warsaw, Pasteura 5, 02-093 Warsaw, Poland",
+            "institution_ids": [
+              "https://openalex.org/I4654613"
+            ]
+          },
+          {
+            "raw_affiliation_string": "The Oscar Klein Centre and Department of Physics, Stockholm University, AlbaNova, 106 91 Stockholm, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I161593684",
+              "https://openalex.org/I4210135511"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Yukawa Institute for Theoretical Physics, Kyoto University, Kitashirakawa Oiwakecho, Sakyo-ku, Kyoto 606-8502, Japan",
+            "institution_ids": [
+              "https://openalex.org/I22299242",
+              "https://openalex.org/I4399657944"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5048013785",
+          "display_name": "Shira Chapman",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9624-5488",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9624-5488"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I124227911",
+            "display_name": "Ben-Gurion University of the Negev",
+            "ror": "https://ror.org/05tkyf982",
+            "country_code": "IL",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I124227911"
+            ]
+          }
+        ],
+        "countries": [
+          "IL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Shira Chapman",
+        "raw_affiliation_strings": [
+          "Department of Physics, Ben-Gurion University of the Negev, Beer-Sheva 84105, Israel"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Physics, Ben-Gurion University of the Negev, Beer-Sheva 84105, Israel",
+            "institution_ids": [
+              "https://openalex.org/I124227911"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5064304818",
+          "display_name": "Jonas Haferkamp",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3592-7274",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3592-7274"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I136199984",
+            "display_name": "Harvard University",
+            "ror": "https://ror.org/03vek6s52",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I136199984"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I91712215",
+            "display_name": "Saarland University",
+            "ror": "https://ror.org/01jdpyv68",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ],
+        "countries": [
+          "DE",
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Jonas Haferkamp",
+        "raw_affiliation_strings": [
+          "Department of Mathematics, Saarland University, Saarbruecken, Germany",
+          "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02318, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Mathematics, Saarland University, Saarbruecken, Germany",
+            "institution_ids": [
+              "https://openalex.org/I91712215"
+            ]
+          },
+          {
+            "raw_affiliation_string": "School of Engineering and Applied Sciences, Harvard University, Cambridge, MA 02318, USA",
+            "institution_ids": [
+              "https://openalex.org/I136199984"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5030304574",
+          "display_name": "Michał P. Heller",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9692-9495",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9692-9495"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I32597200",
+            "display_name": "Ghent University",
+            "ror": "https://ror.org/00cv9y106",
+            "country_code": "BE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I32597200"
+            ]
+          }
+        ],
+        "countries": [
+          "BE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Michal P. Heller",
+        "raw_affiliation_strings": [
+          "Department of Physics and Astronomy, Ghent University, 9000 Gent, Belgium"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0001-9692-9495",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Physics and Astronomy, Ghent University, 9000 Gent, Belgium",
+            "institution_ids": [
+              "https://openalex.org/I32597200"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5022148223",
+          "display_name": "Nicole Yunger Halpern",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-8670-6212",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-8670-6212"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210108409",
+            "display_name": "Joint Center for Quantum Information and Computer Science",
+            "ror": "https://ror.org/02048n894",
+            "country_code": "US",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I1321296531",
+              "https://openalex.org/I1343035065",
+              "https://openalex.org/I4210108409",
+              "https://openalex.org/I66946132"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I66946132",
+            "display_name": "University of Maryland, College Park",
+            "ror": "https://ror.org/047s2c258",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I66946132"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Nicole Yunger Halpern",
+        "raw_affiliation_strings": [
+          "Institute for Physical Science and Technology, University of Maryland, College Park, MD 20742, USA",
+          "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Institute for Physical Science and Technology, University of Maryland, College Park, MD 20742, USA",
+            "institution_ids": [
+              "https://openalex.org/I66946132"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Joint Center for Quantum Information and Computer Science, NIST/University of Maryland, College Park, MD 20742, USA",
+            "institution_ids": [
+              "https://openalex.org/I4210108409",
+              "https://openalex.org/I66946132"
+            ]
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "https://openalex.org/T10025",
+        "display_name": "Black Holes and Theoretical Physics",
+        "score": 0.63919997215271,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3106",
+          "display_name": "Nuclear and High Energy Physics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/31",
+          "display_name": "Physics and Astronomy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T11804",
+        "display_name": "Quantum many-body systems",
+        "score": 0.3131999969482422,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3104",
+          "display_name": "Condensed Matter Physics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/31",
+          "display_name": "Physics and Astronomy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10682",
+        "display_name": "Quantum Computing Algorithms and Architecture",
+        "score": 0.010200000368058681,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3107",
+          "display_name": "Atomic and Molecular Physics, and Optics"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/31",
+          "display_name": "Physics and Astronomy"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    ],
+    "primary_location": {
+      "id": "doi:10.1016/j.physrep.2025.11.001",
+      "doi": "https://doi.org/10.1016/j.physrep.2025.11.001",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1016/j.physrep.2025.11.001",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S48633963",
+        "display_name": "Physics Reports",
+        "issn_l": "0370-1573",
+        "issn": [
+          "0370-1573",
+          "1873-6270"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "cwts-core",
+          "dongbi-b",
+          "jufo-3",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1",
+          "xinrui-top"
+        ],
+        "host_organization": "https://openalex.org/P4310320990",
+        "host_organization_name": "Elsevier BV",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320990"
+        ],
+        "host_organization_lineage_names": [
+          "Elsevier BV"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Physics Reports",
+      "raw_type": "journal-article"
+    }
+  }
+}

@@ -4,7 +4,7 @@ import httpx
 
 from researchlens_backend.ingestions.models import CrossrefWorkResponse
 from researchlens_backend.ingestions.retry import CROSSREF_RETRY
-from researchlens_backend.validation.normalization import normalize_doi
+from researchlens_backend.validation.identifiers import normalize_doi
 
 
 class CrossrefClient:

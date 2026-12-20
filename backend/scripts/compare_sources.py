@@ -1,6 +1,8 @@
 """Compare a small sample of OpenAlex works with Crossref metadata."""
 
+import io
 import os
+import sys
 from collections import Counter
 from itertools import islice
 from time import sleep
@@ -9,8 +11,13 @@ from typing import Literal
 import httpx
 
 from researchlens_backend.ingestions.crossref import CrossrefClient
-from researchlens_backend.validation.normalization import normalize_doi
 from researchlens_backend.ingestions.openalex import OpenAlexClient
+from researchlens_backend.models import Publication
+from researchlens_backend.normalization import (
+    NormalizationError,
+    normalize_crossref,
+    normalize_openalex,
+)
 
 INSTITUTION_ID = "I91712215"  # Saarland University
 YEAR = 2025
@@ -21,34 +28,14 @@ Result = Literal["Match", "Conflict", "Missing metadata", "Retrieval error"]
 FieldResult = Literal["Match", "Conflict", "Missing"]
 
 
-def as_text(value: object) -> str | None:
-    return value if isinstance(value, str) and value.strip() else None
+def use_utf8_stdout() -> None:
+    """Write UTF-8 even when output is redirected to a file.
 
-
-def as_year(value: object) -> int | None:
-    if isinstance(value, int) and not isinstance(value, bool) and 1 <= value <= 9999:
-        return value
-    return None
-
-
-def crossref_title(metadata: dict[str, object]) -> str | None:
-    titles = metadata.get("title")
-    if isinstance(titles, list) and titles:
-        return as_text(titles[0])
-    return None
-
-
-def crossref_year(metadata: dict[str, object], field: str) -> int | None:
-    date = metadata.get(field)
-    if not isinstance(date, dict):
-        return None
-    parts: object = date.get("date-parts")
-    if not isinstance(parts, list) or not parts:
-        return None
-    first: object = parts[0]
-    if not isinstance(first, list) or not first:
-        return None
-    return as_year(first[0])
+    A redirected stdout otherwise uses the Windows ANSI code page, which
+    garbles or rejects characters such as U+2019 in titles.
+    """
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(encoding="utf-8")
 
 
 def normalize_title(title: str) -> str:
@@ -60,6 +47,7 @@ def compare_titles(left: str | None, right: str | None) -> FieldResult:
     if left is None or right is None:
         return "Missing"
     return "Match" if normalize_title(left) == normalize_title(right) else "Conflict"
+
 
 def compare_years(left: int | None, right: int | None) -> FieldResult:
     if left is None or right is None:
@@ -73,9 +61,8 @@ def cell(value: str | int | None) -> str:
         return "—"
     return str(value).replace("|", r"\|").replace("\r", " ").replace("\n", " ")
 
-def reconcile(
-    publications: list[dict[str, object]], crossref: CrossrefClient
-) -> None:
+
+def reconcile(publications: list[dict[str, object]], crossref: CrossrefClient) -> None:
     outcomes: Counter[Result] = Counter()
     title_outcomes: Counter[FieldResult] = Counter()
     year_outcomes: Counter[FieldResult] = Counter()
@@ -96,26 +83,40 @@ def reconcile(
     print("| " + " | ".join(columns) + " |")
     print("| " + " | ".join("---" for _ in columns) + " |")
 
-    for publication in publications:
-        raw_doi = as_text(publication.get("doi"))
-        doi = normalize_doi(raw_doi)
-        oa_title = as_text(publication.get("display_name"))
-        oa_year = as_year(publication.get("publication_year"))
+    for raw_publication in publications:
+        publication: Publication | None
+        try:
+            publication = normalize_openalex(raw_publication)
+        except NormalizationError:
+            publication = None
+        doi = publication.doi if publication else None
+        oa_title = publication.title if publication else None
+        oa_year = publication.publication_year if publication else None
         cr_title: str | None = None
         cr_year: int | None = None
         online_year: int | None = None
         print_year: int | None = None
         result: Result
         detail: str
-        if doi is None:
+        if publication is None:
             result = "Missing metadata"
-            detail = "Missing DOI" if raw_doi is None else "Invalid DOI"
+            detail = "Invalid OpenAlex record"
+            missing_reasons[detail] += 1
+        elif doi is None:
+            result = "Missing metadata"
+            detail = (
+                "Missing DOI" if publication.doi_status == "missing" else "Invalid DOI"
+            )
             missing_reasons[detail] += 1
         else:
             try:
-                metadata = crossref.get_work(doi)
+                raw_metadata = crossref.get_work(doi)
+                metadata = (
+                    None if raw_metadata is None else normalize_crossref(raw_metadata)
+                )
             except (httpx.HTTPError, ValueError) as exc:
-                # ValidationError and JSONDecodeError also inherit ValueError.
+                # ValidationError, JSONDecodeError and NormalizationError
+                # all inherit ValueError.
                 result = "Retrieval error"
                 detail = type(exc).__name__
                 if isinstance(exc, httpx.HTTPStatusError):
@@ -126,10 +127,11 @@ def reconcile(
                     detail = "Crossref record not found"
                     missing_reasons[detail] += 1
                 else:
-                    cr_title = crossref_title(metadata)
-                    cr_year = crossref_year(metadata, "published")
-                    online_year = crossref_year(metadata, "published-online")
-                    print_year = crossref_year(metadata, "published-print")
+                    # Crossref stores the subtitle separately; OpenAlex joins it.
+                    cr_title = metadata.full_title
+                    cr_year = metadata.published_year
+                    online_year = metadata.published_online_year
+                    print_year = metadata.published_print_year
 
                     title_result = compare_titles(oa_title, cr_title)
                     year_result = compare_years(oa_year, cr_year)
@@ -150,7 +152,7 @@ def reconcile(
         outcomes[result] += 1
         values = (
             doi,
-            as_text(publication.get("id")),
+            publication.openalex_id if publication else None,
             oa_title,
             cr_title,
             oa_year,
@@ -172,6 +174,7 @@ def reconcile(
 
     print("\nMissing metadata breakdown (exclusive record outcomes):")
     for reason in (
+        "Invalid OpenAlex record",
         "Missing DOI",
         "Invalid DOI",
         "Crossref record not found",
@@ -184,8 +187,10 @@ def reconcile(
             f"  {label}: {counts['Match']} match, "
             f"{counts['Conflict']} conflict, {counts['Missing']} missing"
         )
-        
+
+
 def main() -> int:
+    use_utf8_stdout()
     # uv --env-file loads the same environment variables as the application.
     api_key = os.getenv("RESEARCHLENS_OPENALEX_API_KEY", "").strip()
     if not api_key:
@@ -203,15 +208,22 @@ def main() -> int:
         print("Invalid HTTP timeout configuration.")
         return 1
 
-    with httpx.Client(
-        base_url=os.getenv("RESEARCHLENS_OPENALEX_BASE_URL", "https://api.openalex.org"),
-        timeout=oa_timeout,
-        headers={"User-Agent": "ResearchLens/0.1.0"},
-    ) as oa_http, httpx.Client(
-        base_url=os.getenv("RESEARCHLENS_CROSSREF_BASE_URL", "https://api.crossref.org"),
-        timeout=cr_timeout,
-        headers={"User-Agent": "ResearchLens/0.1.0"},
-    ) as cr_http:
+    with (
+        httpx.Client(
+            base_url=os.getenv(
+                "RESEARCHLENS_OPENALEX_BASE_URL", "https://api.openalex.org"
+            ),
+            timeout=oa_timeout,
+            headers={"User-Agent": "ResearchLens/0.1.0"},
+        ) as oa_http,
+        httpx.Client(
+            base_url=os.getenv(
+                "RESEARCHLENS_CROSSREF_BASE_URL", "https://api.crossref.org"
+            ),
+            timeout=cr_timeout,
+            headers={"User-Agent": "ResearchLens/0.1.0"},
+        ) as cr_http,
+    ):
         openalex = OpenAlexClient(client=oa_http, api_key=api_key)
         crossref = CrossrefClient(client=cr_http, email=email)
 

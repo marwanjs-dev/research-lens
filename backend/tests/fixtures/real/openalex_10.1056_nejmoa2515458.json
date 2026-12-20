@@ -1,0 +1,2527 @@
+{
+  "provenance": {
+    "source": "OpenAlex API",
+    "doi": "10.1056/nejmoa2515458",
+    "url": "https://api.openalex.org/works/doi:10.1056/nejmoa2515458",
+    "select": "id,doi,display_name,publication_year,publication_date,type,cited_by_count,authorships,topics,primary_location",
+    "retrieved_at": "2026-12-20T13:18:26+00:00",
+    "omitted_fields": []
+  },
+  "record": {
+    "id": "https://openalex.org/W4417078037",
+    "doi": "https://doi.org/10.1056/nejmoa2515458",
+    "display_name": "Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia",
+    "publication_year": 2025,
+    "publication_date": "2025-12-06",
+    "type": "article",
+    "cited_by_count": 107,
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5085633786",
+          "display_name": "Othman Al‐Sawaf",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9895-0570",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9895-0570"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Othman Al-Sawaf",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0001-9895-0570",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5080647455",
+          "display_name": "Janina Stumpf",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Janina Stumpf",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5100440833",
+          "display_name": "Can Zhang",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3040-6402",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3040-6402"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Can Zhang",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5007833627",
+          "display_name": "Florian Simon",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-2700-3717",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-2700-3717"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Florian Simon",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5054008156",
+          "display_name": "Francesc Bosch",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9241-2886",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9241-2886"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210127641",
+            "display_name": "Vall d'Hebron Hospital Universitari",
+            "ror": "https://ror.org/03ba28x55",
+            "country_code": "ES",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I157913058",
+              "https://openalex.org/I4210127641",
+              "https://openalex.org/I4210153292"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4387155398",
+            "display_name": "Vall d'Hebron Institute of Oncology",
+            "ror": "https://ror.org/054xx3904",
+            "country_code": "ES",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4387153040",
+              "https://openalex.org/I4387155398"
+            ]
+          }
+        ],
+        "countries": [
+          "ES"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Francesc Bosch",
+        "raw_affiliation_strings": [
+          "Department of Hematology, University Hospital Vall d’Hebron, Vall d’Hebron Institute of Oncology (VHIO), Barcelona"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Hematology, University Hospital Vall d’Hebron, Vall d’Hebron Institute of Oncology (VHIO), Barcelona",
+            "institution_ids": [
+              "https://openalex.org/I4210127641",
+              "https://openalex.org/I4387155398"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5023982304",
+          "display_name": "Emadoldin Feyzi",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210104358",
+            "display_name": "St Olav's University Hospital",
+            "ror": "https://ror.org/01a4hbq44",
+            "country_code": "NO",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210104358"
+            ]
+          }
+        ],
+        "countries": [
+          "NO"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Emadoldin Feyzi",
+        "raw_affiliation_strings": [
+          "St. Olavs University Hospital, Department of Hematology, Trondheim, Norway"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "St. Olavs University Hospital, Department of Hematology, Trondheim, Norway",
+            "institution_ids": [
+              "https://openalex.org/I4210104358"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5087770514",
+          "display_name": "Paolo Ghia",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3750-7342",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3750-7342"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I154387261",
+            "display_name": "Vita-Salute San Raffaele University",
+            "ror": "https://ror.org/01gmqr298",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I154387261"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210133214",
+            "display_name": "IRCCS Ospedale San Raffaele",
+            "ror": "https://ror.org/039zxt351",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210133214",
+              "https://openalex.org/I4210153126"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Paolo Ghia",
+        "raw_affiliation_strings": [
+          "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan",
+          "School of Medicine, Università Vita Salute San Raffaele, Milan"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan",
+            "institution_ids": [
+              "https://openalex.org/I4210133214"
+            ]
+          },
+          {
+            "raw_affiliation_string": "School of Medicine, Università Vita Salute San Raffaele, Milan",
+            "institution_ids": [
+              "https://openalex.org/I154387261"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5109125166",
+          "display_name": "Michael Gregor",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210119500",
+            "display_name": "Luzerner Kantonsspital",
+            "ror": "https://ror.org/02zk3am42",
+            "country_code": "CH",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210119500"
+            ]
+          }
+        ],
+        "countries": [
+          "CH"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Michael Gregor",
+        "raw_affiliation_strings": [
+          "Cantonal Hospital of Lucerne, Lucerne, Switzerland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Cantonal Hospital of Lucerne, Lucerne, Switzerland",
+            "institution_ids": [
+              "https://openalex.org/I4210119500"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5064164625",
+          "display_name": "Arnon Philip Kater",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3190-1891",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3190-1891"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2802928900",
+            "display_name": "Amsterdam UMC Location University of Amsterdam",
+            "ror": "https://ror.org/03t4gr691",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2802928900",
+              "https://openalex.org/I4210151833"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210145518",
+            "display_name": "Hovon",
+            "ror": "https://ror.org/056kpdx27",
+            "country_code": "NL",
+            "type": "other",
+            "lineage": [
+              "https://openalex.org/I4210145518"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210151833",
+            "display_name": "Amsterdam UMC",
+            "ror": "https://ror.org/05grdyy37",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210151833"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4387152927",
+            "display_name": "Cancer Center Amsterdam",
+            "ror": "https://ror.org/0286p1c86",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4387152927"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I887064364",
+            "display_name": "University of Amsterdam",
+            "ror": "https://ror.org/04dkp9463",
+            "country_code": "NL",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I887064364"
+            ]
+          }
+        ],
+        "countries": [
+          "NL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Arnon P. Kater",
+        "raw_affiliation_strings": [
+          "Department of Hematology, Cancer Center Amsterdam, Hemato-Oncology Foundation for Adults Netherlands (HOVON), Amsterdam University Medical Centers, University of Amsterdam, Amsterdam"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Hematology, Cancer Center Amsterdam, Hemato-Oncology Foundation for Adults Netherlands (HOVON), Amsterdam University Medical Centers, University of Amsterdam, Amsterdam",
+            "institution_ids": [
+              "https://openalex.org/I2802928900",
+              "https://openalex.org/I4210145518",
+              "https://openalex.org/I4210151833",
+              "https://openalex.org/I4387152927",
+              "https://openalex.org/I887064364"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5020419523",
+          "display_name": "Vesa Lindström",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-5724-9120",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-5724-9120"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I133731052",
+            "display_name": "University of Helsinki",
+            "ror": "https://ror.org/040af2s02",
+            "country_code": "FI",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I133731052"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2800394112",
+            "display_name": "Helsinki University Hospital",
+            "ror": "https://ror.org/02e8hzf44",
+            "country_code": "FI",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2800394112",
+              "https://openalex.org/I4210166427"
+            ]
+          }
+        ],
+        "countries": [
+          "FI"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Vesa Lindström",
+        "raw_affiliation_strings": [
+          "Department of Hematology, Comprehensive Cancer Center, Helsinki University Hospital and University of Helsinki, Helsinki"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Hematology, Comprehensive Cancer Center, Helsinki University Hospital and University of Helsinki, Helsinki",
+            "institution_ids": [
+              "https://openalex.org/I133731052",
+              "https://openalex.org/I2800394112"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5025276852",
+          "display_name": "Mattias Mattsson",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9510-8801",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9510-8801"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1342360035",
+            "display_name": "Uppsala University Hospital",
+            "ror": "https://ror.org/01apvbh93",
+            "country_code": "SE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I1342360035"
+            ]
+          }
+        ],
+        "countries": [
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Mattias Mattsson",
+        "raw_affiliation_strings": [
+          "Uppsala University Hospital, Uppsala, Sweden"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Uppsala University Hospital, Uppsala, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I1342360035"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5057884204",
+          "display_name": "Carsten Utoft Niemann",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9880-5242",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9880-5242"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2802567020",
+            "display_name": "Copenhagen University Hospital",
+            "ror": "https://ror.org/05bpbnx46",
+            "country_code": "DK",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2802567020"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2802709434",
+            "display_name": "Rigshospitalet",
+            "ror": "https://ror.org/03mchdq19",
+            "country_code": "DK",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2802567020",
+              "https://openalex.org/I2802709434",
+              "https://openalex.org/I4210145385"
+            ]
+          }
+        ],
+        "countries": [
+          "DK"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Carsten U. Niemann",
+        "raw_affiliation_strings": [
+          "Danish Cancer Institute, Copenhagen",
+          "Rigshospitalet, Copenhagen University Hospital, Copenhagen"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Danish Cancer Institute, Copenhagen",
+            "institution_ids": []
+          },
+          {
+            "raw_affiliation_string": "Rigshospitalet, Copenhagen University Hospital, Copenhagen",
+            "institution_ids": [
+              "https://openalex.org/I2802567020",
+              "https://openalex.org/I2802709434"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5027978059",
+          "display_name": "Philipp Bernhard Staber",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-6729-7708",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-6729-7708"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I76134821",
+            "display_name": "Medical University of Vienna",
+            "ror": "https://ror.org/05n3x4p02",
+            "country_code": "AT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I76134821"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I91712215",
+            "display_name": "Saarland University",
+            "ror": "https://ror.org/01jdpyv68",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ],
+        "countries": [
+          "AT",
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Philipp B. Staber",
+        "raw_affiliation_strings": [
+          "Medical University Vienna, Vienna, Austria",
+          "Saarland University Medical School, Saarland, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Medical University Vienna, Vienna, Austria",
+            "institution_ids": [
+              "https://openalex.org/I76134821"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Saarland University Medical School, Saarland, Germany",
+            "institution_ids": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5025358969",
+          "display_name": "Tamar Tadmor",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3435-8612",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3435-8612"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I174306211",
+            "display_name": "Technion – Israel Institute of Technology",
+            "ror": "https://ror.org/03qryx823",
+            "country_code": "IL",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I174306211"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210113309",
+            "display_name": "Bnai Zion Medical Center",
+            "ror": "https://ror.org/01yvj7247",
+            "country_code": "IL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210113309"
+            ]
+          }
+        ],
+        "countries": [
+          "IL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Tamar Tadmor",
+        "raw_affiliation_strings": [
+          "Bnai Zion Medical Center, Technion, Haifa, Israel",
+          "Ruth and Bruce Rappaport Faculty of Medicine, Technion, Haifa, Israel"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Bnai Zion Medical Center, Technion, Haifa, Israel",
+            "institution_ids": [
+              "https://openalex.org/I174306211",
+              "https://openalex.org/I4210113309"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Ruth and Bruce Rappaport Faculty of Medicine, Technion, Haifa, Israel",
+            "institution_ids": [
+              "https://openalex.org/I174306211"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5077471584",
+          "display_name": "Patrick D. Thornton",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-5126-9590",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-5126-9590"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2801846703",
+            "display_name": "Beaumont Hospital",
+            "ror": "https://ror.org/043mzjj67",
+            "country_code": "IE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2801846703"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210103332",
+            "display_name": "Cancer Trials Ireland",
+            "ror": "https://ror.org/01dpkyq75",
+            "country_code": "IE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4210103332"
+            ]
+          }
+        ],
+        "countries": [
+          "IE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Patrick Thornton",
+        "raw_affiliation_strings": [
+          "Cancer Clinical Trials and Research Unit, Cancer Trials Ireland, Beaumont Hospital, Dublin"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Cancer Clinical Trials and Research Unit, Cancer Trials Ireland, Beaumont Hospital, Dublin",
+            "institution_ids": [
+              "https://openalex.org/I2801846703",
+              "https://openalex.org/I4210103332"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5018804552",
+          "display_name": "Clemens‐Martin Wendtner",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2866-2260",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2866-2260"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I8204097",
+            "display_name": "Ludwig-Maximilians-Universität München",
+            "ror": "https://ror.org/05591te55",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I8204097"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Clemens-Martin Wendtner",
+        "raw_affiliation_strings": [
+          "Ludwig-Maximilians University (LMU), Medical Clinic III, Munich, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Ludwig-Maximilians University (LMU), Medical Clinic III, Munich, Germany",
+            "institution_ids": [
+              "https://openalex.org/I8204097"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5069303553",
+          "display_name": "Ann M. Janssens",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-1812-412X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-1812-412X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2800231306",
+            "display_name": "Universitair Ziekenhuis Leuven",
+            "ror": "https://ror.org/0424bsv16",
+            "country_code": "BE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2800231306"
+            ]
+          }
+        ],
+        "countries": [
+          "BE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Ann Janssens",
+        "raw_affiliation_strings": [
+          "Universitaire Ziekenhuizen Leuven, Leuven, Belgium"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Universitaire Ziekenhuizen Leuven, Leuven, Belgium",
+            "institution_ids": [
+              "https://openalex.org/I2800231306"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5033414675",
+          "display_name": "Thomas Noesslinger",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210101126",
+            "display_name": "Hanusch Hospital",
+            "ror": "https://ror.org/0163qhr63",
+            "country_code": "AT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210101126"
+            ]
+          }
+        ],
+        "countries": [
+          "AT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Thomas Noesslinger",
+        "raw_affiliation_strings": [
+          "Hanusch Krankenhaus, Vienna"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Hanusch Krankenhaus, Vienna",
+            "institution_ids": [
+              "https://openalex.org/I4210101126"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5042213373",
+          "display_name": "Jan‐Paul Bohn",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-2066-7377",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-2066-7377"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I143397708",
+            "display_name": "Innsbruck Medical University",
+            "ror": "https://ror.org/03pt86f80",
+            "country_code": "AT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I143397708"
+            ]
+          }
+        ],
+        "countries": [
+          "AT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Jan-Paul Bohn",
+        "raw_affiliation_strings": [
+          "Medical University of Innsbruck, Department of Hematology and Oncology, Innsbruck, Austria"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Medical University of Innsbruck, Department of Hematology and Oncology, Innsbruck, Austria",
+            "institution_ids": [
+              "https://openalex.org/I143397708"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5011876375",
+          "display_name": "Caspar da Cunha‐Bang",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7800-3098",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7800-3098"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2802567020",
+            "display_name": "Copenhagen University Hospital",
+            "ror": "https://ror.org/05bpbnx46",
+            "country_code": "DK",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2802567020"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2802709434",
+            "display_name": "Rigshospitalet",
+            "ror": "https://ror.org/03mchdq19",
+            "country_code": "DK",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2802567020",
+              "https://openalex.org/I2802709434",
+              "https://openalex.org/I4210145385"
+            ]
+          }
+        ],
+        "countries": [
+          "DK"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Caspar da Cunha-Bang",
+        "raw_affiliation_strings": [
+          "Rigshospitalet, Copenhagen University Hospital, Copenhagen"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Rigshospitalet, Copenhagen University Hospital, Copenhagen",
+            "institution_ids": [
+              "https://openalex.org/I2802567020",
+              "https://openalex.org/I2802709434"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5103180399",
+          "display_name": "Christian Bo Poulsen",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9980-8736",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9980-8736",
+            "https://orcid.org/0000-0002-1361-543X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210087803",
+            "display_name": "Zealand University Hospital",
+            "ror": "https://ror.org/00363z010",
+            "country_code": "DK",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799668677",
+              "https://openalex.org/I2802567020",
+              "https://openalex.org/I4210087803"
+            ]
+          }
+        ],
+        "countries": [
+          "DK"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Christian B. Poulsen",
+        "raw_affiliation_strings": [
+          "Zealand University Hospital, Roskilde, Denmark"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Zealand University Hospital, Roskilde, Denmark",
+            "institution_ids": [
+              "https://openalex.org/I4210087803"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5078997459",
+          "display_name": "Juha Ranti",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-5198-2847",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-5198-2847"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2801970007",
+            "display_name": "Turku University Hospital",
+            "ror": "https://ror.org/05dbzj528",
+            "country_code": "FI",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2801970007",
+              "https://openalex.org/I4210127022"
+            ]
+          }
+        ],
+        "countries": [
+          "FI"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Juha Ranti",
+        "raw_affiliation_strings": [
+          "Turku University Hospital, Turku, Finland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Turku University Hospital, Turku, Finland",
+            "institution_ids": [
+              "https://openalex.org/I2801970007"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5048469868",
+          "display_name": "Thomas Illmer",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Thomas Illmer",
+        "raw_affiliation_strings": [
+          "Berufsausüebungsgemeinschaft, Gokos, Dresden, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Berufsausüebungsgemeinschaft, Gokos, Dresden, Germany",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5059057504",
+          "display_name": "Björn Schöttker",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Bjoern Schoettker",
+        "raw_affiliation_strings": [
+          "Hämatologisch-Onkologische Schwerpunktpraxis, Wuerzburg, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Hämatologisch-Onkologische Schwerpunktpraxis, Wuerzburg, Germany",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5020466742",
+          "display_name": "Sebastian Böttcher",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3603-761X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3603-761X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210136182",
+            "display_name": "Universitätsmedizin Rostock",
+            "ror": "https://ror.org/04dm1cm79",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210136182"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Sebastian Böttcher",
+        "raw_affiliation_strings": [
+          "Clinic III (Hematology, Oncology, and Palliative Medicine), Rostock University Medical Center, Rostock, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Clinic III (Hematology, Oncology, and Palliative Medicine), Rostock University Medical Center, Rostock, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210136182"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5112361819",
+          "display_name": "Tobias Gaska",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0004-6816-3567",
+          "observed_orcids": [
+            "https://orcid.org/0009-0004-6816-3567"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210132028",
+            "display_name": "Brüderkrankenhaus St. Josef Paderborn",
+            "ror": "https://ror.org/02mwnke68",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210132028"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Tobias Gaska",
+        "raw_affiliation_strings": [
+          "Bruederkrankenhaus Paderborn, Paderborn, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Bruederkrankenhaus Paderborn, Paderborn, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210132028"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5079949206",
+          "display_name": "Elisabeth Vandenberghe",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7731-9437",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7731-9437"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Elisabeth Vandenberghe",
+        "raw_affiliation_strings": [
+          "Trinity St. James Cancer Institute, Dublin"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Trinity St. James Cancer Institute, Dublin",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5059876373",
+          "display_name": "Ruth M Clifford",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0003-8727-2550",
+          "observed_orcids": [
+            "https://orcid.org/0009-0003-8727-2550"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2802992464",
+            "display_name": "University Hospital Limerick",
+            "ror": "https://ror.org/04y3ze847",
+            "country_code": "IE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2800263200",
+              "https://openalex.org/I2802992464",
+              "https://openalex.org/I37076085",
+              "https://openalex.org/I4210136517"
+            ]
+          }
+        ],
+        "countries": [
+          "IE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Ruth Clifford",
+        "raw_affiliation_strings": [
+          "University Hospital Limerick, Limerick, Ireland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "University Hospital Limerick, Limerick, Ireland",
+            "institution_ids": [
+              "https://openalex.org/I2802992464"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5046837534",
+          "display_name": "Ohad Benjamini",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-1123-3339",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-1123-3339"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2799810450",
+            "display_name": "Sheba Medical Center",
+            "ror": "https://ror.org/020rzx487",
+            "country_code": "IL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799810450"
+            ]
+          }
+        ],
+        "countries": [
+          "IL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Ohad Benjamini",
+        "raw_affiliation_strings": [
+          "Chaim Sheba Medical Center, Ramat Gan, Israel"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Chaim Sheba Medical Center, Ramat Gan, Israel",
+            "institution_ids": [
+              "https://openalex.org/I2799810450"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5068303286",
+          "display_name": "Anna Maria Frustaci",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2587-7901",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2587-7901"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210094195",
+            "display_name": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+            "ror": "https://ror.org/00htrxv69",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210094195"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Anna Maria Frustaci",
+        "raw_affiliation_strings": [
+          "ASST Grande Ospedale Metropolitano Niguarda, Milan"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "ASST Grande Ospedale Metropolitano Niguarda, Milan",
+            "institution_ids": [
+              "https://openalex.org/I4210094195"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5031095551",
+          "display_name": "Lydia Scarfò",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-0844-0989",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-0844-0989"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I154387261",
+            "display_name": "Vita-Salute San Raffaele University",
+            "ror": "https://ror.org/01gmqr298",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I154387261"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210133214",
+            "display_name": "IRCCS Ospedale San Raffaele",
+            "ror": "https://ror.org/039zxt351",
+            "country_code": "IT",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210133214",
+              "https://openalex.org/I4210153126"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Lydia Scarfò",
+        "raw_affiliation_strings": [
+          "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan",
+          "School of Medicine, Università Vita Salute San Raffaele, Milan"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan",
+            "institution_ids": [
+              "https://openalex.org/I4210133214"
+            ]
+          },
+          {
+            "raw_affiliation_string": "School of Medicine, Università Vita Salute San Raffaele, Milan",
+            "institution_ids": [
+              "https://openalex.org/I154387261"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5084332214",
+          "display_name": "Paolo Sportoletti",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-5630-9862",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-5630-9862"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I27483092",
+            "display_name": "University of Perugia",
+            "ror": "https://ror.org/00x27da85",
+            "country_code": "IT",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I27483092"
+            ]
+          }
+        ],
+        "countries": [
+          "IT"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Paolo Sportoletti",
+        "raw_affiliation_strings": [
+          "Department of Medicine and Surgery, Institute of Hematology and Center for Hemato-Oncology Research (CREO), University of Perugia, Santa Maria della Misericordia Hospital, Perugia, Italy"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Medicine and Surgery, Institute of Hematology and Center for Hemato-Oncology Research (CREO), University of Perugia, Santa Maria della Misericordia Hospital, Perugia, Italy",
+            "institution_ids": [
+              "https://openalex.org/I27483092"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5049534109",
+          "display_name": "John Schreurs",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0005-7588-0991",
+          "observed_orcids": [
+            "https://orcid.org/0009-0005-7588-0991"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210110920",
+            "display_name": "Martini Ziekenhuis",
+            "ror": "https://ror.org/017b69w10",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210110920"
+            ]
+          }
+        ],
+        "countries": [
+          "NL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "John Schreurs",
+        "raw_affiliation_strings": [
+          "Martini Ziekenhuis, Groningen, the Netherlands"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Martini Ziekenhuis, Groningen, the Netherlands",
+            "institution_ids": [
+              "https://openalex.org/I4210110920"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5004217461",
+          "display_name": "Mark‐David Levin",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2139-3547",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2139-3547"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210091119",
+            "display_name": "Albert Schweitzer Ziekenhuis",
+            "ror": "https://ror.org/00e8ykd54",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210091119"
+            ]
+          }
+        ],
+        "countries": [
+          "NL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Mark-David Levin",
+        "raw_affiliation_strings": [
+          "Albert Schweitzer Ziekenhuis, Dordrecht, the Netherlands"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Albert Schweitzer Ziekenhuis, Dordrecht, the Netherlands",
+            "institution_ids": [
+              "https://openalex.org/I4210091119"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5071156978",
+          "display_name": "Hanneke M. Straaten",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [
+          "NL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Hanneke van der Straaten",
+        "raw_affiliation_strings": [
+          "Ziekenhuis St Jansdal, Harderwijk, the Netherlands"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Ziekenhuis St Jansdal, Harderwijk, the Netherlands",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5042948757",
+          "display_name": "Marjolein van der Klift",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3333-1327",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3333-1327"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210105981",
+            "display_name": "Amphia Ziekenhuis",
+            "ror": "https://ror.org/01g21pa45",
+            "country_code": "NL",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210105981"
+            ]
+          }
+        ],
+        "countries": [
+          "NL"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Marjolein van der Klift",
+        "raw_affiliation_strings": [
+          "Amphia Ziekenhuis, Breda, the Netherlands"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Amphia Ziekenhuis, Breda, the Netherlands",
+            "institution_ids": [
+              "https://openalex.org/I4210105981"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5071348206",
+          "display_name": "Hoa Thi Tuyet Tran",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6318-3356",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6318-3356"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2800192669",
+            "display_name": "Akershus University Hospital",
+            "ror": "https://ror.org/0331wat71",
+            "country_code": "NO",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2800192669"
+            ]
+          }
+        ],
+        "countries": [
+          "NO"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Hoa Tran",
+        "raw_affiliation_strings": [
+          "Akershus University Hospital, Oslo"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Akershus University Hospital, Oslo",
+            "institution_ids": [
+              "https://openalex.org/I2800192669"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5082366310",
+          "display_name": "Javier de la Serna",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3904-1101",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3904-1101"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210101691",
+            "display_name": "Hospital Universitario 12 De Octubre",
+            "ror": "https://ror.org/00qyh5r35",
+            "country_code": "ES",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210101691",
+              "https://openalex.org/I4210139293"
+            ]
+          }
+        ],
+        "countries": [
+          "ES"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Javier de la Serna",
+        "raw_affiliation_strings": [
+          "Hospital Universitario 12 de Octubre, Madrid"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Hospital Universitario 12 de Octubre, Madrid",
+            "institution_ids": [
+              "https://openalex.org/I4210101691"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5008703895",
+          "display_name": "Javier Loscertales",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-3561-3758",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-3561-3758"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210130498",
+            "display_name": "Hospital Universitario de La Princesa",
+            "ror": "https://ror.org/03cg5md32",
+            "country_code": "ES",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210130498",
+              "https://openalex.org/I4210139293"
+            ]
+          }
+        ],
+        "countries": [
+          "ES"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Javier Loscertales",
+        "raw_affiliation_strings": [
+          "Hospital Universitario La Princesa, Madrid"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Hospital Universitario La Princesa, Madrid",
+            "institution_ids": [
+              "https://openalex.org/I4210130498"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5085206140",
+          "display_name": "Oscar Lindblad",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210137844",
+            "display_name": "Skåne University Hospital",
+            "ror": "https://ror.org/02z31g829",
+            "country_code": "SE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210137844"
+            ]
+          }
+        ],
+        "countries": [
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Oscar Lindblad",
+        "raw_affiliation_strings": [
+          "Skane University Hospital, Lund, Sweden"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Skane University Hospital, Lund, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I4210137844"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5046927330",
+          "display_name": "Anna Bergendahl Sandstedt",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210151885",
+            "display_name": "Linköping University Hospital",
+            "ror": "https://ror.org/05h1aye87",
+            "country_code": "SE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210151885"
+            ]
+          }
+        ],
+        "countries": [
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Anna Bergendahl Sandstedt",
+        "raw_affiliation_strings": [
+          "University Hospital Linköping, Linköping, Sweden"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "University Hospital Linköping, Linköping, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I4210151885"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5022000387",
+          "display_name": "Jeroen Simon Goede",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-7054-0174",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-7054-0174",
+            "https://orcid.org/0000-0003-1464-0423"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210099681",
+            "display_name": "Kantonsspital Winterthur",
+            "ror": "https://ror.org/014gb2s11",
+            "country_code": "CH",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210099681"
+            ]
+          }
+        ],
+        "countries": [
+          "CH"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Jeroen Goede",
+        "raw_affiliation_strings": [
+          "KS Winterthur, Winterthur, Switzerland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "KS Winterthur, Winterthur, Switzerland",
+            "institution_ids": [
+              "https://openalex.org/I4210099681"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5153074661",
+          "display_name": "Michael Baumann",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2799884508",
+            "display_name": "Kantonsspital St. Gallen",
+            "ror": "https://ror.org/00gpmb873",
+            "country_code": "CH",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2799884508"
+            ]
+          }
+        ],
+        "countries": [
+          "CH"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Michael Baumann",
+        "raw_affiliation_strings": [
+          "HOCH Health Ostschweiz, Kantonsspital St. Gallen, St. Gallen, Switzerland"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "HOCH Health Ostschweiz, Kantonsspital St. Gallen, St. Gallen, Switzerland",
+            "institution_ids": [
+              "https://openalex.org/I2799884508"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5070519285",
+          "display_name": "Anna Maria Fink",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0002-9903-283X",
+          "observed_orcids": [
+            "https://orcid.org/0009-0002-9903-283X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Anna Maria Fink",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5061682665",
+          "display_name": "Kirsten Fischer",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0006-6169-9152",
+          "observed_orcids": [
+            "https://orcid.org/0009-0006-6169-9152"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Kirsten Fischer",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5071552171",
+          "display_name": "Matthias Ritgen",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-0957-3804",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-0957-3804"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210112713",
+            "display_name": "University Hospital Schleswig-Holstein",
+            "ror": "https://ror.org/01tvm6f46",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210112713"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Matthias Ritgen",
+        "raw_affiliation_strings": [
+          "Universitaetsklinikum Schleswig-Holstein, Medizinische Klinik II, Kiel, Germany"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-0957-3804",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Universitaetsklinikum Schleswig-Holstein, Medizinische Klinik II, Kiel, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210112713"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5110647307",
+          "display_name": "Karl‐Anton Kreuzer",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Karl-Anton Kreuzer",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5088105442",
+          "display_name": "Christof Schneider",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9719-7345",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9719-7345"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I196349391",
+            "display_name": "Universität Ulm",
+            "ror": "https://ror.org/032000t02",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Christof Schneider",
+        "raw_affiliation_strings": [
+          "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany",
+            "institution_ids": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5025985392",
+          "display_name": "Eugen Tausch",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-9503-1226",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-9503-1226"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I196349391",
+            "display_name": "Universität Ulm",
+            "ror": "https://ror.org/032000t02",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Eugen Tausch",
+        "raw_affiliation_strings": [
+          "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany",
+            "institution_ids": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5019866348",
+          "display_name": "Stephan Stilgenbauer",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6830-9296",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6830-9296"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I196349391",
+            "display_name": "Universität Ulm",
+            "ror": "https://ror.org/032000t02",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Stephan Stilgenbauer",
+        "raw_affiliation_strings": [
+          "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany",
+            "institution_ids": [
+              "https://openalex.org/I196349391"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5067592137",
+          "display_name": "Sandra Robrecht",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-8848-6655",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-8848-6655"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Sandra Robrecht",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5088826331",
+          "display_name": "Barbara F. Eichhorst",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9990-6918",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9990-6918"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Barbara Eichhorst",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5076077834",
+          "display_name": "Michael J. Hallek",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7425-4455",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7425-4455"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210153755",
+            "display_name": "University Hospital Cologne",
+            "ror": "https://ror.org/05mxhda18",
+            "country_code": "DE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Michael Hallek",
+        "raw_affiliation_strings": [
+          "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany",
+            "institution_ids": [
+              "https://openalex.org/I4210153755"
+            ]
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "https://openalex.org/T11157",
+        "display_name": "Chronic Lymphocytic Leukemia Research",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2720",
+          "display_name": "Hematology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10185",
+        "display_name": "Lymphoma Diagnosis and Treatment",
+        "score": 0.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2734",
+          "display_name": "Pathology and Forensic Medicine"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10950",
+        "display_name": "Acute Lymphoblastic Leukemia research",
+        "score": 0.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2720",
+          "display_name": "Hematology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      }
+    ],
+    "primary_location": {
+      "id": "doi:10.1056/nejmoa2515458",
+      "doi": "https://doi.org/10.1056/nejmoa2515458",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1056/nejmoa2515458",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S62468778",
+        "display_name": "New England Journal of Medicine",
+        "issn_l": "0028-4793",
+        "issn": [
+          "0028-4793",
+          "0096-6762",
+          "1533-4406",
+          "2163-2928",
+          "2163-2952",
+          "2331-4710"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-a",
+          "doyens",
+          "jufo-3",
+          "ki-jl-3",
+          "medline",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1",
+          "vabb-shw",
+          "xinrui-top"
+        ],
+        "host_organization": "https://openalex.org/P4310320239",
+        "host_organization_name": "Massachusetts Medical Society",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310320239"
+        ],
+        "host_organization_lineage_names": [
+          "Massachusetts Medical Society"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "New England Journal of Medicine",
+      "raw_type": "journal-article"
+    }
+  }
+}

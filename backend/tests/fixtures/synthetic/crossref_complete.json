@@ -1,0 +1,11 @@
+{
+  "DOI": "10.5555/Synthetic.Example-1",
+  "type": "journal-article",
+  "title": ["Entropy-regularised Schrödinger bridges"],
+  "subtitle": ["A naïve survey"],
+  "container-title": ["Journal of Synthetic Examples"],
+  "published": {"date-parts": [[2023, 12, 20]]},
+  "published-online": {"date-parts": [[2023, 12, 20]]},
+  "published-print": {"date-parts": [[2024, 2]]},
+  "issued": {"date-parts": [[2023]]}
+}

@@ -1,0 +1,453 @@
+{
+  "provenance": {
+    "source": "Crossref REST API",
+    "doi": "10.1038/s41746-025-01583-5",
+    "url": "https://api.crossref.org/works/10.1038%2Fs41746-025-01583-5",
+    "retrieved_at": "2026-12-20T13:18:30+00:00",
+    "omitted_fields": [
+      "reference"
+    ]
+  },
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ],
+      "date-time": "2026-12-16T14:24:39Z",
+      "timestamp": 1797431079231,
+      "version": "4.11.3"
+    },
+    "reference-count": 98,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2025-05-10T00:00:00Z",
+          "timestamp": 1746835200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              5,
+              10
+            ]
+          ],
+          "date-time": "2025-05-10T00:00:00Z",
+          "timestamp": 1746835200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100013278",
+        "name": "EU Joint Programme – Neurodegenerative Disease Research",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "01ED2401"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01ED2401"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100013278",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100013278",
+        "name": "EU Joint Programme – Neurodegenerative Disease Research",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "01ED2401"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01ED2401"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100013278",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100013278",
+        "name": "EU Joint Programme – Neurodegenerative Disease Research",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "01ED2401"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01ED2401"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100013278",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100013278",
+        "name": "EU Joint Programme – Neurodegenerative Disease Research",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "01ED2401"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01ED2401"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100013278",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100013278",
+        "name": "EU Joint Programme – Neurodegenerative Disease Research",
+        "doi-asserted-by": "crossref",
+        "award": [
+          "01ED2401"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "01ED2401"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/100013278",
+            "id-type": "DOI",
+            "asserted-by": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "NIH/NIA",
+        "award": [
+          "1R01AG084017-01A1"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "1R01AG084017-01A1"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "npj Digit. Med."
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Characterizing subtle cognitive changes in preclinical Alzheimer’s disease (AD) is difficult using traditional neuropsychological assessments. Remote and unsupervised digital assessments can improve scalability, measurement reliability, and ecological validity, enabling the capture of subtle changes. We evaluate such tools for use in preclinical AD, or cognitively unimpaired individuals with abnormal levels of AD pathology. We screened 1904 reports for studies remotely assessing cognition in preclinical AD samples. Twenty-three tools were identified, and their usability, reliability, and validity, including construct and criterion validity based on in-person neuropsychological and Aβ/tau measures, was reported. We present a necessary update to a rapidly evolving field, following our previous review (Öhman et al., 2021) and address open questions of feasibility and reliability of remote testing in older adults. Future applications of such tools are discussed, including longitudinal monitoring of cognition, scalable case finding, and individualized prognostics in both clinical trials and healthcare contexts.</jats:p>",
+    "DOI": "10.1038/s41746-025-01583-5",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          10
+        ]
+      ],
+      "date-time": "2025-05-10T08:51:51Z",
+      "timestamp": 1746867111000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 83,
+    "title": [
+      "A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease"
+    ],
+    "prefix": "10.1038",
+    "volume": "8",
+    "author": [
+      {
+        "given": "Sarah E.",
+        "family": "Polk",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fredrik",
+        "family": "Öhman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jason",
+        "family": "Hassenstab",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexandra",
+        "family": "König",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kathryn V.",
+        "family": "Papp",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Schöll",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Berron",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          10
+        ]
+      ]
+    },
+    "container-title": [
+      "npj Digital Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41746-025-01583-5.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41746-025-01583-5",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41746-025-01583-5.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          10
+        ]
+      ],
+      "date-time": "2025-05-10T10:08:17Z",
+      "timestamp": 1746871697000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41746-025-01583-5"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          10
+        ]
+      ]
+    },
+    "references-count": 98,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "1583"
+    ],
+    "URL": "https://doi.org/10.1038/s41746-025-01583-5",
+    "relation": {
+      "has-preprint": [
+        {
+          "id-type": "doi",
+          "id": "10.1101/2024.09.25.24314349",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "ISSN": [
+      "2398-6352"
+    ],
+    "issn-type": [
+      {
+        "value": "2398-6352",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "25 September 2024",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "25 March 2025",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "10 May 2025",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "SEP and FÖ declare no competing interests. JH is a paid consultant for Eisai, AlzPath, Prothena. AK is an employee of ki:elements. KVP has served as a paid consultant for Novoic, Prothena, and Biogen and is on the advisory board for Cogstate. MS has served on advisory boards for Roche and Novo Nordisk, received speaker honoraria from Bioarctic, Eisai, Genentech, Lilly, Novo Nordisk and Roche and receives research support (to the institution) from Alzpath, Bioarctic, Novo Nordisk and Roche (outside scope of submitted work); he is a co-founder and shareholder of Centile Bioscience and serves as Associate Editor with\n                      Alzheimer’s Research & Therapy\n                      . DB is co-founder and shareholder of neotiv GmbH.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "266"
+  }
+}

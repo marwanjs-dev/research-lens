@@ -1,0 +1,1096 @@
+{
+  "provenance": {
+    "source": "Crossref REST API",
+    "doi": "10.1056/nejmoa2515458",
+    "url": "https://api.crossref.org/works/10.1056%2Fnejmoa2515458",
+    "retrieved_at": "2026-12-20T13:18:25+00:00",
+    "omitted_fields": [
+      "reference"
+    ]
+  },
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ],
+      "date-time": "2026-12-18T07:29:26Z",
+      "timestamp": 1797578966064,
+      "version": "4.11.3"
+    },
+    "reference-count": 30,
+    "publisher": "Massachusetts Medical Society",
+    "issue": "11",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              12
+            ]
+          ],
+          "date-time": "2026-03-12T00:00:00Z",
+          "timestamp": 1773273600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/100006483",
+        "name": "AbbVie",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100006483",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001659",
+        "name": "Deutsche Forschungsgemeinschaft",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "524342988"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "524342988"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100001659",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100005565",
+        "name": "Janssen Pharmaceutica",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100005565",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/100004337",
+        "name": "Roche",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/100004337",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "N Engl J Med"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1056/nejmoa2515458",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          6
+        ]
+      ],
+      "date-time": "2025-12-06T13:30:07Z",
+      "timestamp": 1765027807000
+    },
+    "page": "1084-1096",
+    "source": "Crossref",
+    "is-referenced-by-count": 86,
+    "title": [
+      "Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia"
+    ],
+    "prefix": "10.1056",
+    "volume": "394",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-9895-0570",
+        "authenticated-orcid": false,
+        "given": "Othman",
+        "family": "Al-Sawaf",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Janina",
+        "family": "Stumpf",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Can",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Florian",
+        "family": "Simon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Francesc",
+        "family": "Bosch",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Hematology, University Hospital Vall d’Hebron, Vall d’Hebron Institute of Oncology (VHIO), Barcelona"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emadoldin",
+        "family": "Feyzi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "St. Olavs University Hospital, Department of Hematology, Trondheim, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paolo",
+        "family": "Ghia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Medicine, Università Vita Salute San Raffaele, Milan"
+          },
+          {
+            "name": "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Gregor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Cantonal Hospital of Lucerne, Lucerne, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Arnon P.",
+        "family": "Kater",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Hematology, Cancer Center Amsterdam, Hemato-Oncology Foundation for Adults Netherlands (HOVON), Amsterdam University Medical Centers, University of Amsterdam, Amsterdam"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vesa",
+        "family": "Lindström",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Hematology, Comprehensive Cancer Center, Helsinki University Hospital and University of Helsinki, Helsinki"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mattias",
+        "family": "Mattsson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Uppsala University Hospital, Uppsala, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carsten U.",
+        "family": "Niemann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Rigshospitalet, Copenhagen University Hospital, Copenhagen"
+          },
+          {
+            "name": "Danish Cancer Institute, Copenhagen"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Philipp B.",
+        "family": "Staber",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Medical University Vienna, Vienna, Austria"
+          },
+          {
+            "name": "Saarland University Medical School, Saarland, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tamar",
+        "family": "Tadmor",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bnai Zion Medical Center, Technion, Haifa, Israel"
+          },
+          {
+            "name": "Ruth and Bruce Rappaport Faculty of Medicine, Technion, Haifa, Israel"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Patrick",
+        "family": "Thornton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Cancer Clinical Trials and Research Unit, Cancer Trials Ireland, Beaumont Hospital, Dublin"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Clemens-Martin",
+        "family": "Wendtner",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ludwig-Maximilians University (LMU), Medical Clinic III, Munich, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ann",
+        "family": "Janssens",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Universitaire Ziekenhuizen Leuven, Leuven, Belgium"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Noesslinger",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hanusch Krankenhaus, Vienna"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jan-Paul",
+        "family": "Bohn",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Medical University of Innsbruck, Department of Hematology and Oncology, Innsbruck, Austria"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Caspar",
+        "family": "da Cunha-Bang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Rigshospitalet, Copenhagen University Hospital, Copenhagen"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christian B.",
+        "family": "Poulsen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Zealand University Hospital, Roskilde, Denmark"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Juha",
+        "family": "Ranti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Turku University Hospital, Turku, Finland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Thomas",
+        "family": "Illmer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Berufsausüebungsgemeinschaft, Gokos, Dresden, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bjoern",
+        "family": "Schoettker",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hämatologisch-Onkologische Schwerpunktpraxis, Wuerzburg, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sebastian",
+        "family": "Böttcher",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Clinic III (Hematology, Oncology, and Palliative Medicine), Rostock University Medical Center, Rostock, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tobias",
+        "family": "Gaska",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bruederkrankenhaus Paderborn, Paderborn, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elisabeth",
+        "family": "Vandenberghe",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Trinity St. James Cancer Institute, Dublin"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ruth",
+        "family": "Clifford",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Hospital Limerick, Limerick, Ireland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ohad",
+        "family": "Benjamini",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chaim Sheba Medical Center, Ramat Gan, Israel"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna Maria",
+        "family": "Frustaci",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "ASST Grande Ospedale Metropolitano Niguarda, Milan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lydia",
+        "family": "Scarfò",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Medicine, Università Vita Salute San Raffaele, Milan"
+          },
+          {
+            "name": "Comprehensive Cancer Center, IRCCS Ospedale San Raffaele, Milan"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Paolo",
+        "family": "Sportoletti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine and Surgery, Institute of Hematology and Center for Hemato-Oncology Research (CREO), University of Perugia, Santa Maria della Misericordia Hospital, Perugia, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "John",
+        "family": "Schreurs",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Martini Ziekenhuis, Groningen, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark-David",
+        "family": "Levin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Albert Schweitzer Ziekenhuis, Dordrecht, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hanneke",
+        "family": "van der Straaten",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ziekenhuis St Jansdal, Harderwijk, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marjolein",
+        "family": "van der Klift",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Amphia Ziekenhuis, Breda, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hoa",
+        "family": "Tran",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Akershus University Hospital, Oslo"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Javier",
+        "family": "de la Serna",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hospital Universitario 12 de Octubre, Madrid"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Javier",
+        "family": "Loscertales",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Hospital Universitario La Princesa, Madrid"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Oscar",
+        "family": "Lindblad",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Skane University Hospital, Lund, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna",
+        "family": "Bergendahl Sandstedt",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "University Hospital Linköping, Linköping, Sweden"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeroen",
+        "family": "Goede",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "KS Winterthur, Winterthur, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Baumann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "HOCH Health Ostschweiz, Kantonsspital St. Gallen, St. Gallen, Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anna Maria",
+        "family": "Fink",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kirsten",
+        "family": "Fischer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0957-3804",
+        "authenticated-orcid": false,
+        "given": "Matthias",
+        "family": "Ritgen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Universitaetsklinikum Schleswig-Holstein, Medizinische Klinik II, Kiel, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Karl-Anton",
+        "family": "Kreuzer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christof",
+        "family": "Schneider",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eugen",
+        "family": "Tausch",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephan",
+        "family": "Stilgenbauer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Division of CLL, Department of Internal Medicine III, Ulm University, Ulm, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sandra",
+        "family": "Robrecht",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Barbara",
+        "family": "Eichhorst",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michael",
+        "family": "Hallek",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department I of Internal Medicine, Center of Integrated Oncology Aachen Bonn Cologne Düsseldorf, University Hospital of Cologne, Cologne, Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "150",
+    "container-title": [
+      "New England Journal of Medicine"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://www.nejm.org/doi/pdf/10.1056/NEJMoa2515458",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          11
+        ]
+      ],
+      "date-time": "2026-03-11T21:00:30Z",
+      "timestamp": 1773262830000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://www.nejm.org/doi/10.1056/NEJMoa2515458"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          12
+        ]
+      ]
+    },
+    "references-count": 30,
+    "journal-issue": {
+      "issue": "11",
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1056/NEJMoa2515458"
+    ],
+    "URL": "https://doi.org/10.1056/nejmoa2515458",
+    "relation": {},
+    "ISSN": [
+      "0028-4793",
+      "1533-4406"
+    ],
+    "issn-type": [
+      {
+        "value": "0028-4793",
+        "type": "print"
+      },
+      {
+        "value": "1533-4406",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          12
+        ]
+      ]
+    }
+  }
+}

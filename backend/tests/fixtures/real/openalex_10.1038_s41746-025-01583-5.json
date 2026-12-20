@@ -1,0 +1,667 @@
+{
+  "provenance": {
+    "source": "OpenAlex API",
+    "doi": "10.1038/s41746-025-01583-5",
+    "url": "https://api.openalex.org/works/doi:10.1038/s41746-025-01583-5",
+    "select": "id,doi,display_name,publication_year,publication_date,type,cited_by_count,authorships,topics,primary_location",
+    "retrieved_at": "2026-12-20T13:18:30+00:00",
+    "omitted_fields": []
+  },
+  "record": {
+    "id": "https://openalex.org/W4410259030",
+    "doi": "https://doi.org/10.1038/s41746-025-01583-5",
+    "display_name": "A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease",
+    "publication_year": 2025,
+    "publication_date": "2025-05-10",
+    "type": "article",
+    "cited_by_count": 115,
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5026755624",
+          "display_name": "Sarah E. Polk",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-3862-8333",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-3862-8333"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2801533059",
+            "display_name": "German Center for Neurodegenerative Diseases",
+            "ror": "https://ror.org/043j0f473",
+            "country_code": "DE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I1305996414",
+              "https://openalex.org/I2801533059",
+              "https://openalex.org/I4405256427"
+            ]
+          }
+        ],
+        "countries": [
+          "DE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "Sarah E. Polk",
+        "raw_affiliation_strings": [
+          "Clinical Cognitive Neuroscience, German Center for Neurodegenerative Diseases (DZNE), Magdeburg, Germany. sarah.polk@dzne.de"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Clinical Cognitive Neuroscience, German Center for Neurodegenerative Diseases (DZNE), Magdeburg, Germany. sarah.polk@dzne.de",
+            "institution_ids": [
+              "https://openalex.org/I2801533059"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5068672602",
+          "display_name": "Fredrik Öhman",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-6872-4481",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-6872-4481"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2801112325",
+            "display_name": "Sahlgrenska University Hospital",
+            "ror": "https://ror.org/04vgqjj36",
+            "country_code": "SE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2801112325"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210095705",
+            "display_name": "Region Västra Götaland",
+            "ror": "https://ror.org/00a4x6777",
+            "country_code": "SE",
+            "type": "government",
+            "lineage": [
+              "https://openalex.org/I4210095705"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4405272501",
+            "display_name": "Wallenberg Centre for Molecular and Translational Medicine",
+            "ror": "https://ror.org/048rhnt15",
+            "country_code": "SE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4405272501"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I881427289",
+            "display_name": "University of Gothenburg",
+            "ror": "https://ror.org/01tm6cn81",
+            "country_code": "SE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I881427289"
+            ]
+          }
+        ],
+        "countries": [
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Fredrik Öhman",
+        "raw_affiliation_strings": [
+          "Department of Psychiatry and Neurochemistry, Institute of Neuroscience and Physiology, University of Gothenburg, Gothenburg, Sweden",
+          "Region Västra Götaland, Sahlgrenska University Hospital, Department of Neuropsychiatry, Gothenburg, Sweden",
+          "Wallenberg Centre for Molecular and Translational Medicine, University of Gothenburg, Gothenburg, Sweden"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Psychiatry and Neurochemistry, Institute of Neuroscience and Physiology, University of Gothenburg, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I881427289"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Region Västra Götaland, Sahlgrenska University Hospital, Department of Neuropsychiatry, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I2801112325",
+              "https://openalex.org/I4210095705"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Wallenberg Centre for Molecular and Translational Medicine, University of Gothenburg, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I4405272501",
+              "https://openalex.org/I881427289"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5062159344",
+          "display_name": "Jason J. Hassenstab",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7802-3371",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7802-3371"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I204465549",
+            "display_name": "Washington University in St. Louis",
+            "ror": "https://ror.org/01yc7t268",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I204465549"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Jason Hassenstab",
+        "raw_affiliation_strings": [
+          "Department of Neurology, Washington University in St. Louis School of Medicine, St. Louis, MO, USA",
+          "Department of Psychological & Brain Sciences, Washington University in St. Louis, St. Louis, MO, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Department of Neurology, Washington University in St. Louis School of Medicine, St. Louis, MO, USA",
+            "institution_ids": [
+              "https://openalex.org/I204465549"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Department of Psychological & Brain Sciences, Washington University in St. Louis, St. Louis, MO, USA",
+            "institution_ids": [
+              "https://openalex.org/I204465549"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5048756832",
+          "display_name": "Alexandra König",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-9960-9657",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-9960-9657"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I201841394",
+            "display_name": "Université Côte d'Azur",
+            "ror": "https://ror.org/019tgvf94",
+            "country_code": "FR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I201841394"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I3018988418",
+            "display_name": "Centre Hospitalier Universitaire de Nice",
+            "ror": "https://ror.org/05qsjq305",
+            "country_code": "FR",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I3018988418"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210144177",
+            "display_name": "Cognition Behaviour Technology",
+            "ror": "https://ror.org/04d9wv909",
+            "country_code": "FR",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I1326498283",
+              "https://openalex.org/I201841394",
+              "https://openalex.org/I4210144177"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I91712215",
+            "display_name": "Saarland University",
+            "ror": "https://ror.org/01jdpyv68",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ],
+        "countries": [
+          "DE",
+          "FR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Alexandra König",
+        "raw_affiliation_strings": [
+          "Cognition Behaviour Technology (CoBTek) Lab, University Côte d'Azur, Nice, France",
+          "Université Côte d'Azur, Centre Hospitalier et Universitaire, Clinique Gériatrique du Cerveau et du Mouvement, Centre Mémoire de Ressources et de Recherche, Nice, France",
+          "ki:elements UG, Saarbrücken, Germany"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Cognition Behaviour Technology (CoBTek) Lab, University Côte d'Azur, Nice, France",
+            "institution_ids": [
+              "https://openalex.org/I201841394",
+              "https://openalex.org/I4210144177"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Université Côte d'Azur, Centre Hospitalier et Universitaire, Clinique Gériatrique du Cerveau et du Mouvement, Centre Mémoire de Ressources et de Recherche, Nice, France",
+            "institution_ids": [
+              "https://openalex.org/I201841394",
+              "https://openalex.org/I3018988418"
+            ]
+          },
+          {
+            "raw_affiliation_string": "ki:elements UG, Saarbrücken, Germany",
+            "institution_ids": [
+              "https://openalex.org/I91712215"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5070766714",
+          "display_name": "Kathryn V. Papp",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-1687-4370",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-1687-4370"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I136199984",
+            "display_name": "Harvard University",
+            "ror": "https://ror.org/03vek6s52",
+            "country_code": "US",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I136199984"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I48633490",
+            "display_name": "Mass General Brigham",
+            "ror": "https://ror.org/04py2rh25",
+            "country_code": "US",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I48633490"
+            ]
+          }
+        ],
+        "countries": [
+          "US"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Kathryn V. Papp",
+        "raw_affiliation_strings": [
+          "Mass General Brigham, Department of Neurology, Harvard Medical School, Boston, MA, USA"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Mass General Brigham, Department of Neurology, Harvard Medical School, Boston, MA, USA",
+            "institution_ids": [
+              "https://openalex.org/I136199984",
+              "https://openalex.org/I48633490"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5075964502",
+          "display_name": "Michael Schöll",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-7800-1781",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-7800-1781"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2801112325",
+            "display_name": "Sahlgrenska University Hospital",
+            "ror": "https://ror.org/04vgqjj36",
+            "country_code": "SE",
+            "type": "healthcare",
+            "lineage": [
+              "https://openalex.org/I2801112325"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210095705",
+            "display_name": "Region Västra Götaland",
+            "ror": "https://ror.org/00a4x6777",
+            "country_code": "SE",
+            "type": "government",
+            "lineage": [
+              "https://openalex.org/I4210095705"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4405260083",
+            "display_name": "UCL Queen Square Institute of Neurology",
+            "ror": "https://ror.org/0370htr03",
+            "country_code": "GB",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I124357947",
+              "https://openalex.org/I4405260083",
+              "https://openalex.org/I45129253"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4405272501",
+            "display_name": "Wallenberg Centre for Molecular and Translational Medicine",
+            "ror": "https://ror.org/048rhnt15",
+            "country_code": "SE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I4405272501"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I45129253",
+            "display_name": "University College London",
+            "ror": "https://ror.org/02jx3x895",
+            "country_code": "GB",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I124357947",
+              "https://openalex.org/I45129253"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I881427289",
+            "display_name": "University of Gothenburg",
+            "ror": "https://ror.org/01tm6cn81",
+            "country_code": "SE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I881427289"
+            ]
+          }
+        ],
+        "countries": [
+          "GB",
+          "SE"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Michael Schöll",
+        "raw_affiliation_strings": [
+          "Dementia Research Centre, Department of Neurodegenerative Disease, UCL Queen Square Institute of Neurology, University College London, London, UK",
+          "Department of Psychiatry and Neurochemistry, Institute of Neuroscience and Physiology, University of Gothenburg, Gothenburg, Sweden",
+          "Region Västra Götaland, Sahlgrenska University Hospital, Department of Neuropsychiatry, Gothenburg, Sweden",
+          "Wallenberg Centre for Molecular and Translational Medicine, University of Gothenburg, Gothenburg, Sweden"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Dementia Research Centre, Department of Neurodegenerative Disease, UCL Queen Square Institute of Neurology, University College London, London, UK",
+            "institution_ids": [
+              "https://openalex.org/I4405260083",
+              "https://openalex.org/I45129253"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Department of Psychiatry and Neurochemistry, Institute of Neuroscience and Physiology, University of Gothenburg, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I881427289"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Region Västra Götaland, Sahlgrenska University Hospital, Department of Neuropsychiatry, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I2801112325",
+              "https://openalex.org/I4210095705"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Wallenberg Centre for Molecular and Translational Medicine, University of Gothenburg, Gothenburg, Sweden",
+            "institution_ids": [
+              "https://openalex.org/I4405272501",
+              "https://openalex.org/I881427289"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5023509155",
+          "display_name": "David Berron",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-1558-1883",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-1558-1883"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I187531555",
+            "display_name": "Lund University",
+            "ror": "https://ror.org/012a77v79",
+            "country_code": "SE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I187531555"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I2801533059",
+            "display_name": "German Center for Neurodegenerative Diseases",
+            "ror": "https://ror.org/043j0f473",
+            "country_code": "DE",
+            "type": "facility",
+            "lineage": [
+              "https://openalex.org/I1305996414",
+              "https://openalex.org/I2801533059",
+              "https://openalex.org/I4405256427"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I4210126587",
+            "display_name": "Center for Behavioral Brain Sciences",
+            "ror": "https://ror.org/03d1zwe41",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I4210126587",
+              "https://openalex.org/I95793202"
+            ]
+          },
+          {
+            "id": "https://openalex.org/I95793202",
+            "display_name": "Otto-von-Guericke-Universität Magdeburg",
+            "ror": "https://ror.org/00ggpsq73",
+            "country_code": "DE",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I95793202"
+            ]
+          }
+        ],
+        "countries": [
+          "DE",
+          "SE"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [],
+        "raw_author_name": "David Berron",
+        "raw_affiliation_strings": [
+          "Center for Behavioral Brain Sciences, Otto-von-Guericke University Magdeburg, Magdeburg, Germany. david.berron@dzne.de",
+          "Clinical Cognitive Neuroscience, German Center for Neurodegenerative Diseases (DZNE), Magdeburg, Germany. david.berron@dzne.de",
+          "Clinical Memory Research Unit, Department of Clinical Sciences, Lund University, Lund, Sweden. david.berron@dzne.de"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Center for Behavioral Brain Sciences, Otto-von-Guericke University Magdeburg, Magdeburg, Germany. david.berron@dzne.de",
+            "institution_ids": [
+              "https://openalex.org/I4210126587",
+              "https://openalex.org/I95793202"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Clinical Cognitive Neuroscience, German Center for Neurodegenerative Diseases (DZNE), Magdeburg, Germany. david.berron@dzne.de",
+            "institution_ids": [
+              "https://openalex.org/I2801533059"
+            ]
+          },
+          {
+            "raw_affiliation_string": "Clinical Memory Research Unit, Department of Clinical Sciences, Lund University, Lund, Sweden. david.berron@dzne.de",
+            "institution_ids": [
+              "https://openalex.org/I187531555"
+            ]
+          }
+        ]
+      }
+    ],
+    "topics": [
+      {
+        "id": "https://openalex.org/T10009",
+        "display_name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9878000020980835,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2738",
+          "display_name": "Psychiatry and Mental health"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T14434",
+        "display_name": "Neuropsychological Assessment of Executive Functions",
+        "score": 0.002899999963119626,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3203",
+          "display_name": "Clinical Psychology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/32",
+          "display_name": "Psychology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T12848",
+        "display_name": "Psychological Testing and Assessment",
+        "score": 0.00139999995008111,
+        "subfield": {
+          "id": "https://openalex.org/subfields/3202",
+          "display_name": "Applied Psychology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/32",
+          "display_name": "Psychology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/2",
+          "display_name": "Social Sciences"
+        }
+      }
+    ],
+    "primary_location": {
+      "id": "doi:10.1038/s41746-025-01583-5",
+      "doi": "https://doi.org/10.1038/s41746-025-01583-5",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1038/s41746-025-01583-5",
+      "pdf_url": "https://www.nature.com/articles/s41746-025-01583-5.pdf",
+      "source": {
+        "id": "https://openalex.org/S4210195431",
+        "display_name": "npj Digital Medicine",
+        "issn_l": "2398-6352",
+        "issn": [
+          "2398-6352"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "cwts-core",
+          "doaj",
+          "dongbi-b",
+          "doyens",
+          "jufo-2",
+          "ki-jl-1",
+          "norway-1",
+          "oarl",
+          "poland-20",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310319908",
+        "host_organization_name": "Nature Portfolio",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319908",
+          "https://openalex.org/P4310319965"
+        ],
+        "host_organization_lineage_names": [
+          "Nature Portfolio",
+          "Springer Nature"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "npj Digital Medicine",
+      "raw_type": "journal-article"
+    }
+  }
+}
