@@ -5,3 +5,4 @@
 .search-results{display:grid;gap:6px;max-height:180px;overflow:auto;margin-top:10px}
 .search-results button{text-align:left;font-size:12px}
 .search-results button.chosen{background:#e5f4ed!important;border-color:#519c81!important}
+.onboarding-hint{margin:-16px 0 28px;color:#647a72;font-size:13px}
