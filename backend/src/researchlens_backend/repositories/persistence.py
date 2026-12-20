@@ -43,7 +43,8 @@ def store_batch(
     appeared earlier in the batch is counted as a duplicate and skipped.
 
     If the database fails part-way, the run is marked "partially_completed"
-    (or "failed" when nothing was stored). Records stored before the failure
+    (or "failed" when nothing was stored); the records that were not stored
+    are counted as persistence failures. Records stored before the failure
     stay stored; repeating the batch later is safe because storing is
     idempotent. If even the run itself cannot be written, the database error
     is raised.
@@ -87,7 +88,14 @@ def store_batch(
             run.run_id,
             IngestionCounters(
                 retrieved=len(records) + invalid,
+                normalized=len(records),
                 processed=len(stored),
+                persistence_failures=len(
+                    {record.publication.openalex_id for record in records}
+                    - stored.keys()
+                )
+                if error
+                else 0,
                 duplicates=len(duplicate_ids),
                 invalid=invalid,
                 identity_conflicts=len(involved),

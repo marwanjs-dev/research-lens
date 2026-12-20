@@ -165,8 +165,26 @@ MongoDB timeouts and pool size can be set with
 `RESEARCHLENS_MONGODB_CONNECT_TIMEOUT_MS` and
 `RESEARCHLENS_MONGODB_MAX_POOL_SIZE`; the defaults are sensible.
 
+## Ingestion
+
+`IngestionService` runs the whole workflow for one institution, a range of
+publication years and a record limit: resolve the institution in OpenAlex,
+retrieve its works page by page, look each DOI up in Crossref, reconcile,
+check quality, store, and report. With the Compose stack running:
+
+    docker compose exec backend /app/.venv/bin/python -m researchlens_backend.cli search "Saarland University"
+    docker compose exec backend /app/.venv/bin/python -m researchlens_backend.cli ingest --institution-id I91712215 --from-year 2025 --limit 20
+
+A run ends as `completed`, `partially_completed` (something was stored but a
+source or the database failed part-way, or a Crossref lookup failed) or
+`failed` (nothing stored). Running the same ingestion again never creates
+duplicates. Request retries are bounded by `RESEARCHLENS_HTTP_MAX_ATTEMPTS`.
+
 ## Documentation
 
+- [Milestone report: ingestion orchestration](docs/milestone-ingestion-orchestration.md),
+  with the status rules, every counter's definition, live results for 140
+  retrieved records and the mutation experiments.
 - [Milestone report: MongoDB repositories and idempotent persistence](docs/milestone-mongodb-persistence.md),
   with the document design, indexes, the identity and deduplication policy,
   the idempotency and golden dataset results, the defect experiments and an

@@ -1,3 +1,12 @@
+"""Bounded retries for the external scholarly APIs.
+
+A request is repeated only for failures that may pass on their own: HTTP 429
+and 5xx, timeouts and network errors. Anything else (401, 403, 404, a
+malformed response) fails immediately. The number of attempts comes from
+``RESEARCHLENS_HTTP_MAX_ATTEMPTS``; after the last attempt the original
+exception is raised unchanged.
+"""
+
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 
@@ -10,7 +19,11 @@ from tenacity import (
     wait_random_exponential,
 )
 
+from researchlens_backend.core.config import settings
+
 RETRYABLE_STATUS_CODES = frozenset({429, 500, 502, 503, 504})
+# A server may ask for a very long pause; never wait longer than this.
+MAX_WAIT_SECONDS = 60.0
 
 _exponential_backoff = wait_random_exponential(
     multiplier=1,
@@ -18,15 +31,11 @@ _exponential_backoff = wait_random_exponential(
 )
 
 
-def _is_retryable_status_error(exc: BaseException) -> bool:
-    return (
-        isinstance(exc, httpx.HTTPStatusError)
-        and exc.response.status_code in RETRYABLE_STATUS_CODES
-    )
-
-
-def _is_retryable_crossref_error(exc: BaseException) -> bool:
-    return _is_retryable_status_error(exc) or isinstance(
+def is_retryable(exc: BaseException) -> bool:
+    """Whether repeating the request could succeed."""
+    if isinstance(exc, httpx.HTTPStatusError):
+        return exc.response.status_code in RETRYABLE_STATUS_CODES
+    return isinstance(
         exc,
         (
             httpx.TimeoutException,
@@ -36,7 +45,8 @@ def _is_retryable_crossref_error(exc: BaseException) -> bool:
     )
 
 
-def _retry_wait(retry_state: RetryCallState) -> float:
+def retry_wait(retry_state: RetryCallState) -> float:
+    """Exponential backoff, extended to honour a Retry-After header."""
     delay = _exponential_backoff(retry_state)
 
     if retry_state.outcome is None:
@@ -66,20 +76,16 @@ def _retry_wait(retry_state: RetryCallState) -> float:
         except (ValueError, TypeError, OverflowError):
             return delay
 
-    return max(delay, seconds)
+    return min(max(delay, seconds), MAX_WAIT_SECONDS)
 
 
-OPENALEX_RETRY = retry(
-    stop=stop_after_attempt(3),
-    wait=_exponential_backoff,
-    retry=retry_if_exception(_is_retryable_status_error),
+SOURCE_RETRY = retry(
+    stop=stop_after_attempt(settings.http_max_attempts),
+    wait=retry_wait,
+    retry=retry_if_exception(is_retryable),
     reraise=True,
 )
 
-# Shared by the Crossref and PubMed clients: both may answer 429 with Retry-After.
-CROSSREF_RETRY = retry(
-    stop=stop_after_attempt(3),
-    wait=_retry_wait,
-    retry=retry_if_exception(_is_retryable_crossref_error),
-    reraise=True,
-)
+# One policy for every source; the separate names are kept for the clients.
+OPENALEX_RETRY = SOURCE_RETRY
+CROSSREF_RETRY = SOURCE_RETRY

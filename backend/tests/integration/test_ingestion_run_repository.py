@@ -95,7 +95,8 @@ def test_successful_completion(runs: IngestionRunRepository) -> None:
     run = runs.mark_completed(run_id)
 
     assert run.status == "completed"
-    assert run.completed_at == datetime(2026, 1, 1, 0, 1, tzinfo=UTC)
+    assert run.heartbeat_at == datetime(2026, 1, 1, 0, 1, tzinfo=UTC)
+    assert run.completed_at == datetime(2026, 1, 1, 0, 2, tzinfo=UTC)
     assert run.error is None
     assert run.counters.processed == 3
     assert runs.get(run_id) == run

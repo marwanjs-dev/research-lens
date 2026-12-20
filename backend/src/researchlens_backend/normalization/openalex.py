@@ -202,6 +202,25 @@ def _read_institutions(
     return tuple(institutions)
 
 
+def normalize_openalex_institution(raw: object) -> Institution:
+    """Convert an OpenAlex institution record into the canonical model.
+
+    Raises:
+        NormalizationError: If the record is not an object or has no valid ID.
+    """
+    record = require_mapping(raw, "OpenAlex institution")
+    issues: list[DataIssue] = []
+    openalex_id = read_identifier(record, "id", issues, "id", _institution_id)
+    if openalex_id is None:
+        raise NormalizationError("OpenAlex institution has no valid ID")
+    return Institution(
+        openalex_id=openalex_id,
+        name=read_text(record, "display_name", issues, "display_name"),
+        ror=read_identifier(record, "ror", issues, "ror", normalize_ror),
+        country_code=_read_country(record, issues, "country_code"),
+    )
+
+
 def _read_country(
     entry: Mapping[str, object], issues: list[DataIssue], field: str
 ) -> str | None:

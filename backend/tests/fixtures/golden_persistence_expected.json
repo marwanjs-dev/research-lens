@@ -28,28 +28,28 @@
   "runs": [
     {
       "why": "20 new records. The two work IDs sharing one DOI are both stored and both flagged.",
-      "retrieved": 20, "processed": 20, "inserted": 20, "updated": 0, "unchanged": 0,
-      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+      "retrieved": 20, "normalized": 20, "processed": 20, "inserted": 20, "updated": 0, "unchanged": 0,
+      "duplicates": 0, "invalid": 0, "persistence_failures": 0, "identity_conflicts": 2, "stored_after": 20
     },
     {
       "why": "Identical records again: nothing is inserted or changed.",
-      "retrieved": 20, "processed": 20, "inserted": 0, "updated": 0, "unchanged": 20,
-      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+      "retrieved": 20, "normalized": 20, "processed": 20, "inserted": 0, "updated": 0, "unchanged": 20,
+      "duplicates": 0, "invalid": 0, "persistence_failures": 0, "identity_conflicts": 2, "stored_after": 20
     },
     {
       "why": "Seven records gained citations; the other thirteen are untouched.",
-      "retrieved": 20, "processed": 20, "inserted": 0, "updated": 7, "unchanged": 13,
-      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+      "retrieved": 20, "normalized": 20, "processed": 20, "inserted": 0, "updated": 7, "unchanged": 13,
+      "duplicates": 0, "invalid": 0, "persistence_failures": 0, "identity_conflicts": 2, "stored_after": 20
     },
     {
       "why": "A second institution ingests three publications it shares with Saarland: no new publications, three new associations.",
-      "retrieved": 3, "processed": 3, "inserted": 0, "updated": 3, "unchanged": 0,
-      "duplicates": 0, "invalid": 0, "identity_conflicts": 0, "stored_after": 20
+      "retrieved": 3, "normalized": 3, "processed": 3, "inserted": 0, "updated": 3, "unchanged": 0,
+      "duplicates": 0, "invalid": 0, "persistence_failures": 0, "identity_conflicts": 0, "stored_after": 20
     },
     {
       "why": "Three known records, one of them twice, plus one record without an OpenAlex ID. The repeated record gains a duplicate_openalex_id quality issue (one update); the second copy is skipped; the record without an ID is rejected.",
-      "retrieved": 5, "processed": 3, "inserted": 0, "updated": 1, "unchanged": 2,
-      "duplicates": 1, "invalid": 1, "identity_conflicts": 0, "stored_after": 20
+      "retrieved": 5, "normalized": 4, "processed": 3, "inserted": 0, "updated": 1, "unchanged": 2,
+      "duplicates": 1, "invalid": 1, "persistence_failures": 0, "identity_conflicts": 0, "stored_after": 20
     }
   ]
 }

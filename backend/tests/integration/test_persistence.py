@@ -81,8 +81,12 @@ def test_five_ingestions_produce_the_expected_counts(
         assert run.completed_at is not None
         counters = run.counters
         assert counters.retrieved == (
-            counters.processed + counters.duplicates + counters.invalid
+            counters.processed
+            + counters.duplicates
+            + counters.invalid
+            + counters.persistence_failures
         )
+        assert counters.normalized == counters.retrieved - counters.invalid
         assert counters.processed == (
             counters.inserted + counters.updated + counters.unchanged
         )
@@ -374,7 +378,7 @@ def test_batch_counts_duplicates_invalid_records_and_source_failures(
 
     assert run.status == "completed"
     assert run.counters == IngestionCounters(
-        retrieved=10, processed=5, inserted=5, duplicates=3, invalid=2
+        retrieved=10, normalized=8, processed=5, inserted=5, duplicates=3, invalid=2
     )
     assert run.duplicate_ids == ("W2", "W2", "W5")
     assert run.source_failures == (failure,)
@@ -424,7 +428,7 @@ def test_database_failure_during_a_batch_is_recorded_and_recoverable(
     assert interrupted.error == "AutoReconnect while storing W3"
     assert interrupted.completed_at is not None
     assert interrupted.counters == IngestionCounters(
-        retrieved=5, processed=2, inserted=2
+        retrieved=5, normalized=5, processed=2, inserted=2, persistence_failures=3
     )
     assert ids(database) == ["W1", "W2"]
     # The driver's message (which may hold connection details) is not kept.
@@ -437,7 +441,7 @@ def test_database_failure_during_a_batch_is_recorded_and_recoverable(
 
     assert repeated.status == "completed"
     assert repeated.counters == IngestionCounters(
-        retrieved=5, processed=5, inserted=3, unchanged=2
+        retrieved=5, normalized=5, processed=5, inserted=3, unchanged=2
     )
     assert ids(database) == ["W1", "W2", "W3", "W4", "W5"]
     statuses = [run.status for run in IngestionRunRepository(database).list_runs()]
@@ -451,7 +455,9 @@ def test_batch_that_stores_nothing_is_failed(
 
     assert run.status == "failed"
     assert run.error == "AutoReconnect while storing W1"
-    assert run.counters == IngestionCounters(retrieved=5)
+    assert run.counters == IngestionCounters(
+        retrieved=5, normalized=5, persistence_failures=5
+    )
     assert PublicationRepository(database).count() == 0
 
 

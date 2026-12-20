@@ -28,6 +28,8 @@ class IngestionScope(CanonicalModel):
 
     institution_id: str | None = None
     year: int | None = None
+    # Last year of a requested range; None means the single year ``year``.
+    to_year: int | None = None
 
 
 def check_publication(
@@ -99,7 +101,13 @@ def check_publication(
             )
 
     if scope is not None:
-        if scope.year is not None and year is not None and year != scope.year:
+        last_year = scope.to_year if scope.to_year is not None else scope.year
+        if (
+            scope.year is not None
+            and last_year is not None
+            and year is not None
+            and not scope.year <= year <= last_year
+        ):
             warn(
                 "publication_year_out_of_scope",
                 "openalex.publication_year",

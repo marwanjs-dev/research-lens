@@ -36,6 +36,13 @@ class Settings(BaseSettings):
     crossref_email: str | None = None
     crossref_timeout: float = 15.0
 
+    # Attempts per external HTTP request, including the first one.
+    http_max_attempts: int = Field(default=3, ge=1, le=10)
+    # Pause between Crossref lookups during ingestion (seconds).
+    crossref_request_delay: float = Field(default=0.1, ge=0)
+    # A run without recorded progress for this long is considered interrupted.
+    ingestion_stale_after_minutes: int = Field(default=15, gt=0)
+
     pubmed_base_url: str = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
     pubmed_timeout: float = 15.0
 

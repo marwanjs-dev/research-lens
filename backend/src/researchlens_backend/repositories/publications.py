@@ -8,6 +8,7 @@ document, so a paper shared by two institutions is still one publication.
 import hashlib
 import json
 import logging
+import re
 from collections.abc import Sequence
 from datetime import datetime
 
@@ -136,7 +137,7 @@ class PublicationRepository:
         if offset < 0:
             raise ValueError("offset must not be negative")
         cursor = (
-            self._collection.find(_query(filters), _WITHOUT_EVIDENCE)
+            self._collection.find(build_query(filters), _WITHOUT_EVIDENCE)
             .sort("_id", 1)
             .skip(offset)
             .limit(limit)
@@ -145,7 +146,7 @@ class PublicationRepository:
 
     def count(self, filters: PublicationFilter | None = None) -> int:
         """How many publications ``list_publications`` would return over all pages."""
-        return self._collection.count_documents(_query(filters))
+        return self._collection.count_documents(build_query(filters))
 
     def get_evidence(self, openalex_id: str) -> PublicationEvidence | None:
         """Source payloads, reconciliation result and change history."""
@@ -328,14 +329,36 @@ class PublicationRepository:
         return found
 
 
-def _query(filters: PublicationFilter | None) -> Document:
+def build_query(filters: PublicationFilter | None) -> Document:
     query: Document = {}
     if filters is None:
         return query
     if filters.institution_id is not None:
         query["institution_ids"] = filters.institution_id
+    years: Document = {}
     if filters.year is not None:
-        query["publication.publication_year"] = filters.year
+        years["$eq"] = filters.year
+    if filters.from_year is not None:
+        years["$gte"] = filters.from_year
+    if filters.to_year is not None:
+        years["$lte"] = filters.to_year
+    if years:
+        query["publication.publication_year"] = years
+    if filters.needs_review is not None:
+        query["reconciliation.needs_review"] = (
+            True if filters.needs_review else {"$ne": True}
+        )
+    if filters.has_identity_conflict is not None:
+        query["identity_conflicts.0"] = {"$exists": filters.has_identity_conflict}
+    if filters.search:
+        doi = normalize_doi(filters.search)
+        if doi is not None:
+            query["publication.doi"] = doi
+        else:
+            query["publication.title"] = {
+                "$regex": re.escape(filters.search.strip()),
+                "$options": "i",
+            }
     if filters.status is not None:
         query["reconciliation.status"] = filters.status
     return query

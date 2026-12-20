@@ -10,6 +10,7 @@ from pymongo.database import Database
 from pymongo.errors import PyMongoError
 
 from researchlens_backend.core.config import settings
+from researchlens_backend.core.logging import configure_logging
 from researchlens_backend.db.indexes import ensure_indexes
 from researchlens_backend.db.mongodb import (
     Document,
@@ -26,9 +27,7 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     """Own the shared HTTP and MongoDB clients for the life of the process."""
-    logging.basicConfig(
-        level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s"
-    )
+    configure_logging()
     with (
         httpx.Client(
             base_url=settings.openalex_base_url,
