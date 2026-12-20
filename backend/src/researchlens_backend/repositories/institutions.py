@@ -43,6 +43,10 @@ class InstitutionRepository:
         document = self._collection.find_one({"_id": openalex_id})
         return None if document is None else _from_document(document)
 
+    def count(self) -> int:
+        """How many institutions ``list_institutions`` returns over all pages."""
+        return self._collection.count_documents({})
+
     def list_institutions(
         self, *, limit: int = 100, offset: int = 0
     ) -> tuple[StoredInstitution, ...]:

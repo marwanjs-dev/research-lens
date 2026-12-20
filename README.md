@@ -6,7 +6,10 @@ validation, analytics, and automated testing.
 
 ## Project status
 
-Under active development.
+The backend is complete for the MVP: ingestion, verification against Crossref,
+storage with evidence, analytics and an HTTP API. A frontend has not been
+built; [docs/frontend-integration.md](docs/frontend-integration.md) describes
+everything it needs.
 
 ## Technology stack
 
@@ -198,7 +201,36 @@ that keep the numbers honest:
 Definitions, hand-calculated golden values and live results:
 [docs/milestone-analytics.md](docs/milestone-analytics.md).
 
+## HTTP API
+
+Start everything with `docker compose up -d --build`; the API listens on
+`http://127.0.0.1:8000`, with interactive documentation at `/docs`.
+
+    curl "http://127.0.0.1:8000/institutions/search?q=Saarland%20University"
+    curl -X POST http://127.0.0.1:8000/ingestions -H "Content-Type: application/json" \
+         -d '{"institution_id":"I91712215","from_year":2024,"limit":10}'
+    curl "http://127.0.0.1:8000/publications?institution_id=I91712215&status=conflict"
+    curl "http://127.0.0.1:8000/analytics/quality?institution_id=I91712215"
+
+| Resource | Endpoints |
+|---|---|
+| Institutions | `GET /institutions/search`, `GET /institutions`, `GET /institutions/{id}` |
+| Ingestion | `POST /ingestions`, `GET /ingestions`, `GET /ingestions/{run_id}` |
+| Publications | `GET /publications`, `GET /publications/{id}`, `GET /publications/{id}/evidence` |
+| Analytics | `GET /analytics/overview`, `/trends`, `/topics`, `/collaboration`, `/quality` |
+| Service | `GET /health`, `GET /ready`, `GET /works` (legacy) |
+
+`POST /ingestions` waits until the run has finished and returns its report;
+read `run.status` to see whether it completed. Errors always have the form
+`{"error": {"code", "message", "details"}}`. There is no authentication: the
+API is intended for local use.
+
 ## Documentation
+
+- [Frontend integration guide](docs/frontend-integration.md): endpoints,
+  parameters, real example responses, error handling,
+- [Interview guide](docs/interview-guide.md),
+- [Milestone report: FastAPI business endpoints](docs/milestone-api.md),
 
 - [Milestone report: research and data quality analytics](docs/milestone-analytics.md),
 - [Milestone report: ingestion orchestration](docs/milestone-ingestion-orchestration.md),

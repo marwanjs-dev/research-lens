@@ -8,6 +8,7 @@ from pymongo import MongoClient
 from pymongo.errors import InvalidOperation
 
 from researchlens_backend import main
+from researchlens_backend.api import dependencies
 from researchlens_backend.core.config import Settings
 from researchlens_backend.db.mongodb import Document, check_mongodb, create_client
 
@@ -36,9 +37,9 @@ def test_lifespan_opens_one_client_ensures_indexes_and_closes_it(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     name = f"researchlens_test_{uuid.uuid4().hex}"
-    monkeypatch.setattr(
-        main, "settings", test_settings.model_copy(update={"mongodb_database": name})
-    )
+    config = test_settings.model_copy(update={"mongodb_database": name})
+    monkeypatch.setattr(main, "settings", config)
+    monkeypatch.setattr(dependencies, "settings", config)
     try:
         with TestClient(main.app) as client:
             shared = main.app.state.mongo_client

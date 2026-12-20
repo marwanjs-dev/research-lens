@@ -43,6 +43,14 @@ class Settings(BaseSettings):
     # A run without recorded progress for this long is considered interrupted.
     ingestion_stale_after_minutes: int = Field(default=15, gt=0)
 
+    # Browser origins allowed to call the API (JSON list in the environment).
+    cors_allowed_origins: list[str] = [
+        "http://localhost:5173",
+        "http://localhost:3000",
+    ]
+    # Largest ingestion one API request may start; it runs synchronously.
+    api_max_ingestion_records: int = Field(default=200, ge=1, le=500)
+
     pubmed_base_url: str = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
     pubmed_timeout: float = 15.0
 
