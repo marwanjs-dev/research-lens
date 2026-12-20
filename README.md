@@ -6,10 +6,10 @@ validation, analytics, and automated testing.
 
 ## Project status
 
-The backend is complete for the MVP: ingestion, verification against Crossref,
-storage with evidence, analytics and an HTTP API. A frontend has not been
-built; [docs/frontend-integration.md](docs/frontend-integration.md) describes
-everything it needs.
+The interview-ready MVP has ingestion, Crossref verification, evidence-backed
+storage, institutional analytics, an HTTP API, and a React frontend. The
+frontend reads the live application database; synthetic fixtures stay in
+the isolated test databases.
 
 ## Technology stack
 
@@ -22,6 +22,38 @@ everything it needs.
 - pytest
 - Ruff
 - mypy
+- React and Vite
+
+## Interview startup
+
+From the repository root, start the existing backend and MongoDB:
+
+    docker compose up -d --build
+
+In a second terminal:
+
+    cd frontend
+    npm ci
+    npm run dev
+
+- Frontend: `http://127.0.0.1:5173/`
+- API: `http://127.0.0.1:8000/`
+- API documentation: `http://127.0.0.1:8000/docs`
+
+The frontend uses Vite's `/api` proxy to the local backend. The backend also
+allows `http://localhost:5173` by CORS. Ingestion waits for the full backend
+run, accepts at most 200 records through the API, and shows the returned
+`run.status`; it does not estimate progress. The original source evidence is
+loaded only after the user requests it.
+
+Read-only demonstration check from `backend/`:
+
+    uv run --env-file ../.env python scripts/smoke_interview.py
+
+This verifies the existing 130 live work records and six runs without
+changing them. For the presentation sequence, see
+[the demo script](docs/demo-script.md) and
+[the interview cheat sheet](docs/interview-cheat-sheet.md).
 
 ## Backend development
 
@@ -230,6 +262,8 @@ API is intended for local use.
 - [Frontend integration guide](docs/frontend-integration.md): endpoints,
   parameters, real example responses, error handling,
 - [Interview guide](docs/interview-guide.md),
+- [Five-minute demonstration script](docs/demo-script.md),
+- [One-page interview cheat sheet](docs/interview-cheat-sheet.md),
 - [Milestone report: FastAPI business endpoints](docs/milestone-api.md),
 
 - [Milestone report: research and data quality analytics](docs/milestone-analytics.md),
