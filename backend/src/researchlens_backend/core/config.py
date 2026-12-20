@@ -28,5 +28,8 @@ class Settings(BaseSettings):
     crossref_email: str | None = None
     crossref_timeout: float = 15.0
 
+    pubmed_base_url: str = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+    pubmed_timeout: float = 15.0
+
 
 settings = Settings()

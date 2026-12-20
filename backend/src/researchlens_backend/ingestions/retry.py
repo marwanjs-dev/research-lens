@@ -76,6 +76,7 @@ OPENALEX_RETRY = retry(
     reraise=True,
 )
 
+# Shared by the Crossref and PubMed clients: both may answer 429 with Retry-After.
 CROSSREF_RETRY = retry(
     stop=stop_after_attempt(3),
     wait=_retry_wait,

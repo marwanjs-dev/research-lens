@@ -33,12 +33,14 @@ def normalize_crossref(raw: object) -> CrossrefMetadata:
 
     return CrossrefMetadata(
         doi=doi,
+        raw_doi=raw_doi if isinstance(raw_doi, str) else None,
         title=_read_first_text(record, "title", issues),
         subtitle=_read_first_text(record, "subtitle", issues),
         published=_read_date(record, "published", issues),
         published_online=_read_date(record, "published-online", issues),
         published_print=_read_date(record, "published-print", issues),
         issued=_read_date(record, "issued", issues),
+        created=_read_date(record, "created", issues),
         issues=tuple(issues),
     )
 

@@ -30,6 +30,7 @@ def test_complete_record(crossref_complete: dict[str, Any]) -> None:
 
     assert metadata == CrossrefMetadata(
         doi="10.5555/synthetic.example-1",
+        raw_doi="10.5555/Synthetic.Example-1",
         title="Entropy-regularised Schrödinger bridges",
         subtitle="A naïve survey",
         published=PartialDate(year=2023, month=12, day=20),
@@ -203,7 +204,9 @@ def test_malformed_dates_become_none_with_evidence(
     ],
 )
 def test_doi_is_normalized(raw_doi: str, expected: str) -> None:
-    assert normalize_crossref({"DOI": raw_doi}) == CrossrefMetadata(doi=expected)
+    assert normalize_crossref({"DOI": raw_doi}) == CrossrefMetadata(
+        doi=expected, raw_doi=raw_doi
+    )
 
 
 @pytest.mark.parametrize("doi", [MISSING, None, "", "  "])
@@ -268,3 +271,22 @@ def test_normalization_is_deterministic_and_does_not_mutate_input(
     assert first == second
     assert hash(first) == hash(second)
     assert crossref_complete == original
+
+
+def test_doi_registration_date_is_kept_apart_from_publication_dates() -> None:
+    record = {
+        "DOI": "10.5555/abc",
+        "created": {
+            "date-parts": [[2025, 12, 6]],
+            "date-time": "2025-12-06T13:30:07Z",
+            "timestamp": 1765027807000,
+        },
+        "published-print": {"date-parts": [[2026, 3, 12]]},
+    }
+
+    metadata = normalize_crossref(record)
+
+    assert metadata.created == PartialDate(year=2025, month=12, day=6)
+    assert metadata.published_print == PartialDate(year=2026, month=3, day=12)
+    assert metadata.published is None
+    assert metadata.published_year is None

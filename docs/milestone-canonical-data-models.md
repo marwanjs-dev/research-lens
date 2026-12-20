@@ -33,7 +33,7 @@ output-encoding defect in the script, not corrupt data.
 | `Topic` | `openalex_id`, `name`, `score`, `subfield`, `field`, `domain` |
 | `Source` | `openalex_id`, `name`, `type`, `issn_l` |
 | `Publication` | `openalex_id`, `doi`, `doi_status`, `raw_doi`, `title`, `publication_year`, `publication_date`, `citation_count`, `publication_type`, `source`, `authors`, `topics`, `issues` |
-| `CrossrefMetadata` | `doi`, `title`, `subtitle`, `published`, `published_online`, `published_print`, `issued`, `issues`; derived `full_title` and `*_year` |
+| `CrossrefMetadata` | `doi`, `raw_doi`, `title`, `subtitle`, `published`, `published_online`, `published_print`, `issued`, `created`, `issues`; derived `full_title` and `*_year` |
 | `PartialDate` | `year`, `month`, `day`; derived `precision`, `to_date()` |
 | `DataIssue` | `field`, `problem`, `raw_value` |
 

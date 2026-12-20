@@ -1,0 +1,28 @@
+{
+  "_about": "Hand-curated expected reconciliation outcomes for the real records in this directory. Written from the classification rules in docs/milestone-reconciliation-engine.md and the evidence in expected_outcomes.json and pubmed_evidence.json, not from the output of the reconciliation code. 'without_evidence' uses only OpenAlex and Crossref; 'with_pubmed' adds the PubMed summary when PubMed has one.",
+  "10.1016/j.physrep.2025.11.001": {
+    "why": "Crossref has only a 2026 print date and PubMed does not index the article, so nothing verifies the 2025 OpenAlex year. The conflict stays unresolved either way.",
+    "without_evidence": {"doi": "equivalent", "title": "match", "publication_year": "conflict", "status": "conflict", "needs_review": true},
+    "with_pubmed": {"doi": "equivalent", "title": "match", "publication_year": "conflict", "status": "conflict", "needs_review": true}
+  },
+  "10.1056/nejmoa2515458": {
+    "why": "PubMed records electronic publication in 2025 and the issue in 2026, which explains the year difference. Without PubMed it is an unresolved conflict.",
+    "without_evidence": {"doi": "equivalent", "title": "match", "publication_year": "conflict", "status": "conflict", "needs_review": true},
+    "with_pubmed": {"doi": "equivalent", "title": "match", "publication_year": "explained_difference", "status": "explained_difference", "needs_review": false}
+  },
+  "10.1001/jama.2025.3833": {
+    "why": "The Crossref subtitle field supplies the rest of the OpenAlex title: the same title in two representations. No external evidence is needed.",
+    "without_evidence": {"doi": "equivalent", "title": "equivalent", "publication_year": "match", "status": "equivalent", "needs_review": false},
+    "with_pubmed": {"doi": "equivalent", "title": "equivalent", "publication_year": "match", "status": "equivalent", "needs_review": false}
+  },
+  "10.1016/j.jacc.2025.07.049": {
+    "why": "Crossref has no subtitle at all. The OpenAlex title continues after a colon, which only suggests a subtitle; PubMed's title confirms it.",
+    "without_evidence": {"doi": "equivalent", "title": "conflict", "publication_year": "match", "status": "conflict", "needs_review": true},
+    "with_pubmed": {"doi": "equivalent", "title": "explained_difference", "publication_year": "match", "status": "explained_difference", "needs_review": false}
+  },
+  "10.1038/s41746-025-01583-5": {
+    "why": "Title and year are identical in both sources.",
+    "without_evidence": {"doi": "equivalent", "title": "match", "publication_year": "match", "status": "match", "needs_review": false},
+    "with_pubmed": {"doi": "equivalent", "title": "match", "publication_year": "match", "status": "match", "needs_review": false}
+  }
+}

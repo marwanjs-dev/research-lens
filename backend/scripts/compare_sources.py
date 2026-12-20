@@ -1,31 +1,50 @@
-"""Compare a small sample of OpenAlex works with Crossref metadata."""
+"""Reconcile a small sample of OpenAlex works against Crossref.
+
+This script only acquires records and prints results. Every comparison rule
+lives in researchlens_backend.reconciliation.
+
+Run from the backend directory:
+
+    uv run --env-file ../.env python scripts/compare_sources.py
+"""
 
 import io
 import os
 import sys
-from collections import Counter
+from collections.abc import Sequence
 from itertools import islice
 from time import sleep
-from typing import Literal
 
 import httpx
 
 from researchlens_backend.ingestions.crossref import CrossrefClient
 from researchlens_backend.ingestions.openalex import OpenAlexClient
-from researchlens_backend.models import Publication
+from researchlens_backend.ingestions.pubmed import PubMedClient
+from researchlens_backend.models import (
+    CrossrefMetadata,
+    ExternalEvidence,
+    SourceRetrieval,
+)
 from researchlens_backend.normalization import (
     NormalizationError,
     normalize_crossref,
     normalize_openalex,
+    normalize_pubmed,
 )
+from researchlens_backend.reconciliation import (
+    IngestionScope,
+    QualityReport,
+    ReconciliationResult,
+    build_quality_report,
+    flag_duplicates,
+    reconcile_publication,
+)
+from researchlens_backend.reconciliation.models import CLASSIFICATIONS
 
 INSTITUTION_ID = "I91712215"  # Saarland University
 YEAR = 2025
 SAMPLE_SIZE = 20
 REQUEST_DELAY = 1.0
-
-Result = Literal["Match", "Conflict", "Missing metadata", "Retrieval error"]
-FieldResult = Literal["Match", "Conflict", "Missing"]
 
 
 def use_utf8_stdout() -> None:
@@ -38,155 +57,220 @@ def use_utf8_stdout() -> None:
         sys.stdout.reconfigure(encoding="utf-8")
 
 
-def normalize_title(title: str) -> str:
-    """Ignore case and whitespace only; keep original values for display."""
-    return " ".join(title.split()).casefold()
+def describe(exc: Exception) -> str:
+    """Name an error without its message, which may contain a URL with a key."""
+    detail = type(exc).__name__
+    if isinstance(exc, httpx.HTTPStatusError):
+        detail += f" (HTTP {exc.response.status_code})"
+    return detail
 
 
-def compare_titles(left: str | None, right: str | None) -> FieldResult:
-    if left is None or right is None:
-        return "Missing"
-    return "Match" if normalize_title(left) == normalize_title(right) else "Conflict"
+def lookup_crossref(
+    client: CrossrefClient, doi: str
+) -> tuple[SourceRetrieval, CrossrefMetadata | None]:
+    """Fetch and normalize the Crossref record, reporting how the lookup went."""
+    try:
+        raw = client.get_work(doi)
+        metadata = None if raw is None else normalize_crossref(raw)
+    except (httpx.HTTPError, ValueError) as exc:
+        # ValidationError, JSONDecodeError and NormalizationError are ValueErrors.
+        return SourceRetrieval(
+            source="crossref", status="error", detail=describe(exc)
+        ), None
+    if metadata is None:
+        return SourceRetrieval(source="crossref", status="not_found"), None
+    return SourceRetrieval(source="crossref", status="retrieved"), metadata
 
 
-def compare_years(left: int | None, right: int | None) -> FieldResult:
-    if left is None or right is None:
-        return "Missing"
-    return "Match" if left == right else "Conflict"
+def lookup_evidence(
+    client: PubMedClient, doi: str, notes: list[str]
+) -> ExternalEvidence | None:
+    """Fetch PubMed evidence; a failure is reported in ``notes``, never hidden."""
+    try:
+        raw = client.get_summary(doi)
+    except (httpx.HTTPError, ValueError) as exc:
+        notes.append(f"PubMed evidence unavailable for {doi}: {describe(exc)}")
+        return None
+    if raw is None:
+        notes.append(f"PubMed does not index {doi}; no external evidence.")
+        return None
+    return normalize_pubmed(doi, raw)
 
 
-def cell(value: str | int | None) -> str:
+def reconcile_sample(
+    raw_publications: Sequence[dict[str, object]],
+    crossref: CrossrefClient,
+    pubmed: PubMedClient | None,
+    scope: IngestionScope | None = None,
+) -> tuple[tuple[ReconciliationResult, ...], QualityReport, list[str]]:
+    """Reconcile raw OpenAlex works; returns results, report and progress notes.
+
+    External evidence is requested only for publications whose first
+    comparison needs manual review, so it can explain a difference but never
+    turn an agreement into something else.
+    """
+    results: list[ReconciliationResult] = []
+    notes: list[str] = []
+    rejected = 0
+
+    for raw_publication in raw_publications:
+        try:
+            publication = normalize_openalex(raw_publication)
+        except NormalizationError as exc:
+            rejected += 1
+            notes.append(f"Rejected an OpenAlex record: {exc}")
+            continue
+
+        metadata = None
+        if publication.doi is None:
+            retrieval = SourceRetrieval(source="crossref", status="not_attempted")
+        else:
+            retrieval, metadata = lookup_crossref(crossref, publication.doi)
+            sleep(REQUEST_DELAY)
+
+        result = reconcile_publication(publication, retrieval, metadata, scope=scope)
+        if result.needs_review and pubmed is not None and publication.doi is not None:
+            evidence = lookup_evidence(pubmed, publication.doi, notes)
+            sleep(REQUEST_DELAY)
+            if evidence is not None:
+                result = reconcile_publication(
+                    publication, retrieval, metadata, evidence, scope
+                )
+        results.append(result)
+
+    flagged = flag_duplicates(results)
+    return flagged, build_quality_report(flagged, records_rejected=rejected), notes
+
+
+def cell(value: object) -> str:
     """Format a value for a Markdown-style table without changing source data."""
     if value is None:
         return "—"
     return str(value).replace("|", r"\|").replace("\r", " ").replace("\n", " ")
 
 
-def reconcile(publications: list[dict[str, object]], crossref: CrossrefClient) -> None:
-    outcomes: Counter[Result] = Counter()
-    title_outcomes: Counter[FieldResult] = Counter()
-    year_outcomes: Counter[FieldResult] = Counter()
-    missing_reasons: Counter[str] = Counter()
-
+def print_results(results: Sequence[ReconciliationResult]) -> None:
     columns = (
         "DOI",
         "OpenAlex ID",
         "OpenAlex title",
-        "Crossref title",
+        "Crossref",
+        "DOI result",
+        "Title result",
+        "Year result",
         "OpenAlex year",
-        "Crossref published",
-        "Online",
-        "Print",
-        "Result",
-        "Details",
+        "Crossref year",
+        "Status",
+        "Review",
     )
     print("| " + " | ".join(columns) + " |")
     print("| " + " | ".join("---" for _ in columns) + " |")
-
-    for raw_publication in publications:
-        publication: Publication | None
-        try:
-            publication = normalize_openalex(raw_publication)
-        except NormalizationError:
-            publication = None
-        doi = publication.doi if publication else None
-        oa_title = publication.title if publication else None
-        oa_year = publication.publication_year if publication else None
-        cr_title: str | None = None
-        cr_year: int | None = None
-        online_year: int | None = None
-        print_year: int | None = None
-        result: Result
-        detail: str
-        if publication is None:
-            result = "Missing metadata"
-            detail = "Invalid OpenAlex record"
-            missing_reasons[detail] += 1
-        elif doi is None:
-            result = "Missing metadata"
-            detail = (
-                "Missing DOI" if publication.doi_status == "missing" else "Invalid DOI"
-            )
-            missing_reasons[detail] += 1
-        else:
-            try:
-                raw_metadata = crossref.get_work(doi)
-                metadata = (
-                    None if raw_metadata is None else normalize_crossref(raw_metadata)
-                )
-            except (httpx.HTTPError, ValueError) as exc:
-                # ValidationError, JSONDecodeError and NormalizationError
-                # all inherit ValueError.
-                result = "Retrieval error"
-                detail = type(exc).__name__
-                if isinstance(exc, httpx.HTTPStatusError):
-                    detail += f" (HTTP {exc.response.status_code})"
-            else:
-                if metadata is None:
-                    result = "Missing metadata"
-                    detail = "Crossref record not found"
-                    missing_reasons[detail] += 1
-                else:
-                    # Crossref stores the subtitle separately; OpenAlex joins it.
-                    cr_title = metadata.full_title
-                    cr_year = metadata.published_year
-                    online_year = metadata.published_online_year
-                    print_year = metadata.published_print_year
-
-                    title_result = compare_titles(oa_title, cr_title)
-                    year_result = compare_years(oa_year, cr_year)
-                    title_outcomes[title_result] += 1
-                    year_outcomes[year_result] += 1
-                    detail = f"Title: {title_result}; year: {year_result}"
-                    # Known disagreements take precedence over missing fields.
-                    if "Conflict" in (title_result, year_result):
-                        result = "Conflict"
-                    elif "Missing" in (title_result, year_result):
-                        result = "Missing metadata"
-                        missing_reasons["Missing title or published year"] += 1
-                    else:
-                        result = "Match"
-            finally:
-                # Rate-limit lookups, including failures; the client handles retries.
-                sleep(REQUEST_DELAY)
-        outcomes[result] += 1
+    for result in results:
+        publication = result.publication
         values = (
-            doi,
-            publication.openalex_id if publication else None,
-            oa_title,
-            cr_title,
-            oa_year,
-            cr_year,
-            online_year,
-            print_year,
-            result,
-            detail,
+            publication.doi,
+            publication.openalex_id,
+            publication.title,
+            result.crossref.status,
+            result.field("doi").classification,
+            result.field("title").classification,
+            result.field("publication_year").classification,
+            publication.publication_year,
+            result.field("publication_year").crossref_value,
+            result.status,
+            "yes" if result.needs_review else "no",
         )
         print("| " + " | ".join(cell(value) for value in values) + " |")
 
-    total = len(publications)
-    print(f"\nReconciliation results — {total} publications")
-    print(f"Metadata agreement:    {outcomes['Match']}")
-    print(f"Disagreement:          {outcomes['Conflict']}")
-    print(f"Missing metadata:      {outcomes['Missing metadata']}")
-    print(f"Retrieval failure:     {outcomes['Retrieval error']}")
-    print(f"Total classified:      {sum(outcomes.values())}/{total}")
+    print("\nDifferences and their explanations:")
+    explained = False
+    for result in results:
+        for field in result.fields:
+            if field.field == "doi" and field.classification == "equivalent":
+                continue
+            if field.classification == "match":
+                continue
+            explained = True
+            review = " [manual review]" if field.needs_review else ""
+            print(
+                f"- {result.publication.doi or result.publication.openalex_id} | "
+                f"{field.field}: {field.classification}{review} — {field.reason}"
+            )
+            for evidence in field.evidence:
+                print(
+                    f"    evidence ({evidence.source}): {evidence.description}"
+                    f" = {cell(evidence.value)}"
+                )
+    if not explained:
+        print("- none")
 
-    print("\nMissing metadata breakdown (exclusive record outcomes):")
-    for reason in (
-        "Invalid OpenAlex record",
-        "Missing DOI",
-        "Invalid DOI",
-        "Crossref record not found",
-        "Missing title or published year",
-    ):
-        print(f"  {reason}: {missing_reasons[reason]}")
-    print("\nField-level comparison (Crossref records retrieved only):")
-    for label, counts in (("Title", title_outcomes), ("Year", year_outcomes)):
-        print(
-            f"  {label}: {counts['Match']} match, "
-            f"{counts['Conflict']} conflict, {counts['Missing']} missing"
+
+def percent(rate: float | None) -> str:
+    return "n/a" if rate is None else f"{rate:.1%}"
+
+
+def print_report(report: QualityReport) -> None:
+    reconciled = report.records_reconciled
+    print(f"\nQuality report — {report.records_processed} records processed")
+    print(f"  Rejected (could not be normalized): {report.records_rejected}")
+    print(f"  Reconciled:                         {reconciled}")
+    print(
+        "\nRecord level (each reconciled record is counted once per group; "
+        f"denominator {reconciled}):"
+    )
+    print(
+        f"  Unique OpenAlex IDs: {report.unique_openalex_ids} "
+        f"(surplus duplicates: {report.duplicate_openalex_id_records})"
+    )
+    print(
+        f"  Unique DOIs: {report.unique_dois} "
+        f"(surplus duplicates: {report.duplicate_doi_records})"
+    )
+    print(
+        f"  DOI: {report.doi_valid} valid, {report.doi_missing} missing, "
+        f"{report.doi_invalid} invalid"
+    )
+    print(
+        f"  Crossref: {report.crossref_retrieved} retrieved, "
+        f"{report.crossref_not_found} not found, {report.crossref_errors} errors, "
+        f"{report.crossref_not_attempted} not attempted"
+    )
+    print("  Overall status:")
+    for name in CLASSIFICATIONS:
+        print(f"    {name}: {getattr(report.status_counts, name)}")
+    print(f"  Requiring manual review: {report.needs_review}")
+    print(
+        f"  With errors: {report.records_with_errors}; "
+        f"with warnings: {report.records_with_warnings}"
+    )
+
+    print(
+        "\nField level (rates use 'compared': records where both sources "
+        "supplied a usable value):"
+    )
+    for summary in report.fields:
+        counts = ", ".join(
+            f"{name} {getattr(summary.counts, name)}" for name in CLASSIFICATIONS
         )
+        print(f"  {summary.field}: {counts}")
+        print(
+            f"    compared {summary.compared}; agreement rate "
+            f"{percent(summary.agreement_rate)}; unresolved rate "
+            f"{percent(summary.unresolved_rate)}"
+        )
+
+    print("\nData quality issues (a record can appear under several codes):")
+    for issue in report.issues:
+        print(
+            f"  {issue.severity} {issue.code}: {issue.records} records, "
+            f"{issue.occurrences} occurrences"
+        )
+    if not report.issues:
+        print("  none")
+    print(
+        "\nAgreement between OpenAlex and Crossref is not proof of accuracy: "
+        "both draw on publisher deposits."
+    )
 
 
 def main() -> int:
@@ -208,24 +292,34 @@ def main() -> int:
         print("Invalid HTTP timeout configuration.")
         return 1
 
+    headers = {"User-Agent": "ResearchLens/0.1.0"}
     with (
         httpx.Client(
             base_url=os.getenv(
                 "RESEARCHLENS_OPENALEX_BASE_URL", "https://api.openalex.org"
             ),
             timeout=oa_timeout,
-            headers={"User-Agent": "ResearchLens/0.1.0"},
+            headers=headers,
         ) as oa_http,
         httpx.Client(
             base_url=os.getenv(
                 "RESEARCHLENS_CROSSREF_BASE_URL", "https://api.crossref.org"
             ),
             timeout=cr_timeout,
-            headers={"User-Agent": "ResearchLens/0.1.0"},
+            headers=headers,
         ) as cr_http,
+        httpx.Client(
+            base_url=os.getenv(
+                "RESEARCHLENS_PUBMED_BASE_URL",
+                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+            ),
+            timeout=cr_timeout,
+            headers=headers,
+        ) as pm_http,
     ):
         openalex = OpenAlexClient(client=oa_http, api_key=api_key)
         crossref = CrossrefClient(client=cr_http, email=email)
+        pubmed = PubMedClient(client=pm_http)
 
         print(f"Saarland University | {YEAR} | Requested: {SAMPLE_SIZE} works")
         try:
@@ -241,9 +335,7 @@ def main() -> int:
             )
         except (httpx.HTTPError, ValueError, RuntimeError) as exc:
             # Never print a raw OpenAlex HTTP exception: its URL may contain a key.
-            print(f"OpenAlex sample retrieval failed: {type(exc).__name__}")
-            if isinstance(exc, httpx.HTTPStatusError):
-                print(f"HTTP status: {exc.response.status_code}")
+            print(f"OpenAlex sample retrieval failed: {describe(exc)}")
             return 1
 
         if len(publications) < SAMPLE_SIZE:
@@ -251,8 +343,19 @@ def main() -> int:
         if not publications:
             return 1
 
-        reconcile(publications, crossref)
+        results, report, notes = reconcile_sample(
+            publications,
+            crossref,
+            pubmed,
+            IngestionScope(institution_id=INSTITUTION_ID, year=YEAR),
+        )
 
+    print_results(results)
+    if notes:
+        print("\nNotes:")
+        for note in notes:
+            print(f"- {note}")
+    print_report(report)
     return 0
 
 

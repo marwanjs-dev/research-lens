@@ -83,9 +83,37 @@ optional value becomes `None`. A value that is present but unusable becomes
 discards a publication and never passes as valid data. Only a record without
 a usable identity raises `NormalizationError`.
 
-## Comparing OpenAlex with Crossref
+## Reconciliation and data quality
 
-From the backend directory:
+`researchlens_backend.reconciliation` compares an OpenAlex publication with
+its Crossref record and explains each difference instead of only detecting it:
+
+    from researchlens_backend.reconciliation import (
+        build_quality_report,
+        flag_duplicates,
+        reconcile_publication,
+    )
+
+    result = reconcile_publication(publication, retrieval, crossref, evidence)
+    report = build_quality_report(flag_duplicates([result]))
+
+DOI, title and publication year are each classified as `match`, `equivalent`,
+`explained_difference`, `conflict`, `missing`, `invalid` or `retrieval_error`.
+
+- A difference counts as explained only when source metadata or a third
+  source (PubMed) supplies evidence. A one-year gap, a shared title prefix or
+  a similarity score never does.
+- Records with different DOIs are never compared as the same publication.
+- Unresolved conflicts and invalid values are flagged for manual review.
+- Each publication gets one overall status, and keeps every field result and
+  data quality issue.
+- The quality report states its denominators. Agreement between sources is
+  not the same as accuracy.
+
+All of these functions are pure; only the API clients use the network.
+
+To reconcile a live sample of Saarland University publications, from the
+backend directory:
 
     uv run --env-file ../.env python scripts/compare_sources.py
 
@@ -94,6 +122,9 @@ can be redirected to a file safely.
 
 ## Documentation
 
+- [Milestone report: reconciliation engine and quality reporting](docs/milestone-reconciliation-engine.md),
+  with every classification rule, the aggregation formulas, the results for
+  20 real publications and the defect-detection experiments.
 - [Milestone report: canonical data models and normalization](docs/milestone-canonical-data-models.md),
   including the investigation of four real OpenAlex/Crossref discrepancies,
   the Unicode output defect, limitations and test results.

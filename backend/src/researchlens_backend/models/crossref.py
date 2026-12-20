@@ -9,15 +9,19 @@ class CrossrefMetadata(CanonicalModel):
     ``published_online`` and ``published_print`` are what the publisher
     deposited; ``published`` and ``issued`` are derived by Crossref as the
     earliest of those. An article can be online in 2025 and in print in 2026.
+    ``created`` is when Crossref first registered the DOI, not a publication
+    date.
     """
 
     doi: str
+    raw_doi: str | None = None
     title: str | None = None
     subtitle: str | None = None
     published: PartialDate | None = None
     published_online: PartialDate | None = None
     published_print: PartialDate | None = None
     issued: PartialDate | None = None
+    created: PartialDate | None = None
     issues: tuple[DataIssue, ...] = ()
 
     @property

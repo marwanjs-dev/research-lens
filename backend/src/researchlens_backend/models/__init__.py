@@ -11,6 +11,11 @@ from researchlens_backend.models.publication import (
     Source,
     Topic,
 )
+from researchlens_backend.models.sources import (
+    ExternalEvidence,
+    RetrievalStatus,
+    SourceRetrieval,
+)
 
 __all__ = [
     "Author",
@@ -18,9 +23,12 @@ __all__ = [
     "DataIssue",
     "DatePrecision",
     "DoiStatus",
+    "ExternalEvidence",
     "Institution",
     "PartialDate",
     "Publication",
+    "RetrievalStatus",
     "Source",
+    "SourceRetrieval",
     "Topic",
 ]

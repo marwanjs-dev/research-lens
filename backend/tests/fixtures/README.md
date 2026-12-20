@@ -13,7 +13,8 @@ title contains a non-ASCII character.
 | `crossref_<doi>.json` | Crossref `message` object for the DOI |
 | `openalex_<doi>.json` | OpenAlex work for the DOI |
 | `pubmed_evidence.json` | PubMed summaries: independent evidence on titles and dates |
-| `expected_outcomes.json` | **Hand-curated** expected values and the classification of each discrepancy |
+| `expected_outcomes.json` | **Hand-curated** expected normalized values and the cause of each discrepancy |
+| `expected_reconciliation.json` | **Hand-curated** expected reconciliation classifications, without and with PubMed evidence |
 
 Each API file is `{"provenance": {...}, "record": {...}}`. `provenance` records
 the source, DOI, request URL, UTC retrieval timestamp and any omitted fields;
@@ -27,9 +28,10 @@ To refresh them (this overwrites the files, so re-check
 
 ### How the expected outcomes were established
 
-`expected_outcomes.json` was written by hand from the raw records and the
-PubMed evidence. It was not produced by running the normalization functions,
-so the tests compare the implementation against an independent reading of the
+`expected_outcomes.json` and `expected_reconciliation.json` were written by
+hand from the raw records, the PubMed evidence and the documented
+classification rules. Neither was produced by running the code under test, so
+the tests compare the implementation against an independent reading of the
 data rather than against itself.
 
 ### Known limitations
@@ -56,3 +58,7 @@ Hand-written records with made-up identifiers (DOI prefix `10.5555`, OpenAlex
 IDs such as `W1000000001`). They describe no real publication and exist to
 exercise every field at once. Edge cases (missing, null and malformed values)
 are built inline in the tests by modifying copies of these records.
+
+Reconciliation edge cases use the `make_publication` and `make_crossref`
+factories in `tests/conftest.py`, which build small synthetic models that
+agree with each other; each test overrides only the values it is about.

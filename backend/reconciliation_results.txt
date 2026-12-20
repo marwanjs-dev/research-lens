@@ -1,41 +1,79 @@
 Saarland University | 2025 | Requested: 20 works
-| DOI | OpenAlex ID | OpenAlex title | Crossref title | OpenAlex year | Crossref published | Online | Print | Result | Details |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10.1038/s41562-024-02090-5 | W4406633044 | Trust in scientists and their role in society across 68 countries | Trust in scientists and their role in society across 68 countries | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
-| 10.18653/v1/2025.acl-short.20 | W4412889486 | LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks | LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1126/science.adv8590 | W4411983890 | Random unitaries in extremely low depth | Random unitaries in extremely low depth | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1053/j.gastro.2025.02.044 | W4409351940 | Global Consensus Recommendations for Metabolic Dysfunction-Associated Steatotic Liver Disease and Steatohepatitis | Global Consensus Recommendations for Metabolic Dysfunction-Associated Steatotic Liver Disease and Steatohepatitis | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1038/s41467-025-58606-8 | W4409257324 | Data splitting to avoid information leakage with DataSAIL | Data splitting to avoid information leakage with DataSAIL | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
-| 10.18653/v1/2025.findings-acl.861 | W4412887933 | Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation | Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1016/j.resuscitation.2025.110753 | W4415407761 | European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation | European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1016/j.physrep.2025.11.001 | W4416221185 | Quantum complexity in gravity, quantum field theory, and quantum information science | Quantum complexity in gravity, quantum field theory, and quantum information science | 2025 | 2026 | — | 2026 | Conflict | Title: Match; year: Conflict |
-| 10.18653/v1/2025.naacl-long.139 | W4411119839 | IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models | IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1056/nejmoa2415471 | W4413807661 | Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction | Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1038/s41467-025-56719-8 | W4408033278 | GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets | GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
-| 10.1016/j.chb.2025.108671 | W4409423957 | How do we assess the trustworthiness of AI? Introducing the trustworthiness assessment model (TrAM) | How do we assess the trustworthiness of AI? Introducing the trustworthiness assessment model (TrAM) | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1093/eurheartj/ehaf029 | W4409733056 | Definitions and standardized endpoints for the use of drug-coated balloon in coronary artery disease: consensus document of the Drug Coated Balloon Academic Research Consortium | Definitions and standardized endpoints for the use of drug-coated balloon in coronary artery disease: consensus document of the Drug Coated Balloon Academic Research Consortium | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
-| 10.1038/s41539-025-00301-w | W4407928447 | On opportunities and challenges of large multimodal foundation models in education | On opportunities and challenges of large multimodal foundation models in education | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
-| 10.1038/s41746-025-01583-5 | W4410259030 | A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease | A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
-| 10.1001/jama.2025.3833 | W4408974044 | Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial | Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
-| 10.1038/s41558-025-02372-4 | W4411900540 | Extreme weather event attribution predicts climate policy support across the world | Extreme weather event attribution predicts climate policy support across the world | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
-| 10.1056/nejmoa2515458 | W4417078037 | Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia | Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia | 2025 | 2026 | — | 2026 | Conflict | Title: Match; year: Conflict |
-| 10.1093/eurheartj/ehaf002 | W4407846469 | Individual patient data meta-analysis of paclitaxel-coated balloons vs. drug-eluting stents for small-vessel coronary artery disease: the ANDROMEDA study | Individual patient data meta-analysis of paclitaxel-coated balloons vs. drug-eluting stents for small-vessel coronary artery disease: the ANDROMEDA study | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
-| 10.1016/j.jacc.2025.07.049 | W4414867270 | Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement | Indications for Use of Drug-Coated Balloons in Coronary Intervention | 2025 | 2025 | — | 2025 | Conflict | Title: Conflict; year: Match |
+| DOI | OpenAlex ID | OpenAlex title | Crossref | DOI result | Title result | Year result | OpenAlex year | Crossref year | Status | Review |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10.1038/s41562-024-02090-5 | W4406633044 | Trust in scientists and their role in society across 68 countries | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.18653/v1/2025.acl-short.20 | W4412889486 | LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1126/science.adv8590 | W4411983890 | Random unitaries in extremely low depth | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1053/j.gastro.2025.02.044 | W4409351940 | Global Consensus Recommendations for Metabolic Dysfunction-Associated Steatotic Liver Disease and Steatohepatitis | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1038/s41467-025-58606-8 | W4409257324 | Data splitting to avoid information leakage with DataSAIL | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.18653/v1/2025.findings-acl.861 | W4412887933 | Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1016/j.resuscitation.2025.110753 | W4415407761 | European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1016/j.physrep.2025.11.001 | W4416221185 | Quantum complexity in gravity, quantum field theory, and quantum information science | retrieved | equivalent | match | conflict | 2025 | 2026 | conflict | yes |
+| 10.18653/v1/2025.naacl-long.139 | W4411119839 | IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1056/nejmoa2415471 | W4413807661 | Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1038/s41467-025-56719-8 | W4408033278 | GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1016/j.chb.2025.108671 | W4409423957 | How do we assess the trustworthiness of AI? Introducing the trustworthiness assessment model (TrAM) | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1093/eurheartj/ehaf029 | W4409733056 | Definitions and standardized endpoints for the use of drug-coated balloon in coronary artery disease: consensus document of the Drug Coated Balloon Academic Research Consortium | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1038/s41539-025-00301-w | W4407928447 | On opportunities and challenges of large multimodal foundation models in education | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1038/s41746-025-01583-5 | W4410259030 | A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1001/jama.2025.3833 | W4408974044 | Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial | retrieved | equivalent | equivalent | match | 2025 | 2025 | equivalent | no |
+| 10.1038/s41558-025-02372-4 | W4411900540 | Extreme weather event attribution predicts climate policy support across the world | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1056/nejmoa2515458 | W4417078037 | Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia | retrieved | equivalent | match | explained_difference | 2025 | 2026 | explained_difference | no |
+| 10.1093/eurheartj/ehaf002 | W4407846469 | Individual patient data meta-analysis of paclitaxel-coated balloons vs. drug-eluting stents for small-vessel coronary artery disease: the ANDROMEDA study | retrieved | equivalent | match | match | 2025 | 2025 | match | no |
+| 10.1016/j.jacc.2025.07.049 | W4414867270 | Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement | retrieved | equivalent | explained_difference | match | 2025 | 2025 | explained_difference | no |
 
-Reconciliation results — 20 publications
-Metadata agreement:    17
-Disagreement:          3
-Missing metadata:      0
-Retrieval failure:     0
-Total classified:      20/20
+Differences and their explanations:
+- 10.1016/j.physrep.2025.11.001 | publication_year: conflict [manual review] — The publication years differ and no available date explains why.
+    evidence (openalex): OpenAlex publication date = 2025-11-14
+    evidence (crossref): Crossref published date = 2026-02
+    evidence (crossref): Crossref print publication date = 2026-02
+    evidence (crossref): Crossref issued date = 2026-02
+    evidence (crossref): DOI registration date. Consistent with earlier online publication, but a registration date is not a publication date and proves nothing. = 2025-11-14
+- 10.1001/jama.2025.3833 | title: equivalent — The OpenAlex title equals the Crossref title joined with the Crossref subtitle.
+    evidence (crossref): Crossref subtitle field = The FAIR-HF2 DZHK05 Randomized Clinical Trial
+- 10.1056/nejmoa2515458 | publication_year: explained_difference — pubmed records electronic publication in 2025 and the journal issue in 2026: the sources report different publication events.
+    evidence (openalex): OpenAlex publication date = 2025-12-06
+    evidence (crossref): Crossref published date = 2026-03-12
+    evidence (crossref): Crossref print publication date = 2026-03-12
+    evidence (crossref): Crossref issued date = 2026-03-12
+    evidence (pubmed): Electronic publication date = 2025-12-06
+    evidence (pubmed): Journal issue date = 2026-03-12
+- 10.1016/j.jacc.2025.07.049 | title: explained_difference — The Crossref title lacks a subtitle that pubmed confirms is part of the title.
+    evidence (derived): Character similarity of the two titles, 0 to 1. Supplementary only: it never decides the classification. = 0.735
+    evidence (pubmed): Title recorded by pubmed = Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement
 
-Missing metadata breakdown (exclusive record outcomes):
-  Invalid OpenAlex record: 0
-  Missing DOI: 0
-  Invalid DOI: 0
-  Crossref record not found: 0
-  Missing title or published year: 0
+Notes:
+- PubMed does not index 10.1016/j.physrep.2025.11.001; no external evidence.
 
-Field-level comparison (Crossref records retrieved only):
-  Title: 19 match, 1 conflict, 0 missing
-  Year: 18 match, 2 conflict, 0 missing
+Quality report — 20 records processed
+  Rejected (could not be normalized): 0
+  Reconciled:                         20
+
+Record level (each reconciled record is counted once per group; denominator 20):
+  Unique OpenAlex IDs: 20 (surplus duplicates: 0)
+  Unique DOIs: 20 (surplus duplicates: 0)
+  DOI: 20 valid, 0 missing, 0 invalid
+  Crossref: 20 retrieved, 0 not found, 0 errors, 0 not attempted
+  Overall status:
+    match: 16
+    equivalent: 1
+    explained_difference: 2
+    conflict: 1
+    missing: 0
+    invalid: 0
+    retrieval_error: 0
+  Requiring manual review: 1
+  With errors: 0; with warnings: 1
+
+Field level (rates use 'compared': records where both sources supplied a usable value):
+  doi: match 0, equivalent 20, explained_difference 0, conflict 0, missing 0, invalid 0, retrieval_error 0
+    compared 20; agreement rate 100.0%; unresolved rate 0.0%
+  title: match 18, equivalent 1, explained_difference 1, conflict 0, missing 0, invalid 0, retrieval_error 0
+    compared 20; agreement rate 95.0%; unresolved rate 0.0%
+  publication_year: match 18, equivalent 0, explained_difference 1, conflict 1, missing 0, invalid 0, retrieval_error 0
+    compared 20; agreement rate 90.0%; unresolved rate 5.0%
+
+Data quality issues (a record can appear under several codes):
+  warning unresolved_conflict: 1 records, 1 occurrences
+
+Agreement between OpenAlex and Crossref is not proof of accuracy: both draw on publisher deposits.
