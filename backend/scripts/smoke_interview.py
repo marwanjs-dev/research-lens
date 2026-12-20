@@ -25,15 +25,23 @@ def read(url: str) -> str:
 
 
 def main() -> None:
-    key = os.environ.get("RESEARCHLENS_OPENALEX_API_KEY", "")
+    secrets = [
+        value
+        for name in (
+            "RESEARCHLENS_OPENALEX_API_KEY",
+            "MONGO_APP_PASSWORD",
+            "MONGO_INITDB_ROOT_PASSWORD",
+        )
+        if (value := os.environ.get(name))
+    ]
     ready = json.loads(read(API + "/ready"))
     assert ready["status"] == "ready", ready
     institutions = json.loads(read(API + "/institutions"))
     publications = json.loads(read(API + "/publications?limit=1"))
     runs = json.loads(read(API + "/ingestions?limit=1"))
-    assert publications["total"] == 130, publications["total"]
-    assert runs["total"] == 6, runs["total"]
-    assert institutions["total"] == 2, institutions["total"]
+    assert publications["total"] == 143, publications["total"]
+    assert runs["total"] == 8, runs["total"]
+    assert institutions["total"] == 3, institutions["total"]
     for path in (
         "/analytics/overview?institution_id=I223822909",
         "/analytics/trends?institution_id=I223822909",
@@ -47,16 +55,22 @@ def main() -> None:
     ):
         body = read(API + path)
         json.loads(body)
-        assert not key or key not in body, path
+        assert all(secret not in body for secret in secrets), path
     error = json.loads(read(API + "/publications?limit=201"))
     assert error["error"]["code"] == "invalid_request", error
-    assert not key or key not in json.dumps(error)
+    assert all(secret not in json.dumps(error) for secret in secrets)
     for path in ("/", "/src/api.js", "/src/main.jsx"):
         body = read(FRONTEND + path)
         assert body, path
-        assert not key or key not in body, path
+        assert all(secret not in body for secret in secrets), path
     assert (
         json.loads(read(API + "/analytics/overview?institution_id=I223822909"))[
+            "work_records"
+        ]
+        == 20
+    )
+    assert (
+        json.loads(read(API + "/analytics/overview?institution_id=I62916508"))[
             "work_records"
         ]
         == 20
@@ -69,10 +83,10 @@ def main() -> None:
         text=True,
         check=True,
     ).stdout
-    assert not key or key not in logs, "OpenAlex key appears in application logs"
-    print("API ready; 130 work records, six runs, two institutions unchanged")
+    assert all(secret not in logs for secret in secrets), "credential appears in logs"
+    print("API ready; 143 work records, eight runs, three institutions")
     print("Analytics, detail, evidence and history endpoints responded")
-    print("Error, frontend and log responses contain no OpenAlex key")
+    print("Error, frontend and log responses contain no configured credentials")
 
 
 if __name__ == "__main__":

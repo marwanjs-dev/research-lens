@@ -1,10 +1,10 @@
 .DEFAULT_GOAL := help
 
-.PHONY: help dev up down logs urls frontend-setup frontend-dev frontend-test frontend-build backend-setup test-db backend-test backend-lint test-live test check smoke
+.PHONY: help dev up down logs urls frontend-setup frontend-dev frontend-test frontend-build frontend-lint frontend-e2e backend-setup test-db backend-test backend-lint backend-lock frontend-lock test-live test check smoke
 
 help:
 	@echo ResearchLens commands
-	@echo   $(notdir $(MAKE)) dev             Start backend and frontend for the interview
+	@echo   $(notdir $(MAKE)) dev             Start backend and frontend
 	@echo   $(notdir $(MAKE)) up              Start backend and MongoDB only
 	@echo   $(notdir $(MAKE)) frontend-dev    Start the frontend only
 	@echo   $(notdir $(MAKE)) frontend-setup  Install locked frontend packages
@@ -14,7 +14,11 @@ help:
 	@echo   $(notdir $(MAKE)) test            Offline backend and frontend tests
 	@echo   $(notdir $(MAKE)) backend-test    Offline backend tests with coverage
 	@echo   $(notdir $(MAKE)) frontend-test   Frontend unit tests
+	@echo   $(notdir $(MAKE)) frontend-e2e    Deterministic browser tests (mock API)
+	@echo   $(notdir $(MAKE)) frontend-lint   ESLint checks
 	@echo   $(notdir $(MAKE)) frontend-build  Frontend production build
+	@echo   $(notdir $(MAKE)) backend-lock    Verify UV lockfile
+	@echo   $(notdir $(MAKE)) frontend-lock   Verify npm lockfile with npm ci
 	@echo   $(notdir $(MAKE)) backend-lint    Ruff and mypy checks
 	@echo   $(notdir $(MAKE)) check           Lint, type check, tests, and frontend build
 	@echo   $(notdir $(MAKE)) test-live       Run the three external API tests
@@ -50,11 +54,27 @@ frontend-dev: frontend-setup
 frontend-test: frontend-setup
 	cd frontend && npm test
 
+frontend-e2e: frontend-setup
+ifeq ($(OS),Windows_NT)
+	powershell -NoProfile -File frontend/scripts/run-e2e.ps1
+else
+	cd frontend && npm run test:e2e
+endif
+
+frontend-lint: frontend-setup
+	cd frontend && npm run lint
+
 frontend-build: frontend-setup
 	cd frontend && npm run build
 
 backend-setup:
 	cd backend && uv sync --locked
+
+backend-lock:
+	cd backend && uv lock --check
+
+frontend-lock:
+	cd frontend && npm ci
 
 test-db:
 	docker compose --profile test up -d mongodb-test
@@ -73,7 +93,7 @@ test-live: backend-setup
 
 test: backend-test frontend-test
 
-check: backend-lint backend-test frontend-test frontend-build
+check: backend-lock backend-lint backend-test frontend-lock frontend-lint frontend-test frontend-build frontend-e2e
 
 smoke:
 	cd backend && uv run --env-file ../.env python scripts/smoke_interview.py
