@@ -1,6 +1,7 @@
 """Log configuration must keep credentials out of the logs."""
 
 import logging
+from io import StringIO
 
 import httpx
 import pytest
@@ -58,3 +59,24 @@ def test_configuring_twice_adds_one_filter() -> None:
 
     for handler in logging.getLogger().handlers:
         assert sum(isinstance(item, RedactSecrets) for item in handler.filters) <= 1
+
+
+def test_configured_log_handler_redacts_an_actual_emitted_url() -> None:
+    """Exercise the installed handler, not just the filter in isolation."""
+    output = StringIO()
+    handler = logging.StreamHandler(output)
+    root = logging.getLogger()
+    original_level = root.level
+    root.addHandler(handler)
+    try:
+        configure_logging()
+        root.setLevel(logging.INFO)
+        logging.getLogger("researchlens.security_probe").info(
+            "source failed: %s", f"https://api.openalex.org/works?api_key={KEY}"
+        )
+        assert "source failed:" in output.getvalue()
+        assert "api_key=***" in output.getvalue()
+        assert KEY not in output.getvalue()
+    finally:
+        root.removeHandler(handler)
+        root.setLevel(original_level)
