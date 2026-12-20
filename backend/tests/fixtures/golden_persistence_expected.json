@@ -1,0 +1,55 @@
+{
+  "_about": "Hand-written expectations for storing the 20-record golden dataset built by scripts/persist_golden_dataset.py. Derived from the dataset's design (the docstring of _synthetic_records), from real/expected_outcomes.json and real/expected_reconciliation.json ('with_pubmed'), and from the storage policy in docs/milestone-mongodb-persistence.md. Not copied from the output of the storage code.",
+  "dataset": {
+    "publications": 20,
+    "with_doi": 18,
+    "without_doi": 2,
+    "distinct_dois": 17,
+    "citation_count_unknown": ["W1000000012"],
+    "citation_count_zero": ["W1000000001", "W1000000002", "W1000000003", "W1000000004"],
+    "by_year": {"2024": 4, "2025": 16},
+    "by_status": {
+      "match": 9,
+      "equivalent": 1,
+      "explained_difference": 6,
+      "conflict": 1,
+      "missing": 3,
+      "invalid": 0,
+      "retrieval_error": 0
+    },
+    "saarland_2025_conflicts": ["W4416221185"],
+    "needs_review": ["W4416221185"],
+    "shared_doi": {
+      "doi": "10.5555/synthetic.shared",
+      "openalex_ids": ["W1000000014", "W1000000015"]
+    },
+    "pubmed_evidence": ["W4414867270", "W4417078037"]
+  },
+  "runs": [
+    {
+      "why": "20 new records. The two work IDs sharing one DOI are both stored and both flagged.",
+      "retrieved": 20, "processed": 20, "inserted": 20, "updated": 0, "unchanged": 0,
+      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+    },
+    {
+      "why": "Identical records again: nothing is inserted or changed.",
+      "retrieved": 20, "processed": 20, "inserted": 0, "updated": 0, "unchanged": 20,
+      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+    },
+    {
+      "why": "Seven records gained citations; the other thirteen are untouched.",
+      "retrieved": 20, "processed": 20, "inserted": 0, "updated": 7, "unchanged": 13,
+      "duplicates": 0, "invalid": 0, "identity_conflicts": 2, "stored_after": 20
+    },
+    {
+      "why": "A second institution ingests three publications it shares with Saarland: no new publications, three new associations.",
+      "retrieved": 3, "processed": 3, "inserted": 0, "updated": 3, "unchanged": 0,
+      "duplicates": 0, "invalid": 0, "identity_conflicts": 0, "stored_after": 20
+    },
+    {
+      "why": "Three known records, one of them twice, plus one record without an OpenAlex ID. The repeated record gains a duplicate_openalex_id quality issue (one update); the second copy is skipped; the record without an ID is rejected.",
+      "retrieved": 5, "processed": 3, "inserted": 0, "updated": 1, "unchanged": 2,
+      "duplicates": 1, "invalid": 1, "identity_conflicts": 0, "stored_after": 20
+    }
+  ]
+}

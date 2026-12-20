@@ -16,7 +16,7 @@ def test_readiness_when_database_available(monkeypatch: pytest.MonkeyPatch) -> N
     monkeypatch.setattr(
         main,
         "check_mongodb",
-        lambda: True,
+        lambda client: True,
     )
 
     # Act
@@ -37,7 +37,7 @@ def test_readiness_when_database_unavailable(monkeypatch: pytest.MonkeyPatch) ->
     monkeypatch.setattr(
         main,
         "check_mongodb",
-        lambda: False,
+        lambda client: False,
     )
 
     # Act

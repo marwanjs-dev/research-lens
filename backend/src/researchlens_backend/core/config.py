@@ -1,6 +1,6 @@
 from typing import Literal
 
-from pydantic import SecretStr
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -19,6 +19,14 @@ class Settings(BaseSettings):
     mongodb_database: str = "researchlens"
     mongodb_username: str | None = None
     mongodb_password: SecretStr | None = None
+    # Budget of the readiness ping, i.e. how quickly an unreachable database
+    # is reported as "not ready" (milliseconds).
+    mongodb_server_selection_timeout_ms: int = Field(default=3000, gt=0)
+    mongodb_connect_timeout_ms: int = Field(default=3000, gt=0)
+    # Upper bound for one complete database operation, including the time
+    # spent finding a server and waiting for a pooled connection (milliseconds).
+    mongodb_operation_timeout_ms: int = Field(default=10000, gt=0)
+    mongodb_max_pool_size: int = Field(default=20, gt=0)
 
     openalex_api_key: SecretStr | None = None
     openalex_base_url: str = "https://api.openalex.org"

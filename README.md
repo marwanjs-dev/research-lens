@@ -39,6 +39,16 @@ API key. To run only the offline suite with coverage:
 
     uv run python -m pytest -m "not live" --cov
 
+Tests marked `mongodb` need a real MongoDB. They use a throwaway test server
+(in-memory, reachable from this machine only), never the application
+database. Start it from the repository root:
+
+    docker compose --profile test up -d mongodb-test
+
+Each test creates and drops its own `researchlens_test_<random>` database.
+Without the test server these tests are skipped with a reason; set
+`RESEARCHLENS_REQUIRE_TEST_MONGODB=1` to make a missing server a failure.
+
 ## Quality gate
 
 From the backend directory:
@@ -47,7 +57,10 @@ From the backend directory:
     uv run ruff check .
     uv run ruff format --check .
     uv run mypy
-    uv run python -m pytest -m "not live" --cov
+    RESEARCHLENS_REQUIRE_TEST_MONGODB=1 uv run python -m pytest -m "not live" --cov
+
+The last command needs the test MongoDB (see above). In PowerShell, set the
+variable first with `$env:RESEARCHLENS_REQUIRE_TEST_MONGODB = "1"`.
 
 ## Canonical data models
 
@@ -120,8 +133,44 @@ backend directory:
 The script prints UTF-8 regardless of the console code page, so its output
 can be redirected to a file safely.
 
+## Storage
+
+MongoDB holds three collections: `institutions`, `publications` and
+`ingestion_runs`. The code that reads and writes them lives in
+`researchlens_backend.repositories`; nothing else touches the database.
+
+- **One shared client.** The application creates a single pooled
+  `MongoClient` at startup and closes it at shutdown. `/ready` reports 503
+  while the database is unreachable.
+- **One document per publication**, identified by its OpenAlex work ID. The
+  original source payloads, the reconciliation result and a change history
+  are embedded in it, so a publication and its evidence are always written
+  together.
+- **Idempotent storage.** Storing the same records again changes nothing;
+  storing changed records updates them and keeps the original payloads.
+- **Identity is separate from association.** A publication shared by two
+  institutions is stored once and lists both.
+- **DOIs are not forced to be unique.** Two OpenAlex IDs with the same DOI
+  are both stored and flagged as an identity conflict, never merged.
+  Publications without a DOI are stored normally.
+
+To see it work on the 20-record golden dataset (test server only):
+
+    cd backend
+    uv run python scripts/persist_golden_dataset.py experiment
+
+MongoDB timeouts and pool size can be set with
+`RESEARCHLENS_MONGODB_OPERATION_TIMEOUT_MS`,
+`RESEARCHLENS_MONGODB_SERVER_SELECTION_TIMEOUT_MS`,
+`RESEARCHLENS_MONGODB_CONNECT_TIMEOUT_MS` and
+`RESEARCHLENS_MONGODB_MAX_POOL_SIZE`; the defaults are sensible.
+
 ## Documentation
 
+- [Milestone report: MongoDB repositories and idempotent persistence](docs/milestone-mongodb-persistence.md),
+  with the document design, indexes, the identity and deduplication policy,
+  the idempotency and golden dataset results, the defect experiments and an
+  interview guide.
 - [Milestone report: reconciliation engine and quality reporting](docs/milestone-reconciliation-engine.md),
   with every classification rule, the aggregation formulas, the results for
   20 real publications and the defect-detection experiments.

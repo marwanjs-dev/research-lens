@@ -62,3 +62,12 @@ are built inline in the tests by modifying copies of these records.
 Reconciliation edge cases use the `make_publication` and `make_crossref`
 factories in `tests/conftest.py`, which build small synthetic models that
 agree with each other; each test overrides only the values it is about.
+
+## Golden persistence dataset
+
+`golden_persistence_expected.json` holds hand-written expectations for storing
+a 20-record dataset in MongoDB. The dataset itself is not a file: it is built
+by `scripts/persist_golden_dataset.py` from the fixtures above, namely the
+five real records in `real/` and fifteen variations of the synthetic pair in
+`synthetic/` (the variations are listed in the script). The synthetic records
+are invented and say nothing about real publications.

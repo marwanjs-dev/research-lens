@@ -60,6 +60,7 @@ testpaths = ["tests"]
 addopts = "-ra --strict-markers --strict-config"
 markers = [
     "live: tests requiring access to external services",
+    "mongodb: tests requiring the throwaway test MongoDB (docker compose --profile test up -d mongodb-test)",
 ]
 
 [tool.coverage.run]
