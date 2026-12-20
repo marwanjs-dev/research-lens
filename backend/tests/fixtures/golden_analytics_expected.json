@@ -1,0 +1,82 @@
+{
+  "_about": "Hand-calculated analytics for the golden persistence dataset (20 work records ingested for Saarland University, I91712215, then W1000000001-3 ingested again for the partner institute I3000000002). Worked out with pen and paper from the dataset's design in scripts/persist_golden_dataset.py, real/expected_outcomes.json and real/expected_reconciliation.json. Not produced by the analytics code. Citation counts: real records 164, 107, 112, 102, 115; synthetic 1-4: 0; synthetic 5-11: 5..11; synthetic 12: unknown; synthetic 13-15: 13, 14, 15. Sum of the 19 known counts: 600 + 0 + 56 + 42 = 698. Sorted known counts: 0,0,0,0,5,6,7,8,9,10,11,13,14,15,102,107,112,115,164, so the median is the 10th value, 10.",
+  "all": {
+    "work_records": 20,
+    "records_with_identity_conflicts": 2,
+    "with_doi": 18,
+    "without_doi": 2,
+    "citations": {"known": 19, "unknown": 1, "total": 698, "mean": 36.73684210526316, "median": 10.0},
+    "publication_years": 2,
+    "first_year": 2024,
+    "last_year": 2025,
+    "year_unknown": 0
+  },
+  "partner": {
+    "why": "Three records, all from 2024, all with a known citation count of 0. A known zero is a value: mean and median are 0.0, not null.",
+    "work_records": 3,
+    "records_with_identity_conflicts": 0,
+    "with_doi": 3,
+    "without_doi": 0,
+    "citations": {"known": 3, "unknown": 0, "total": 0, "mean": 0.0, "median": 0.0},
+    "publication_years": 1,
+    "first_year": 2024,
+    "last_year": 2024,
+    "year_unknown": 0
+  },
+  "without_identity_conflicts": {
+    "why": "Leaves out W1000000014 and W1000000015 (14 and 15 citations): 698 - 29 = 669 over 17 known counts; the 9th of 17 sorted values is 9.",
+    "work_records": 18,
+    "records_with_identity_conflicts": 0,
+    "with_doi": 16,
+    "without_doi": 2,
+    "citations": {"known": 17, "unknown": 1, "total": 669, "mean": 39.35294117647059, "median": 9.0},
+    "publication_years": 2,
+    "first_year": 2024,
+    "last_year": 2025,
+    "year_unknown": 0
+  },
+  "trends": [
+    {"year": 2024, "work_records": 4,
+     "citations": {"known": 4, "unknown": 0, "total": 0, "mean": 0.0, "median": 0.0}},
+    {"year": 2025, "work_records": 16,
+     "citations": {"known": 15, "unknown": 1, "total": 698, "mean": 46.53333333333333, "median": 13.0}}
+  ],
+  "topics": {
+    "why": "Every synthetic record has the two synthetic topics; each real record has three topics of its own, none shared. 2 + 5 * 3 = 17 distinct topics; the counts add up to 15 * 2 + 15 = 45, more than the 20 records.",
+    "distinct_topics": 17,
+    "records_without_topics": 0,
+    "sum_of_topic_counts": 45,
+    "top": [
+      {"openalex_id": "T4000000001", "name": "Optimal Transport", "work_records": 15, "share": 0.75},
+      {"openalex_id": "T4000000002", "name": "Stochastic Processes", "work_records": 15, "share": 0.75}
+    ]
+  },
+  "collaboration": {
+    "why": "The first author of every synthetic record is affiliated with Saarland and with the partner institute.",
+    "top": {"openalex_id": "I3000000002", "name": "Institut für Beispiele", "shared_work_records": 15},
+    "records_with_collaborators": 20
+  },
+  "quality": {
+    "reconciled": 20,
+    "not_reconciled": 0,
+    "status_counts": {"match": 9, "equivalent": 1, "explained_difference": 6, "conflict": 1,
+                      "missing": 3, "invalid": 0, "retrieval_error": 0},
+    "needs_review": 1,
+    "fields": {
+      "doi": {"why": "17 DOIs were found in Crossref; OpenAlex writes them as URLs, so they are equivalent, not identical.",
+              "match": 0, "equivalent": 17, "explained_difference": 0, "conflict": 0, "missing": 3,
+              "compared": 17, "agreement_rate": 1.0, "unresolved_rate": 0.0},
+      "title": {"why": "Equivalent: JAMA and synthetic 1-4 (subtitle held separately). Explained: JACC (PubMed has the full title).",
+                "match": 11, "equivalent": 5, "explained_difference": 1, "conflict": 0, "missing": 3,
+                "compared": 17, "agreement_rate": 0.9411764705882353, "unresolved_rate": 0.0},
+      "publication_year": {"why": "Explained: NEJM (PubMed) and synthetic 1-4 (online year before print year). Conflict: Physics Reports.",
+                           "match": 11, "equivalent": 0, "explained_difference": 5, "conflict": 1, "missing": 3,
+                           "compared": 17, "agreement_rate": 0.6470588235294118, "unresolved_rate": 0.058823529411764705}
+    },
+    "crossref": {"retrieved": 17, "not_found": 1, "error": 0, "not_attempted": 2},
+    "missing_metadata": {"doi": 2, "title": 0, "publication_year": 0, "publication_date": 0,
+                         "source": 0, "authors": 0, "topics": 0, "citation_count": 1},
+    "identity_conflicts": {"records_flagged": 2, "records_sharing_doi_now": 2},
+    "issues": {"duplicate_doi": 2, "missing_doi": 2, "publication_year_out_of_scope": 4, "unresolved_conflict": 1}
+  }
+}

@@ -1,9 +1,12 @@
+import importlib.util
 import json
 import os
+import sys
 import uuid
 from collections.abc import Callable, Iterator
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from types import ModuleType
 from typing import Any
 
 import pytest
@@ -296,3 +299,39 @@ def runs(
     database: Database[Document], clock: Callable[[], datetime]
 ) -> IngestionRunRepository:
     return IngestionRunRepository(database, clock)
+
+
+@pytest.fixture(scope="session")
+def golden() -> ModuleType:
+    """scripts/persist_golden_dataset.py, loaded as a module."""
+    script = Path(__file__).parents[1] / "scripts" / "persist_golden_dataset.py"
+    spec = importlib.util.spec_from_file_location("persist_golden_dataset", script)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def expected_analytics() -> dict[str, Any]:
+    """Hand-calculated analytics for the golden dataset."""
+    expectations: dict[str, Any] = _load("golden_analytics_expected.json")
+    del expectations["_about"]
+    return expectations
+
+
+@pytest.fixture
+def golden_database(
+    golden: ModuleType, database: Database[Document]
+) -> Database[Document]:
+    """The golden dataset for Saarland; three records shared with a partner."""
+    dataset = golden.load_dataset()
+    golden.ingest(database, dataset)
+    shared = [
+        record
+        for record in dataset
+        if record.openalex["id"].rsplit("/", 1)[-1] in golden.SHARED_WITH_PARTNER
+    ]
+    golden.ingest(database, shared, golden.PARTNER_ID)
+    return database

@@ -180,8 +180,27 @@ source or the database failed part-way, or a Crossref lookup failed) or
 `failed` (nothing stored). Running the same ingestion again never creates
 duplicates. Request retries are bounded by `RESEARCHLENS_HTTP_MAX_ATTEMPTS`.
 
+## Analytics
+
+`services/analytics.py` computes overview, yearly trends, topics, collaborating
+institutions and data quality figures from the stored work records. The rules
+that keep the numbers honest:
+
+- An unknown citation count is not 0: means and medians use known counts
+  only and are `null` when none is known.
+- A work record is not a confirmed unique publication; records are never
+  merged by DOI, and identity conflicts are reported next to every total.
+- A record shared by two institutions counts for each; institutional totals
+  must not be added up.
+- Agreement between OpenAlex and Crossref is not accuracy, and an explained
+  difference is not a conflict.
+
+Definitions, hand-calculated golden values and live results:
+[docs/milestone-analytics.md](docs/milestone-analytics.md).
+
 ## Documentation
 
+- [Milestone report: research and data quality analytics](docs/milestone-analytics.md),
 - [Milestone report: ingestion orchestration](docs/milestone-ingestion-orchestration.md),
   with the status rules, every counter's definition, live results for 140
   retrieved records and the mutation experiments.

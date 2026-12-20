@@ -1,8 +1,6 @@
 """Storing whole batches: the golden dataset, idempotency and failures."""
 
-import importlib.util
 import logging
-import sys
 from collections.abc import Callable
 from pathlib import Path
 from types import ModuleType
@@ -36,17 +34,6 @@ RecordLoader = Callable[[str, str], dict[str, Any]]
 SAARLAND = Institution(openalex_id="I91712215", name="Saarland University")
 PARTNER_ID = "I3000000002"
 COUNTERS = tuple(IngestionCounters.model_fields)
-
-
-@pytest.fixture(scope="module")
-def golden() -> ModuleType:
-    """The golden dataset script, loaded as a module."""
-    spec = importlib.util.spec_from_file_location("persist_golden_dataset", SCRIPT)
-    assert spec is not None and spec.loader is not None
-    module = importlib.util.module_from_spec(spec)
-    sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
-    return module
 
 
 @pytest.fixture
