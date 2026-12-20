@@ -13,6 +13,7 @@ def test_default_settings(monkeypatch: pytest.MonkeyPatch) -> None:
 
     assert settings.environment == "development"
     assert settings.service_name == "researchlens-backend"
+    assert settings.openalex_timeout == 10.0
 
 
 def test_environment_variable_override(monkeypatch: pytest.MonkeyPatch) -> None:

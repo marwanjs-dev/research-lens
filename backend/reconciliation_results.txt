@@ -1,0 +1,40 @@
+Saarland University | 2025 | Requested: 20 works
+| DOI | OpenAlex ID | OpenAlex title | Crossref title | OpenAlex year | Crossref published | Online | Print | Result | Details |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 10.1038/s41562-024-02090-5 | https://openalex.org/W4406633044 | Trust in scientists and their role in society across 68 countries | Trust in scientists and their role in society across 68 countries | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
+| 10.18653/v1/2025.acl-short.20 | https://openalex.org/W4412889486 | LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks | LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1126/science.adv8590 | https://openalex.org/W4411983890 | Random unitaries in extremely low depth | Random unitaries in extremely low depth | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1053/j.gastro.2025.02.044 | https://openalex.org/W4409351940 | Global Consensus Recommendations for Metabolic Dysfunction-Associated Steatotic Liver Disease and Steatohepatitis | Global Consensus Recommendations for Metabolic Dysfunction-Associated Steatotic Liver Disease and Steatohepatitis | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1038/s41467-025-58606-8 | https://openalex.org/W4409257324 | Data splitting to avoid information leakage with DataSAIL | Data splitting to avoid information leakage with DataSAIL | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
+| 10.18653/v1/2025.findings-acl.861 | https://openalex.org/W4412887933 | Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation | Ask in Any Modality: A Comprehensive Survey on Multimodal Retrieval-Augmented Generation | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1016/j.resuscitation.2025.110753 | https://openalex.org/W4415407761 | European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation | European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1016/j.physrep.2025.11.001 | https://openalex.org/W4416221185 | Quantum complexity in gravity, quantum field theory, and quantum information science | Quantum complexity in gravity, quantum field theory, and quantum information science | 2025 | 2026 | — | 2026 | Conflict | Title: Match; year: Conflict |
+| 10.18653/v1/2025.naacl-long.139 | https://openalex.org/W4411119839 | IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models | IrokoBench: A New Benchmark for African Languages in the Age of Large Language Models | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1056/nejmoa2415471 | https://openalex.org/W4413807661 | Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction | Digitoxin in Patients with Heart Failure and Reduced Ejection Fraction | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1038/s41467-025-56719-8 | https://openalex.org/W4408033278 | GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets | GWAS meta-analysis of psoriasis identifies new susceptibility alleles impacting disease mechanisms and therapeutic targets | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
+| 10.1016/j.chb.2025.108671 | https://openalex.org/W4409423957 | How do we assess the trustworthiness of AI? Introducing the trustworthiness assessment model (TrAM) | How do we assess the trustworthiness of AI? Introducing the trustworthiness assessment model (TrAM) | 2025 | 2025 | — | 2025 | Match | Title: Match; year: Match |
+| 10.1093/eurheartj/ehaf029 | https://openalex.org/W4409733056 | Definitions and standardized endpoints for the use of drug-coated balloon in coronary artery disease: consensus document of the Drug Coated Balloon Academic Research Consortium | Definitions and standardized endpoints for the use of drug-coated balloon in coronary artery disease: consensus document of the Drug Coated Balloon Academic Research Consortium | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
+| 10.1038/s41539-025-00301-w | https://openalex.org/W4407928447 | On opportunities and challenges of large multimodal foundation models in education | On opportunities and challenges of large multimodal foundation models in education | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
+| 10.1038/s41746-025-01583-5 | https://openalex.org/W4410259030 | A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease | A scoping review of remote and unsupervised digital cognitive assessments in preclinical Alzheimer’s disease | 2025 | 2025 | 2025 | — | Match | Title: Match; year: Match |
+| 10.1001/jama.2025.3833 | https://openalex.org/W4408974044 | Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency: The FAIR-HF2 DZHK05 Randomized Clinical Trial | Intravenous Ferric Carboxymaltose in Heart Failure With Iron Deficiency | 2025 | 2025 | — | 2025 | Conflict | Title: Conflict; year: Match |
+| 10.1038/s41558-025-02372-4 | https://openalex.org/W4411900540 | Extreme weather event attribution predicts climate policy support across the world | Extreme weather event attribution predicts climate policy support across the world | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
+| 10.1056/nejmoa2515458 | https://openalex.org/W4417078037 | Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia | Fixed-Duration versus Continuous Treatment for Chronic Lymphocytic Leukemia | 2025 | 2026 | — | 2026 | Conflict | Title: Match; year: Conflict |
+| 10.1093/eurheartj/ehaf002 | https://openalex.org/W4407846469 | Individual patient data meta-analysis of paclitaxel-coated balloons vs. drug-eluting stents for small-vessel coronary artery disease: the ANDROMEDA study | Individual patient data meta-analysis of paclitaxel-coated balloons vs. drug-eluting stents for small-vessel coronary artery disease: the ANDROMEDA study | 2025 | 2025 | 2025 | 2025 | Match | Title: Match; year: Match |
+| 10.1016/j.jacc.2025.07.049 | https://openalex.org/W4414867270 | Indications for Use of Drug-Coated Balloons in Coronary Intervention: Academic Research Consortium Position Statement | Indications for Use of Drug-Coated Balloons in Coronary Intervention | 2025 | 2025 | — | 2025 | Conflict | Title: Conflict; year: Match |
+
+Reconciliation results — 20 publications
+Metadata agreement:    16
+Disagreement:          4
+Missing metadata:      0
+Retrieval failure:     0
+Total classified:      20/20
+
+Missing metadata breakdown (exclusive record outcomes):
+  Missing DOI: 0
+  Invalid DOI: 0
+  Crossref record not found: 0
+  Missing title or published year: 0
+
+Field-level comparison (Crossref records retrieved only):
+  Title: 18 match, 2 conflict, 0 missing
+  Year: 18 match, 2 conflict, 0 missing

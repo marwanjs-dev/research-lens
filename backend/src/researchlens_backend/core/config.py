@@ -19,9 +19,14 @@ class Settings(BaseSettings):
     mongodb_database: str = "researchlens"
     mongodb_username: str | None = None
     mongodb_password: SecretStr | None = None
-    
+
     openalex_api_key: SecretStr | None = None
     openalex_base_url: str = "https://api.openalex.org"
+    openalex_timeout: float = 10.0
+
+    crossref_base_url: str = "https://api.crossref.org"
+    crossref_email: str | None = None
+    crossref_timeout: float = 15.0
 
 
 settings = Settings()
