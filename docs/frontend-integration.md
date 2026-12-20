@@ -870,6 +870,14 @@ than `work_records`. `share` = records with the topic / `work_records`.
 - `identity_conflicts.records_flagged` includes past conflicts (flags are
   never removed); `records_sharing_doi_now` is the current situation.
 
+For Heidelberg's 2025 sample, nine `no_institution_association` warnings
+come from OpenAlex work-list payloads that stop at 100 authors. Full
+single-work OpenAlex responses confirm a Heidelberg-affiliated author later
+in every one of those nine lists. They remain in Heidelberg institutional
+analytics because the institution-filtered retrieval is justified, while the
+saved evidence and quality warning remain unchanged. See
+[the ingestion milestone investigation](milestone-ingestion-orchestration.md#heidelberg-affiliation-investigation-20-december-2026).
+
 ## Suggested screens and their calls
 
 | Screen | Calls |

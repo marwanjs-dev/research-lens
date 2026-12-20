@@ -149,10 +149,49 @@ Observations:
   test databases.
 - "Heidelberg University" matched 7 institutions, two with exactly that name
   (Germany and USA). The service refused to guess and listed them.
-- 9 of the 20 Heidelberg records carry `no_institution_association`: no
-  author affiliation lists `I223822909` although OpenAlex returned them for
-  that institution. Not investigated; likely affiliations recorded under
-  related institutions (for example the university hospital).
+- 9 of the 20 Heidelberg records carry `no_institution_association`. The
+  focused investigation below explains this warning.
+
+### Heidelberg affiliation investigation (20 December 2026)
+
+The saved OpenAlex list payload has exactly 100 `authorships` on each of the
+nine flagged works. Neither its `authorships[].institutions` nor its
+`authorships[].affiliations[].institution_ids` contains Heidelberg's
+`I223822909`. The canonical author institutions match the saved payload, so
+normalisation did not lose an affiliation. The query in
+`ingestions/openalex.py` uses `institutions.id:I223822909`, and the repository
+associates the work with the institution used for that query.
+
+Read-only single-work OpenAlex lookups returned full author lists and found a
+Heidelberg affiliation after the first 100 authors on **every** flagged work:
+
+| Work ID | Saved authors | Full authors | Heidelberg author positions (1-based) |
+|---|---:|---:|---|
+| `W4399912888` | 100 | 149 | 121 |
+| `W4409619668` | 100 | 846 | 474, 634 |
+| `W4414090563` | 100 | 1,781 | 974, 1,334 |
+| `W4414590999` | 100 | 1,377 | 844, 966 |
+| `W4415091769` | 100 | 2,780 | 441, 623, 1,545, 1,642, 1,904, 2,634 |
+| `W4415092550` | 100 | 2,327 | 1,382, 1,388, 1,585, 2,197 |
+| `W4415092555` | 100 | 2,463 | 532, 1,353, 1,438, 1,652, 2,329 |
+| `W4415620163` | 100 | 1,771 | 967, 1,326 |
+| `W4416016244` | 100 | 597 | 333, 355 |
+
+This is a **list-response truncation**, not an institutional hierarchy,
+canonical normalisation, or persistence defect. The original source payload
+and canonical record faithfully represent the first 100 authors. The
+single-work source records justify including all nine in Heidelberg's
+institutional analytics; `GET /publications?institution_id=I223822909` and
+`GET /analytics/overview?institution_id=I223822909` both report 20 works.
+The warning remains meaningful because a reader of the *saved* evidence
+cannot verify the Heidelberg author there. The quality dashboard explains
+this limitation; no association was added to the canonical authors.
+
+OpenAlex [documents the first-100-authors limit for work lists](https://help.openalex.org/data/authorships/).
+The read-only comparison is reproducible with
+`scripts/investigate_heidelberg.py` using the configured API key. The nine
+single-work lookups were not stored, and all 130 existing work records and
+six ingestion runs were preserved.
 
 ## 5. Defect found: API key in logs
 
@@ -224,7 +263,9 @@ restored and verified by SHA-256.
   summary (bounded by the 500-record cap).
 - Stale-run detection is time-based; a run legitimately silent for more than
   15 minutes would be closed as interrupted.
-- The `no_institution_association` finding for Heidelberg is unexplained.
+- Work-list responses omit authors after position 100. The Heidelberg
+  warning reflects that source limitation; full single-work lookups confirmed
+  the affiliation on all nine investigated records.
 - A page containing one malformed item is rejected as a whole.
 
 ## 9. What to understand for the interview
