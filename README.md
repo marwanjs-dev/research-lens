@@ -26,6 +26,11 @@ the isolated test databases.
 
 ## Interview startup
 
+Shortcut from the repository root: `make dev` (or `gmake dev` on this Windows
+machine). This starts Compose, installs the locked frontend dependencies, and
+runs Vite in the foreground. Stop Vite with Ctrl+C; `make down` stops Compose
+without deleting the live MongoDB volume. Run `make help` for all targets.
+
 From the repository root, start the existing backend and MongoDB:
 
     docker compose up -d --build
