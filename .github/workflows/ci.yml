@@ -19,7 +19,7 @@ jobs:
         working-directory: backend
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Lockfile and dependencies
@@ -56,7 +56,7 @@ jobs:
         run: |
           cat > .env <<'EOF'
           UV_VERSION=0.10.3
-          RESEARCHLENS_ENVIRONMENT=ci
+          RESEARCHLENS_ENVIRONMENT=testing
           RESEARCHLENS_SERVICE_NAME=researchlens-backend
           MONGO_INITDB_ROOT_USERNAME=admin
           MONGO_INITDB_ROOT_PASSWORD=ci-only-root-password
