@@ -1,19 +1,15 @@
-# ResearchLens: five-minute demonstration
+# ResearchLens: five-minute offline demonstration
 
-**Before the interview:** From the repository root run `docker compose up -d --build`.
-In another terminal run `cd frontend`, `npm ci`, then `npm run dev`. Open
-`http://127.0.0.1:5173/`. Keep the existing 130 live work records and six
-completed runs; do not press **Start ingestion** during this short demo.
+**Before the interview:** `make dev` (or `gmake dev` on Windows), and in another terminal `make smoke`. Open [the frontend](http://127.0.0.1:5173/). Ensure `mongodb-test` is running if you will execute the golden test (`make test-db`). The live application database already contains 143 stored OpenAlex work records, eight runs, and three institutions; the golden dataset exists only in isolated test fixtures. Do not start a live ingestion during the primary demo.
 
-| Time | Show | Say |
-|---|---|---|
-| 0:00–0:40 | Overview, all institutions | “These are 130 stored OpenAlex work records, not 130 proven unique publications. OpenAlex supplies candidates; Crossref supplies an independent comparison.” |
-| 0:40–1:25 | Select Heidelberg University | “The institution filter drives the same analytics and work list. Heidelberg has 20 work records. Citations are known for this sample, but unknown values would remain unknown.” |
-| 1:25–2:20 | Data quality | “18 records match and two conflict. Agreement means the sources agree, not that they are correct. Nine affiliation warnings reflect truncated OpenAlex list evidence; full single-work records place Heidelberg authors beyond the first 100.” |
-| 2:20–3:30 | Open “Euclid: I. Overview…” from **Records needing review** | “The title differs: OpenAlex gives the full mission title, Crossref gives a short tagged title. We keep both values and the reason for the conflict.” Click **Load evidence**, then expand one source payload. “Raw evidence is fetched only when requested.” |
-| 3:30–4:20 | Ingestion history, open Heidelberg run | “The run records exactly what happened: 20 retrieved and inserted. A 201 response means a run was created; its `run.status` tells us whether it completed, partially completed, or failed.” |
-| 4:20–5:00 | New ingestion form, without submitting | “The request is synchronous, limited to 200 records, and the UI waits without a fictional progress percentage or duplicate submission. The demo leaves the live data untouched.” |
+| Time | Show and say |
+|---|---|
+| 0:00–0:35 | **Overview, all institutions.** “143 stored OpenAlex work records, not 143 confirmed unique publications. Shared institutional associations do not duplicate global work IDs.” Show the year chart and topics. |
+| 0:35–1:05 | Select **Technical University of Munich** from **Onboarded institutions**. “This third institution was found through OpenAlex, ingested through the browser, and appeared in the stored selector automatically. It has 20 work records. We repeated the run: 20 unchanged.” |
+| 1:05–1:45 | Select **Heidelberg University**, then **Data quality**. “18 match and two conflict. Agreement is between sources, not proof of truth. Nine affiliation warnings come from truncated OpenAlex list evidence; full single-work payloads show Heidelberg authors beyond author 100. We retain the warnings.” |
+| 1:45–2:45 | Click the Euclid work under **Records needing review**. Read its title conflict, source values and reason. Click **Load evidence**, then expand an original source payload. “Raw evidence is fetched on request and collapsed by default.” |
+| 2:45–3:35 | Open **Ingestion history**, select the two TUM runs. Show first run: 20 processed, 13 inserted, seven updated shared records. Show second: 20 processed, zero inserted or updated, 20 unchanged. “A 201 response means a run was recorded; `run.status` tells us the outcome.” |
+| 3:35–4:20 | In a terminal, run the golden test: `cd backend; $env:RESEARCHLENS_REQUIRE_TEST_MONGODB='1'; uv run python -m pytest -q tests/integration/test_analytics_service.py::test_golden_overview` (PowerShell). Open `backend/tests/fixtures/golden_analytics_expected.json`. “Independent hand expectations: 20 work records, 19 known citations, one unknown, total 698, mean 36.74, median 10.” The test uses a throwaway database. |
+| 4:20–5:00 | Open `docs/milestone-analytics.md` → **Injected defects**. “Four deliberate errors in citation denominators, shared counts, institution trends, and explained differences made tests fail; the implementation was restored.” End on the **New ingestion** form without submitting: external candidates, maximum 200 records, synchronous waiting, and no fabricated progress. |
 
-If the live API is unavailable, show the existing milestone reports and run
-`cd frontend; npm test; npm run build`. Do not substitute synthetic fixtures
-for live institutional results.
+If the frontend is unavailable, the read-only `make smoke` check identifies API connectivity problems. The golden test and mutation report remain valid offline demonstrations; do not present synthetic fixtures as live institution data. No external API call is required for this sequence.

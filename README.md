@@ -55,10 +55,13 @@ Read-only demonstration check from `backend/`:
 
     uv run --env-file ../.env python scripts/smoke_interview.py
 
-This verifies the existing 130 live work records and six runs without
+This verifies the existing 143 live work records, eight runs, and three
+institutions without
 changing them. For the presentation sequence, see
 [the demo script](docs/demo-script.md) and
-[the interview cheat sheet](docs/interview-cheat-sheet.md).
+[the interview cheat sheet](docs/interview-cheat-sheet.md). For code study, use
+[the walkthrough](docs/CODE_WALKTHROUGH.md) and
+[the reading roadmap](docs/READING_ROADMAP.md).
 
 ## Backend development
 
