@@ -26,13 +26,14 @@ async function mockApi(page, options = {}) {
       data = { institution: munich.institution, run: { ...run, counters: state.submissions === 1 ? { ...counters, inserted: 2, unchanged: 0 } : counters } }
     } else if (path === '/ingestions') data = { items: state.onboarded ? [run] : [], total: state.onboarded ? 1 : 0 }
     else if (path === '/ingestions/repeat') data = run
-    else if (path === '/analytics/overview') data = { work_records: institutionId === 'I62916508' ? 2 : 2, records_with_identity_conflicts: 0, citations: { total: 0, known: 1, unknown: 1 }, publication_years: 2, first_year: 2024, last_year: 2025 }
+    else if (path === '/analytics/overview') data = { work_records: institutionId === 'I91712215' ? 1 : 2, records_with_identity_conflicts: 0, citations: { total: 0, known: 1, unknown: 1 }, publication_years: 2, first_year: 2024, last_year: 2025 }
     else if (path === '/analytics/trends') data = { years: [{ year: 2024, work_records: 1 }, { year: 2025, work_records: 1 }] }
     else if (path === '/analytics/topics') data = { topics: [] }
     else if (path === '/analytics/collaboration') data = { collaborators: [] }
     else if (path === '/analytics/quality') data = { work_records: 2, reconciled: 2, needs_review: 0, identity_conflicts: { records_flagged: 0 }, status_counts: { explained_difference: 1, match: 1 }, fields: [{ field: 'title', agreement_rate: 0.5, unresolved_rate: 0, compared: 2 }], issues: [], missing_metadata: [{ field: 'citation_count', missing: 1, rate: 0.5 }], crossref: { retrieved: 2, not_found: 0, error: 0 } }
     else if (path === '/publications') {
       let items = url.searchParams.get('needs_review') ? [] : [work, zeroWork]
+      if (institutionId === 'I91712215') items = items.filter(item => item.openalex_id === 'W1')
       if (year) items = items.filter(item => String(item.publication_year) === year)
       if (url.searchParams.get('search')) items = items.filter(item => item.title.toLowerCase().includes(url.searchParams.get('search').toLowerCase()))
       data = { items, total: items.length }
@@ -48,6 +49,10 @@ test('institution onboarding refreshes the selector; repeat stays idempotent', a
   const state = await mockApi(page)
   await page.goto('/')
   await expect(page.getByLabel('Onboarded institutions')).toHaveValue('')
+  await expect(page.locator('.metric').filter({ hasText: 'Work records' }).locator('strong')).toHaveText('2')
+  await page.getByLabel('Onboarded institutions').selectOption('I91712215')
+  await expect(page.locator('.metric').filter({ hasText: 'Work records' }).locator('strong')).toHaveText('1')
+  await page.getByLabel('Onboarded institutions').selectOption('')
   await page.getByRole('button', { name: 'Add institution' }).click()
   await page.getByLabel('Search OpenAlex institutions').fill('Technical University of Munich')
   await page.getByRole('button', { name: 'Find' }).click()
